@@ -100,6 +100,7 @@ export default async function handler(req, res) {
 const PAGE = `<!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
+<meta name="monetag" content="48516435a2ab721976eef2f6d684e558">
 <title>Admin · Animetrix</title>
 <style>
 :root{color-scheme:dark}
