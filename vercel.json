@@ -34,10 +34,6 @@
       "destination": "/api/compartir"
     },
     {
-      "source": "/app-ads.txt",
-      "destination": "/api/app-ads"
-    },
-    {
       "source": "/prueba-api",
       "destination": "/api/app-config?vista=prueba"
     }
@@ -105,6 +101,19 @@
     },
     {
       "source": "/ads.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/app-ads.txt",
       "headers": [
         {
           "key": "Content-Type",
