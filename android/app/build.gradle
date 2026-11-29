@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 
 android {
     namespace 'lat.animetrix.app'
-    compileSdk 35
+    compileSdk 36   // Start.io 5.5 lo exige; targetSdk sigue en 35 (mismo comportamiento de la app)
 
     defaultConfig {
         applicationId 'lat.animetrix.app'
