@@ -1,6 +1,6 @@
 // ==========================================================================
 //  Panel de admin — encender/apagar Películas, Series y Anime,
-//  y configurar el banner de AdMob de la app Android.
+//  y el video publicitario (HilltopAds) antes de cada episodio.
 //  Entra en /admin, escribe tu clave (ADMIN_SECRET) y usa los interruptores.
 //  La clave nunca viaja en la URL: va en una cabecera y se valida en servidor.
 // ==========================================================================
@@ -8,7 +8,7 @@ import { timingSafeEqual } from 'node:crypto';
 import { securityHeaders, sendJson, rateLimited, logSuspicious } from '../lib/http.js';
 import { getFlags, setFlag } from '../lib/flags.js';
 import { TYPES } from '../lib/inkaflix.js';
-import { getAds, setAds, publicView } from '../lib/ads.js';
+import { getAds, setAds } from '../lib/ads.js';
 import { getStatus, publishStatus, setAuto } from '../lib/status.js';
 
 function validKey(given) {
@@ -72,15 +72,14 @@ export default async function handler(req, res) {
       return sendJson(res, 200, { status: await setAuto(b.on) });
     }
 
-    // Guardar la configuración de AdMob
+    // Guardar la configuración de anuncios (video VAST de HilltopAds)
     if (b.action === 'ads' && b.ads && typeof b.ads === 'object') {
       let ads;
       try { ads = await setAds(b.ads); } catch (e) {
         if (e && e.userError) return sendJson(res, 400, { error: e.message });
         throw e;
       }
-      const v = publicView(ads);
-      console.log(`[animetrix-admin] admob -> ${v.enabled ? 'ON' : 'OFF'}${ads.test ? ' (prueba)' : ''}`);
+      console.log(`[animetrix-admin] video VAST -> ${ads.vastEnabled ? 'ON' : 'OFF'}`);
       return sendJson(res, 200, { ads });
     }
 
@@ -177,60 +176,6 @@ button{font:inherit;cursor:pointer}
       <p class="err" id="e4"></p><p class="ok" id="o4"></p>
     </div>
 
-    <div class="sec" id="admob">
-      <h2>AdMob · Banner <span class="pill" id="adst">—</span></h2>
-      <p class="sub" style="margin:0">Banner de la app Android. Los cambios llegan a la app en ~1 minuto, sin publicar un APK nuevo.</p>
-      <div class="row" style="border-top:0">
-        <div><b>Mostrar banner</b><div class="st" id="adon">—</div></div>
-        <button class="sw" id="sw-en" aria-label="Mostrar banner"></button>
-      </div>
-      <div class="row">
-        <div><b>Modo prueba</b><div class="st" style="color:#9aa3b2">Anuncios de prueba de Google</div></div>
-        <button class="sw" id="sw-test" aria-label="Modo prueba"></button>
-      </div>
-      <div class="field">
-        <label for="appid">ID de la app (App ID)</label>
-        <input id="appid" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ca-app-pub-0000000000000000~0000000000">
-        <p class="hint">AdMob → Apps → Configuración de la app. Lleva <b>~</b>.</p>
-      </div>
-      <div class="field">
-        <label for="unit">ID del bloque de anuncios (Banner)</label>
-        <input id="unit" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ca-app-pub-0000000000000000/0000000000">
-        <p class="hint">AdMob → Bloques de anuncios → Banner. Lleva <b>/</b>.</p>
-      </div>
-      <div class="field">
-        <label for="pos">Posición</label>
-        <select id="pos"><option value="bottom">Abajo</option><option value="top">Arriba</option></select>
-      </div>
-      <div class="row" style="margin-top:8px">
-        <div><b>Ocultar en el reproductor</b><div class="st" style="color:#9aa3b2">No mostrar mientras se ve un video</div></div>
-        <button class="sw" id="sw-play" aria-label="Ocultar en el reproductor"></button>
-      </div>
-      <h2 style="margin-top:24px">Intersticial antes del video <span class="pill" id="inst">—</span></h2>
-      <p class="sub" style="margin:0">Anuncio de pantalla completa al tocar "Ver ahora" o un episodio. Cuando se cierra, empieza el video.</p>
-      <div class="row" style="border-top:0">
-        <div><b>Mostrar intersticial</b><div class="st" id="inon">—</div></div>
-        <button class="sw" id="sw-ien" aria-label="Mostrar intersticial"></button>
-      </div>
-      <div class="row">
-        <div><b>Modo prueba</b><div class="st" style="color:#9aa3b2">Solo para el intersticial</div></div>
-        <button class="sw" id="sw-itest" aria-label="Modo prueba del intersticial"></button>
-      </div>
-      <div class="field">
-        <label for="iunit">ID del bloque de anuncios (Intersticial)</label>
-        <input id="iunit" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ca-app-pub-0000000000000000/0000000000">
-        <p class="hint">AdMob → Bloques de anuncios → Intersticial. Lleva <b>/</b>.</p>
-      </div>
-      <div class="field">
-        <label for="ievery">Mostrar como máximo uno cada</label>
-        <select id="ievery"><option value="2">2 minutos</option><option value="5">5 minutos</option><option value="10">10 minutos</option><option value="15">15 minutos</option><option value="30">30 minutos</option><option value="60">1 hora</option></select>
-        <p class="hint">Así no sale un anuncio en cada episodio seguido (AdMob penaliza el exceso).</p>
-      </div>
-      <p class="note" id="appnote">El App ID va dentro del APK: si lo cambias, se aplica en el próximo build de la app (Actions → App Android → Run workflow).</p>
-      <button class="btn" id="save">Guardar AdMob</button>
-      <p class="hint" style="text-align:center">Los interruptores no se aplican hasta que tocas <b>Guardar AdMob</b>.</p>
-      <p class="err" id="e3"></p><p class="ok" id="o3"></p>
-    </div>
     <div class="sec" id="vastsec">
       <h2>Video antes del episodio (HilltopAds) <span class="pill" id="vst">—</span></h2>
       <p class="sub" style="margin:0">Anuncio de video (VAST) que se pasa al tocar Ver, antes de que arranque el episodio. Funciona en la web y en la app. Si el anuncio no llega en unos segundos, el episodio arranca igual.</p>
@@ -252,7 +197,7 @@ button{font:inherit;cursor:pointer}
         <select id="vskip"><option value="5">A los 5 segundos</option><option value="10">A los 10 segundos</option><option value="15">A los 15 segundos</option><option value="0">Sin botón (se ve completo)</option></select>
         <p class="hint">Si el anuncio trae su propio tiempo para saltar, se usa ese.</p>
       </div>
-      <p class="note">Los cambios tardan hasta 10 minutos en llegar a todos (caché de las páginas). Si también tienes encendido el intersticial de AdMob, se verían dos anuncios seguidos.</p>
+      <p class="note">Los cambios tardan hasta 10 minutos en llegar a todos (caché de las páginas).</p>
       <button class="btn" id="vsave">Guardar video</button>
       <p class="err" id="e5"></p><p class="ok" id="o5"></p>
     </div>
@@ -288,54 +233,12 @@ function render(flags){
     row.append(left,sw);box.append(row);
   }
 }
-const APP_RE=/^ca-app-pub-\\d{10,20}~\\d{6,14}$/,UNIT_RE=/^ca-app-pub-\\d{10,20}\\/\\d{6,14}$/;
 let ADS={};
 function setSw(el,on){el.classList.toggle('active',!!on);el.dataset.on=on?'1':''}
 function swOn(el){return el.dataset.on==='1'}
 function pill(el,en,test){if(!en){el.textContent='Apagado';el.className='pill'}else if(test){el.textContent='Prueba';el.className='pill test'}else{el.textContent='En vivo';el.className='pill live'}}
-function adsStatus(){
-  const ien=swOn($('#sw-ien'));pill($('#inst'),ien,swOn($('#sw-itest')));
-  const io=$('#inon');io.textContent=ien?'Activo':'Desactivado';io.className='st '+(ien?'on':'off');
-  const en=swOn($('#sw-en')),test=swOn($('#sw-test'));
-  const st=$('#adst');
-  if(!en){st.textContent='Apagado';st.className='pill'}
-  else if(test){st.textContent='Prueba';st.className='pill test'}
-  else{st.textContent='En vivo';st.className='pill live'}
-  const on=$('#adon');on.textContent=en?'Activo':'Desactivado';on.className='st '+(en?'on':'off');
-}
-function renderAds(a){
-  ADS=a||{};
-  setSw($('#sw-en'),ADS.enabled);setSw($('#sw-test'),ADS.test!==false);setSw($('#sw-play'),ADS.hideOnPlayer!==false);
-  setSw($('#sw-ien'),ADS.interEnabled);setSw($('#sw-itest'),ADS.interTest!==false);
-  $('#iunit').value=ADS.interId||'';$('#iunit').classList.remove('bad');
-  const ev=String(ADS.interEvery||5);$('#ievery').value=[...$('#ievery').options].some(o=>o.value===ev)?ev:'5';
-  $('#appid').value=ADS.appId||'';$('#unit').value=ADS.bannerId||'';$('#pos').value=ADS.position||'bottom';
-  $('#appid').classList.remove('bad');$('#unit').classList.remove('bad');
-  adsStatus();renderVast(ADS);
-}
-for(const id of ['#sw-en','#sw-test','#sw-play','#sw-ien','#sw-itest'])$(id).onclick=()=>{setSw($(id),!swOn($(id)));adsStatus();dirty()};
-function dirty(){const o=$('#o3');o.textContent='Tienes cambios sin guardar';o.className='ok dirty'}
-for(const id of ['#appid','#unit','#iunit','#pos','#ievery'])$(id).addEventListener('change',dirty);
-function checkField(el,re){const v=el.value.trim();const bad=!!v&&!re.test(v);el.classList.toggle('bad',bad);return !bad}
-$('#appid').oninput=()=>checkField($('#appid'),APP_RE);
-$('#unit').oninput=()=>checkField($('#unit'),UNIT_RE);
-$('#iunit').oninput=()=>checkField($('#iunit'),UNIT_RE);
-$('#save').onclick=async()=>{
-  $('#e3').textContent='';$('#o3').textContent='';$('#o3').className='ok';
-  if(!checkField($('#appid'),APP_RE)){$('#e3').textContent='Revisa el App ID (formato ca-app-pub-…~…)';return}
-  if(!checkField($('#unit'),UNIT_RE)){$('#e3').textContent='Revisa el ID del banner (formato ca-app-pub-…/…)';return}
-  if(!checkField($('#iunit'),UNIT_RE)){$('#e3').textContent='Revisa el ID del intersticial (formato ca-app-pub-…/…)';return}
-  const ads={enabled:swOn($('#sw-en')),test:swOn($('#sw-test')),hideOnPlayer:swOn($('#sw-play')),
-    appId:$('#appid').value.trim(),bannerId:$('#unit').value.trim(),position:$('#pos').value,
-    interEnabled:swOn($('#sw-ien')),interTest:swOn($('#sw-itest')),interId:$('#iunit').value.trim(),interEvery:Number($('#ievery').value),
-    vastEnabled:ADS.vastEnabled,vastUrl:ADS.vastUrl,vastEvery:ADS.vastEvery,vastSkip:ADS.vastSkip};
-  const appChanged=ads.appId!==(ADS.appId||'');
-  $('#save').disabled=true;
-  try{const d=await call({action:'ads',ads});renderAds(d.ads);
-    $('#o3').textContent=appChanged?'Guardado. El nuevo App ID se aplica en el próximo build del APK.':'Guardado ✓'}
-  catch(ex){if(ex.message==='401'){logout()}else{$('#e3').textContent=ex.message}}
-  finally{$('#save').disabled=false}
-};
+// AdMob se quitó: la app ya no muestra sus anuncios. Esta config guarda solo el video de HilltopAds.
+function renderAds(a){ADS=a||{};renderVast(ADS)}
 function vastStatus(){
   const on=swOn($('#sw-ven'));pill($('#vst'),on,false);
   const v=$('#von');v.textContent=on?'Activo':'Desactivado';v.className='st '+(on?'on':'off');
@@ -353,7 +256,7 @@ $('#vsave').onclick=async()=>{
   const okUrl=!url||/^https:\\/\\/[^\\s]+$/.test(url);$('#vurl').classList.toggle('bad',!okUrl);
   if(!okUrl){$('#e5').textContent='El link VAST debe empezar con https:// (cópialo tal cual de HilltopAds)';return}
   if(swOn($('#sw-ven'))&&!url){$('#e5').textContent='Pega el link VAST para poder mostrar el video';return}
-  const ads={...ADS,vastEnabled:swOn($('#sw-ven')),vastUrl:url,vastEvery:Number($('#vevery').value),vastSkip:Number($('#vskip').value)};
+  const ads={...ADS,enabled:false,interEnabled:false,vastEnabled:swOn($('#sw-ven')),vastUrl:url,vastEvery:Number($('#vevery').value),vastSkip:Number($('#vskip').value)};
   $('#vsave').disabled=true;
   try{const d=await call({action:'ads',ads});renderAds(d.ads);$('#o5').textContent='Guardado ✓'}
   catch(ex){if(ex.message==='401'){logout()}else{$('#e5').textContent=ex.message}}
