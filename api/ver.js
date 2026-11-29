@@ -3,7 +3,8 @@
 //                        /ver?atx=el-comienzo-a1b2c3   (fuente: AnimetrixLat, en paralelo a InkaCat)
 import { asType, asInt, title as getTitle, playerFor, esc, config } from '../lib/inkaflix.js';
 import { item as atxItem, asId as atxAsId, ApiError as AtxApiError } from '../lib/animetrixlat.js';
-import { securityHeaders, rateLimited } from '../lib/http.js';
+import { securityHeaders, rateLimited, CSP_WATCH } from '../lib/http.js';
+import { getAds, vastView } from '../lib/ads.js';
 import { typeEnabled } from '../lib/flags.js';
 import { pageStart, pageEnd } from '../lib/layout.js';
 
@@ -11,6 +12,7 @@ const LABEL = { movie: 'Película', serie: 'Serie', anime: 'Anime' };
 
 export default async function handler(req, res) {
   securityHeaders(res, true);
+  res.setHeader('Content-Security-Policy', CSP_WATCH);
   res.setHeader('Content-Type', 'text/html; charset=utf-8');
   if (rateLimited(req, 120)) {
     res.statusCode = 429; res.setHeader('Retry-After', '60'); res.setHeader('Cache-Control', 'no-store');
@@ -19,8 +21,12 @@ export default async function handler(req, res) {
   const one = (v) => (Array.isArray(v) ? v[0] : v);
   const q = req.query || {};
 
+  // Video publicitario antes del episodio: el iframe del reproductor se carga recién al terminar o saltar el anuncio.
+  let vast = null;
+  try { vast = vastView(await getAds()); } catch { vast = null; }
+
   const atxId = atxAsId(one(q.atx));
-  if (atxId) return renderAtx(res, atxId);
+  if (atxId) return renderAtx(res, atxId, vast);
 
   const type = asType(one(q.t));
   const tmdb = asInt(one(q.id), 1, 99999999);
@@ -101,7 +107,7 @@ export default async function handler(req, res) {
     },
   }) + `
 <main id="app" class="app watch-page" data-watch="${esc(watchData)}">
-  ${playerOff ? '' : `<div class="player-wrap"><div class="player">
+  ${playerOff ? '' : `<div class="player-wrap"><div class="player"${vastAttr(vast)}>
     <div class="p-load" id="pLoad" role="status" aria-live="polite">
       <span class="p-spin" aria-hidden="true"></span>
       <b>Cargando video…</b>
@@ -116,7 +122,7 @@ export default async function handler(req, res) {
       <a class="cine-btn txt" href="/app-accion?a=cine-off">${type === 'movie' ? 'Detalles' : 'Episodios'}</a>
     </div>
     <button type="button" class="cine-handle" id="cineHandle" aria-label="Mostrar opciones"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <iframe id="player" src="${esc(playerFor(info, type, tmdb, se, ep))}" title="Reproductor: ${esc(name)}"
+    <iframe id="player" ${srcAttr(vast, playerFor(info, type, tmdb, se, ep))} title="Reproductor: ${esc(name)}"
       allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="origin"${sandbox}></iframe>
   </div></div>
   <div class="ad-tip" id="adTip">
@@ -158,7 +164,15 @@ export default async function handler(req, res) {
 }
 
 /** Reproductor para un ítem de la API de AnimetrixLat (/ver?atx=<id>). */
-async function renderAtx(res, id) {
+/** Atributos para el video VAST: la config va en data-vast y el iframe espera en data-src. */
+function vastAttr(vast) {
+  return vast ? ` data-vast="${esc(JSON.stringify(vast))}"` : '';
+}
+function srcAttr(vast, src) {
+  return `${vast ? 'data-src' : 'src'}="${esc(src)}"`;
+}
+
+async function renderAtx(res, id, vast) {
   let it;
   try {
     it = await atxItem(id);
@@ -192,8 +206,8 @@ async function renderAtx(res, id) {
     image: it.logo || '',
   }) + `
 <main id="app" class="app watch-page" data-watch="${esc(JSON.stringify({ atx: true, id: it.id, title: name }))}">
-  <div class="player-wrap"><div class="player">
-    <iframe id="player" src="${esc(it.embed)}" title="Reproductor: ${esc(name)}"
+  <div class="player-wrap"><div class="player"${vastAttr(vast)}>
+    <iframe id="player" ${srcAttr(vast, it.embed)} title="Reproductor: ${esc(name)}"
       allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="origin"></iframe>
   </div></div>
   <section class="watch-info">

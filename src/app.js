@@ -557,6 +557,7 @@
       window.addEventListener('pageshow', () => window.scrollTo(0, 0));
       initPlayer();
       initPlayerUi();
+      prerollAd();
       return true;
     }
     if (!TYPES[w.type]) return true;
@@ -575,6 +576,7 @@
     $('#shareBtn')?.addEventListener('click', () => share(w));
     initPlayer();
     initPlayerUi();
+    prerollAd();
     const cur = $('.ep-list a[aria-current]');
     const list = cur?.closest('.ep-list');
     if (cur && list && list.scrollHeight > list.clientHeight) list.scrollTop = cur.offsetTop - list.offsetTop - 8;
@@ -634,7 +636,10 @@
     const sandboxValue = frame.getAttribute('sandbox');
     if (!sandboxValue) return;
     const KEY = 'player_mode_v2'; // nueva clave: todos vuelven a empezar con la protección activada
-    const reload = () => { const src = frame.src; frame.src = 'about:blank'; setTimeout(() => { frame.src = src; }, 30); };
+    const reload = () => {
+      if (frame.dataset.src) return;   // todavía pasa el anuncio: el episodio se carga después, ya con el modo elegido
+      const src = frame.src; frame.src = 'about:blank'; setTimeout(() => { frame.src = src; }, 30);
+    };
     const paint = (compat) => {
       bar.classList.toggle('compat', compat);
       txt.textContent = compat ? 'Modo compatible: un anuncio podría sacarte de la página' : 'Protección activada: los anuncios no te sacarán del video';
@@ -648,6 +653,191 @@
     };
     if (store.get(KEY, 'safe') === 'compat') setCompat(true, true); else paint(false);
     btn?.addEventListener('click', () => setCompat(frame.hasAttribute('sandbox'), true));
+  }
+
+  /* ---------- video publicitario (VAST) antes del episodio ----------
+     La página /ver trae data-vast en .player y el iframe del reproductor con data-src.
+     Se pide el anuncio (siguiendo redirecciones VAST Wrapper), se pasa en un <video> propio y,
+     al terminar o saltarlo, recién se carga el episodio. Nunca se hace esperar al usuario:
+     si el anuncio no llega o falla, el episodio arranca enseguida. */
+  const VAST_KEY = 'vast_last';
+  const vText = (el) => (el && el.textContent ? el.textContent.trim() : '');
+  const vTags = (root, name) => Array.from(root.getElementsByTagName(name));
+  function vTime(v) {   // "00:00:15.000" → 15
+    const m = /^(\d+):(\d{1,2}):(\d{1,2}(?:\.\d+)?)$/.exec(String(v || '').trim());
+    return m ? (+m[1]) * 3600 + (+m[2]) * 60 + parseFloat(m[3]) : null;
+  }
+  function vPing(url, code) {
+    if (!url || !/^https?:\/\//i.test(url)) return;
+    const u = url.replace(/\[ERRORCODE\]/g, String(code || 900))
+      .replace(/\[(CACHEBUSTING|TIMESTAMP)\]/g, String(Date.now()));
+    try { const img = new Image(); img.referrerPolicy = 'origin'; img.src = u; } catch { /* sin efecto */ }
+  }
+  async function vFetch(url, signal) {
+    try { return await fetch(url, { credentials: 'include', signal }); }
+    catch (e) { if (signal.aborted) throw e; return fetch(url, { signal }); }   // servidores sin CORS con cookies
+  }
+  /** Descarga y resuelve el VAST (hasta 5 redirecciones). Devuelve el anuncio listo para reproducir. */
+  async function vLoad(url, signal) {
+    const acc = { imp: [], err: [], track: {}, clicks: [] };
+    for (let depth = 0; depth < 6; depth++) {
+      const r = await vFetch(url, signal);
+      if (!r.ok) throw Object.assign(new Error('http'), { acc, code: 301 });
+      const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
+      if (xml.getElementsByTagName('parsererror').length) throw Object.assign(new Error('xml'), { acc, code: 100 });
+      const ad = xml.getElementsByTagName('Ad')[0];
+      if (!ad) {
+        vTags(xml, 'Error').forEach((e) => acc.err.push(vText(e)));
+        throw Object.assign(new Error('sin anuncio'), { acc, code: 303 });
+      }
+      vTags(ad, 'Impression').forEach((e) => acc.imp.push(vText(e)));
+      vTags(ad, 'Error').forEach((e) => acc.err.push(vText(e)));
+      vTags(ad, 'ClickTracking').forEach((e) => acc.clicks.push(vText(e)));
+      vTags(ad, 'Tracking').forEach((e) => {
+        const ev = e.getAttribute('event'); if (!ev) return;
+        (acc.track[ev] = acc.track[ev] || []).push({ url: vText(e), offset: e.getAttribute('offset') });
+      });
+      const wrap = ad.getElementsByTagName('Wrapper')[0];
+      if (wrap) {
+        url = vText(wrap.getElementsByTagName('VASTAdTagURI')[0]);
+        if (!url) throw Object.assign(new Error('wrapper'), { acc, code: 302 });
+        continue;
+      }
+      const linear = ad.getElementsByTagName('Linear')[0];
+      if (!linear) throw Object.assign(new Error('sin video'), { acc, code: 201 });
+      const probe = document.createElement('video');
+      const files = vTags(linear, 'MediaFile').map((m) => ({
+        url: vText(m), type: (m.getAttribute('type') || '').toLowerCase(),
+        h: +m.getAttribute('height') || 0, api: (m.getAttribute('apiFramework') || '').toUpperCase(),
+        delivery: (m.getAttribute('delivery') || 'progressive').toLowerCase(),
+      })).filter((f) => /^https?:\/\//i.test(f.url) && f.api !== 'VPAID' && f.delivery === 'progressive'
+        && /^video\//.test(f.type) && probe.canPlayType(f.type));
+      if (!files.length) throw Object.assign(new Error('sin formato'), { acc, code: 403 });
+      // La más cercana a 720p, prefiriendo mp4.
+      files.sort((a, b) => (a.type === 'video/mp4' ? 0 : 1) - (b.type === 'video/mp4' ? 0 : 1) || Math.abs(a.h - 720) - Math.abs(b.h - 720));
+      const so = linear.getAttribute('skipoffset');
+      return {
+        acc, media: files[0].url,
+        duration: vTime(vText(linear.getElementsByTagName('Duration')[0])),
+        skipOffset: so ? (/%$/.test(so) ? { pct: parseFloat(so) } : { s: vTime(so) }) : null,
+        clickThrough: vText(linear.getElementsByTagName('ClickThrough')[0]),
+      };
+    }
+    throw Object.assign(new Error('demasiadas redirecciones'), { acc, code: 302 });
+  }
+
+  function prerollAd() {
+    const box = $('.player[data-vast]'); const frame = $('#player');
+    if (!frame || !frame.dataset.src) return;
+    const load = $('#pLoad');
+    let started = false;
+    const startContent = () => {
+      if (started) return; started = true;
+      const src = frame.dataset.src; frame.removeAttribute('data-src');
+      if (load) {
+        load.classList.remove('done');
+        const hide = () => setTimeout(() => load.classList.add('done'), 500);
+        frame.addEventListener('load', hide, { once: true });
+        setTimeout(hide, 15000);
+      }
+      frame.src = src;
+    };
+    let cfg = null; try { cfg = JSON.parse(box?.dataset.vast || 'null'); } catch { cfg = null; }
+    if (!cfg || !cfg.url) return startContent();
+    if (cfg.every > 0 && Date.now() - Number(store.get(VAST_KEY, 0) || 0) < cfg.every * 60000) return startContent();
+
+    const ctl = new AbortController();
+    let shown = false;
+    const giveUp = setTimeout(() => { if (!shown) { ctl.abort(); startContent(); } }, 6000);
+    vLoad(cfg.url, ctl.signal).then((ad) => {
+      if (started) return;
+      play(ad);
+    }).catch((e) => {
+      if (e && e.acc) e.acc.err.forEach((u) => vPing(u, e.code));
+      clearTimeout(giveUp); startContent();
+    });
+
+    function play(ad) {
+      clearTimeout(giveUp);   // desde acá manda el límite propio del video (stall)
+      const fired = new Set();
+      const fire = (ev) => { if (fired.has(ev)) return; fired.add(ev); (ad.acc.track[ev] || []).forEach((t) => vPing(t.url)); };
+      const video = h('video', { class: 'vast-video', playsinline: true, 'webkit-playsinline': true, preload: 'auto', disablepictureinpicture: true });
+      const timeEl = h('b', {}, '');
+      const skipBtn = h('button', { type: 'button', class: 'vast-skip', disabled: true }, 'Saltar anuncio');
+      const soundBtn = h('button', { type: 'button', class: 'vast-sound', hidden: true }, '🔇 Activar sonido');
+      const moreBtn = ad.clickThrough ? h('button', { type: 'button', class: 'vast-more' }, 'Más información ↗') : null;
+      const ov = h('div', { class: 'vast', role: 'region', 'aria-label': 'Anuncio' }, video,
+        h('div', { class: 'vast-top' }, h('span', { class: 'vast-tag' }, 'Anuncio ', timeEl), moreBtn),
+        soundBtn, skipBtn);
+      (box || frame.parentElement).append(ov);
+
+      let ended = false;
+      const stall = setTimeout(() => { if (!shown) finish('error', 402); }, 8000);
+      function finish(why, code) {
+        if (ended) return; ended = true;
+        clearTimeout(stall); clearTimeout(giveUp);
+        if (why === 'error') ad.acc.err.forEach((u) => vPing(u, code));
+        if (why === 'skip') fire('skip');
+        if (shown) store.set(VAST_KEY, Date.now());
+        try { video.pause(); video.removeAttribute('src'); video.load(); } catch { /* ya liberado */ }
+        ov.classList.add('out');
+        setTimeout(() => ov.remove(), 250);
+        startContent();
+      }
+
+      let skipAt = null;
+      const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+      video.addEventListener('loadedmetadata', () => {
+        const dur = isFinite(video.duration) ? video.duration : (ad.duration || 0);
+        if (ad.skipOffset) skipAt = ad.skipOffset.s != null ? ad.skipOffset.s : dur * (ad.skipOffset.pct || 0) / 100;
+        else if (cfg.skip > 0) skipAt = cfg.skip;
+        if (skipAt == null || (dur && skipAt >= dur)) skipBtn.hidden = true;
+      });
+      video.addEventListener('playing', () => {
+        if (shown) return;
+        shown = true; clearTimeout(stall); clearTimeout(giveUp);
+        ad.acc.imp.forEach((u) => vPing(u));
+        fire('creativeView'); fire('start');
+      });
+      video.addEventListener('timeupdate', () => {
+        const t = video.currentTime; const d = isFinite(video.duration) ? video.duration : (ad.duration || 0);
+        if (d) {
+          timeEl.textContent = fmt(Math.max(0, d - t));
+          if (t >= d * 0.25) fire('firstQuartile');
+          if (t >= d * 0.5) fire('midpoint');
+          if (t >= d * 0.75) fire('thirdQuartile');
+        }
+        (ad.acc.track.progress || []).forEach((p) => {
+          const o = vTime(p.offset); if (o != null && t >= o && !fired.has('p' + p.url)) { fired.add('p' + p.url); vPing(p.url); }
+        });
+        if (skipAt != null) {
+          const left = Math.ceil(skipAt - t);
+          if (left > 0) { skipBtn.disabled = true; skipBtn.textContent = 'Saltar en ' + left; }
+          else if (skipBtn.disabled) { skipBtn.disabled = false; skipBtn.textContent = 'Saltar anuncio ›'; }
+        }
+      });
+      video.addEventListener('ended', () => { fire('complete'); finish('ended'); });
+      video.addEventListener('error', () => finish('error', 405));
+      skipBtn.addEventListener('click', () => { if (!skipBtn.disabled) finish('skip'); });
+      soundBtn.addEventListener('click', () => { video.muted = false; soundBtn.hidden = true; fire('unmute'); });
+      moreBtn?.addEventListener('click', () => {
+        ad.acc.clicks.forEach((u) => vPing(u));
+        video.pause(); fire('pause');
+        if (IN_APP) location.href = '/app-accion?a=anuncio&u=' + encodeURIComponent(ad.clickThrough);
+        else window.open(ad.clickThrough, '_blank', 'noopener');
+      });
+      // Al volver del anunciante, el anuncio sigue donde estaba.
+      document.addEventListener('visibilitychange', () => {
+        if (!ended && document.visibilityState === 'visible' && video.paused && shown) video.play().then(() => fire('resume')).catch(() => {});
+      });
+
+      video.src = ad.media;
+      video.play().catch(() => {
+        // El navegador no deja sonar sin un toque: se reproduce en silencio con el botón de sonido.
+        video.muted = true; soundBtn.hidden = false;
+        video.play().catch(() => finish('error', 400));
+      });
+    }
   }
 
   /* ---------- bienvenida para cada usuario ---------- */
