@@ -5,17 +5,16 @@ import android.content.SharedPreferences;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.DisplayMetrics;
+import android.view.Gravity;
 import android.view.View;
-import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 
-import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.AdRequest;
-import com.google.android.gms.ads.AdSize;
-import com.google.android.gms.ads.AdView;
-import com.google.android.gms.ads.LoadAdError;
-import com.google.android.gms.ads.MobileAds;
+import com.startapp.sdk.ads.banner.BannerFormat;
+import com.startapp.sdk.ads.banner.BannerListener;
+import com.startapp.sdk.ads.banner.BannerRequest;
+import com.startapp.sdk.adsbase.StartAppSDK;
+import com.startapp.sdk.adsbase.model.AdPreferences;
 
 import org.json.JSONObject;
 
@@ -24,14 +23,16 @@ import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.util.function.Consumer;
 
 /**
- * Banner de AdMob, controlado desde el panel /admin del sitio.
+ * Anuncios de Start.io en la app (banner + pantalla completa antes del video), controlados
+ * desde el panel /admin del sitio. AdMob ya no muestra anuncios.
  *
- * La configuración (encendido, ID del banner, posición, modo prueba, ocultar en el
- * reproductor) llega de https://www.animetrix.lat/api/app-config, así que se cambia
- * sin publicar un APK nuevo. La última configuración se guarda en el teléfono para
- * que el banner aparezca al instante en la próxima apertura.
+ * La configuración (encendido, App ID, posición, ocultar en el reproductor, modo prueba,
+ * frecuencia del intersticial) llega de https://www.animetrix.lat/api/app-config en el bloque
+ * "startio", así que se cambia sin publicar un APK nuevo. La última configuración se guarda
+ * en el teléfono para que los anuncios estén listos en la próxima apertura.
  *
  * El banner es una vista nativa aparte del WebView: el bloqueador de anuncios del
  * reproductor no lo toca, y nunca tapa la web (va arriba o abajo de ella).
@@ -41,7 +42,9 @@ final class AdBanner {
     private static final String ENDPOINT = "https://www.animetrix.lat/api/app-config";
     private static final int MAX_BYTES = 16 * 1024;
     private static final long REFRESH_MS = 10 * 60_000L;   // vuelve a leer la config cada 10 min (al volver a la app)
-    private static boolean sdkStarted;
+    private static final long BANNER_REFRESH_MS = 60_000L; // banner nuevo cada minuto mientras está a la vista
+    private static String sdkAppId;                         // el SDK se inicia una sola vez por proceso
+    private static boolean sdkReady;
 
     private final Activity act;
     private final LinearLayout content;
@@ -50,16 +53,13 @@ final class AdBanner {
     private final SharedPreferences prefs;
     private final AdInterstitial inter;
 
-    private AdView adView;
-    private String loadedUnit;
-    private int loadedWidthDp;
-    private boolean loaded;
+    private View adView;
+    private boolean loading;
     private int failures;
     private long fetchedAt;
 
     // Configuración vigente
     private boolean enabled;
-    private String unit;
     private boolean top;
     private boolean hideOnPlayer = true;
 
@@ -77,8 +77,11 @@ final class AdBanner {
         this.inter = new AdInterstitial(act, prefs);
     }
 
-    /** Antes de abrir el reproductor: muestra el intersticial si toca (ver AdInterstitial). */
-    boolean showBeforePlayer(Runnable then) {
+    /**
+     * Antes de abrir el reproductor: muestra el anuncio de pantalla completa si toca.
+     * {@code then} recibe true si el anuncio se vio (la web entonces no pasa otro).
+     */
+    boolean showBeforePlayer(Consumer<Boolean> then) {
         return inter.showBefore(then);
     }
 
@@ -109,13 +112,13 @@ final class AdBanner {
 
     void onResume() {
         activityPaused = false;
-        updateVisibility();   // reanuda el banner solo si está a la vista
+        updateVisibility();
         if (System.currentTimeMillis() - fetchedAt > REFRESH_MS) refresh();
     }
 
     void onPause() {
         activityPaused = true;
-        if (adView != null) adView.pause();
+        updateVisibility();
     }
 
     void onDestroy() {
@@ -139,42 +142,53 @@ final class AdBanner {
         updateVisibility();
     }
 
-    /** Giro de pantalla o cambio de tamaño: el banner adaptable se vuelve a calcular. */
-    void onSizeChanged() {
-        if (!enabled || unit == null) return;
-        slot.post(() -> { if (widthDp() != loadedWidthDp) { dropAd(); ensureAd(); } });
-    }
+    /** Giro de pantalla: el banner de Start.io es de tamaño fijo (320×50), no hace falta recalcular. */
+    void onSizeChanged() { }
 
     /* ------------------------------------------------------------ interno */
 
     private void apply(JSONObject c) {
         if (destroyed) return;
-        JSONObject ic = c.optJSONObject("inter");
-        if (ic != null) startSdk();
-        inter.configure(ic, BuildConfig.ADMOB_APP_ID);
+        JSONObject s = c.optJSONObject("startio");
+        String appId = s == null ? "" : s.optString("appId", "");
+        if (s == null || !appId.matches("\\d{6,12}")) {
+            enabled = false;
+            inter.configure(null);
+            dropAd();
+            updateVisibility();
+            return;
+        }
+        startSdk(appId, s.optBoolean("test", false));
+        inter.configure(s.optJSONObject("inter"));
 
-        boolean en = c.optBoolean("enabled", false);
-        String u = c.optString("banner", "");
-        boolean test = c.optBoolean("test", true);
-        if (!u.startsWith("ca-app-pub-") || !u.contains("/")) en = false;
-        // Un banner real solo sirve si es de la misma cuenta que el App ID con que se compiló el APK.
-        if (en && !test && !samePublisher(u, BuildConfig.ADMOB_APP_ID)) en = false;
-
-        enabled = en;
-        top = "top".equals(c.optString("position", "bottom"));
-        hideOnPlayer = c.optBoolean("hideOnPlayer", true);
+        enabled = s.optBoolean("banner", false);
+        top = "top".equals(s.optString("position", "bottom"));
+        hideOnPlayer = s.optBoolean("hideOnPlayer", true);
         placeSlot();
-
-        if (!enabled) { unit = null; dropAd(); updateVisibility(); return; }
-        if (!u.equals(unit)) { unit = u; dropAd(); failures = 0; }
-        ensureAd();
+        if (!enabled) dropAd(); else ensureAd();
         updateVisibility();
     }
 
-    private static boolean samePublisher(String unitId, String appId) {
-        if (appId == null) return false;
-        int a = unitId.indexOf('/'), b = appId.indexOf('~');
-        return a > 0 && b > 0 && unitId.substring(0, a).equals(appId.substring(0, b));
+    private void startSdk(String appId, boolean test) {
+        try { StartAppSDK.setTestAdsEnabled(test); } catch (Throwable ignored) { }
+        if (sdkAppId != null) {
+            if (sdkReady) inter.onSdkReady();
+            return;   // un App ID nuevo se usa desde la próxima apertura de la app
+        }
+        sdkAppId = appId;
+        try {
+            StartAppSDK.initParams(act.getApplicationContext(), appId)
+                .setReturnAdsEnabled(false)   // sin anuncios al volver a la app
+                .setCallback(() -> ui.post(() -> {
+                    sdkReady = true;
+                    if (destroyed) return;
+                    inter.onSdkReady();
+                    ensureAd();
+                }))
+                .init();
+        } catch (Throwable t) {
+            sdkAppId = null;   // se reintenta con la próxima config
+        }
     }
 
     private void placeSlot() {
@@ -186,62 +200,67 @@ final class AdBanner {
     }
 
     private void ensureAd() {
-        if (adView != null || unit == null || destroyed) return;
-        startSdk();
-        int w = widthDp();
-        AdView v = new AdView(act);
-        v.setAdUnitId(unit);
-        v.setAdSize(AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(act, w));
-        v.setAdListener(new AdListener() {
-            @Override public void onAdLoaded() {
-                loaded = true; failures = 0; updateVisibility();
-            }
-            @Override public void onAdFailedToLoad(LoadAdError err) {
-                loaded = false; updateVisibility();
-                // Reintento con espera creciente (1, 2, 4… hasta 10 min). AdMob además refresca solo.
-                if (failures < 6) {
-                    long wait = Math.min(600_000L, 60_000L << failures++);
-                    ui.postDelayed(() -> { if (adView == v && !destroyed) v.loadAd(new AdRequest.Builder().build()); }, wait);
-                }
-            }
-        });
-        slot.addView(v, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT,
-            android.view.Gravity.CENTER_HORIZONTAL));
-        adView = v;
-        loadedUnit = unit;
-        loadedWidthDp = w;
-        loaded = false;
-        v.loadAd(new AdRequest.Builder().build());
+        if (!enabled || !sdkReady || adView != null || loading || destroyed) return;
+        loading = true;
+        try {
+            new BannerRequest(act.getApplicationContext())
+                .setAdFormat(BannerFormat.BANNER)
+                .setAdPreferences(new AdPreferences())
+                .load((creator, error) -> {
+                    loading = false;
+                    if (destroyed || !enabled) return;
+                    if (creator == null) { retryLater(); return; }
+                    View v = creator.create(act.getApplicationContext(), new BannerListener() {
+                        @Override public void onReceiveAd(View banner) { }
+                        @Override public void onFailedToReceiveAd(View banner) { }
+                        @Override public void onImpression(View banner) { }
+                        @Override public void onClick(View banner) { }
+                    });
+                    DisplayMetrics dm = act.getResources().getDisplayMetrics();
+                    slot.removeAllViews();
+                    slot.addView(v, new FrameLayout.LayoutParams(
+                        (int) (320 * dm.density), (int) (50 * dm.density), Gravity.CENTER_HORIZONTAL));
+                    adView = v;
+                    failures = 0;
+                    updateVisibility();
+                    scheduleRefresh();
+                });
+        } catch (Throwable t) {
+            loading = false;
+            retryLater();
+        }
+    }
+
+    /** Sin anuncio: reintento con espera creciente (1, 2, 4… hasta 10 min). */
+    private void retryLater() {
+        if (failures >= 6 || destroyed) return;
+        long wait = Math.min(600_000L, 60_000L << failures++);
+        ui.postDelayed(this::ensureAd, wait);
+    }
+
+    /** Cada minuto, si el banner está a la vista, se cambia por uno nuevo. */
+    private void scheduleRefresh() {
+        ui.postDelayed(() -> {
+            if (destroyed || adView == null) return;
+            if (isShowing()) { dropAd(); ensureAd(); }
+            else scheduleRefresh();
+        }, BANNER_REFRESH_MS);
     }
 
     private void dropAd() {
         if (adView == null) return;
-        slot.removeView(adView);
-        adView.destroy();
+        slot.removeAllViews();
         adView = null;
-        loadedUnit = null;
-        loaded = false;
         slot.setVisibility(View.GONE);
     }
 
+    private boolean isShowing() {
+        return enabled && adView != null && !fullscreen && !activityPaused && !(hideOnPlayer && onPlayer);
+    }
+
     private void updateVisibility() {
-        boolean show = enabled && adView != null && loaded && !fullscreen && !(hideOnPlayer && onPlayer);
+        boolean show = enabled && adView != null && !fullscreen && !(hideOnPlayer && onPlayer);
         slot.setVisibility(show ? View.VISIBLE : View.GONE);
-        // Oculto (reproductor, pantalla completa): se pausa para no cargar anuncios ni gastar memoria.
-        if (adView != null) { if (show && !activityPaused) adView.resume(); else adView.pause(); }
-    }
-
-    private int widthDp() {
-        DisplayMetrics dm = act.getResources().getDisplayMetrics();
-        int px = content.getWidth() > 0 ? content.getWidth() : dm.widthPixels;
-        return Math.max(320, (int) (px / dm.density));
-    }
-
-    private void startSdk() {
-        if (sdkStarted) return;
-        sdkStarted = true;
-        // Se inicia en segundo plano (Google lo recomienda para no frenar la apertura).
-        new Thread(() -> MobileAds.initialize(act.getApplicationContext(), s -> { }), "animetrix-ads-init").start();
     }
 
     private static String fetch() throws Exception {

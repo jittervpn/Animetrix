@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Privacy Sandbox de Android: la usan los SDK de anuncios (Google y Start.io). -->
+<ad-services-config>
+    <topics allowAllToAccess="true" />
+    <attribution allowAllToAccess="true" />
+    <custom-audiences allowAllToAccess="true" />
+</ad-services-config>

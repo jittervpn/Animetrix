@@ -52,6 +52,8 @@ android {
 dependencies {
     // Permite ajustar el video dentro del reproductor (pantalla completa sin franjas negras).
     implementation 'androidx.webkit:webkit:1.12.1'
-    // Google Mobile Ads: banner de AdMob + API de WebView para AdSense dentro de la app.
+    // Google Mobile Ads: solo para conectar el visor web con AdSense (registerWebView). AdMob ya no muestra anuncios.
     implementation 'com.google.android.gms:play-services-ads:25.4.0'
+    // Start.io: banner y pantalla completa de la app (App ID y encendido desde /admin).
+    implementation 'com.startapp:inapp-sdk:5.+'
 }

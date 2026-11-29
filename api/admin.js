@@ -1,6 +1,6 @@
 // ==========================================================================
 //  Panel de admin — encender/apagar Películas, Series y Anime,
-//  y el video publicitario (HilltopAds) antes de cada episodio.
+//  el video publicitario (HilltopAds) antes de cada episodio y Start.io en la app.
 //  Entra en /admin, escribe tu clave (ADMIN_SECRET) y usa los interruptores.
 //  La clave nunca viaja en la URL: va en una cabecera y se valida en servidor.
 // ==========================================================================
@@ -176,6 +176,42 @@ button{font:inherit;cursor:pointer}
       <p class="err" id="e4"></p><p class="ok" id="o4"></p>
     </div>
 
+    <div class="sec" id="siosec">
+      <h2>Start.io · App Android <span class="pill" id="sst">—</span></h2>
+      <p class="sub" style="margin:0">Anuncios de Start.io dentro de la app (reemplazan a AdMob). Los cambios llegan a la app en ~1 minuto, sin publicar un APK nuevo.</p>
+      <div class="row" style="border-top:0">
+        <div><b>Banner</b><div class="st" id="sbon">—</div></div>
+        <button class="sw" id="sw-sban" aria-label="Mostrar banner de Start.io"></button>
+      </div>
+      <div class="field">
+        <label for="spos">Posición del banner</label>
+        <select id="spos"><option value="bottom">Abajo</option><option value="top">Arriba</option></select>
+      </div>
+      <div class="row">
+        <div><b>Ocultar banner en el reproductor</b><div class="st" style="color:#9aa3b2">No mostrarlo mientras se ve un video</div></div>
+        <button class="sw" id="sw-shide" aria-label="Ocultar banner en el reproductor"></button>
+      </div>
+      <div class="row">
+        <div><b>Pantalla completa al tocar Ver</b><div class="st" id="sion">—</div></div>
+        <button class="sw" id="sw-sint" aria-label="Mostrar anuncio de pantalla completa de Start.io"></button>
+      </div>
+      <div class="field">
+        <label for="severy">Como máximo uno cada</label>
+        <select id="severy"><option value="1">1 minuto</option><option value="2">2 minutos</option><option value="5">5 minutos</option><option value="10">10 minutos</option><option value="15">15 minutos</option><option value="30">30 minutos</option><option value="60">1 hora</option></select>
+        <p class="hint">Cuando sale este anuncio, ese episodio no pasa además el video de HilltopAds (nunca dos anuncios seguidos).</p>
+      </div>
+      <div class="row">
+        <div><b>Modo prueba</b><div class="st" style="color:#9aa3b2">Anuncios de prueba de Start.io (para revisar que se vean)</div></div>
+        <button class="sw" id="sw-stest" aria-label="Modo prueba de Start.io"></button>
+      </div>
+      <div class="field">
+        <label for="sapp">App ID de Start.io</label>
+        <input id="sapp" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="210948852">
+        <p class="hint">portal.start.io → Apps. Son solo números.</p>
+      </div>
+      <button class="btn" id="ssave">Guardar Start.io</button>
+      <p class="err" id="e6"></p><p class="ok" id="o6"></p>
+    </div>
     <div class="sec" id="vastsec">
       <h2>Video antes del episodio (HilltopAds) <span class="pill" id="vst">—</span></h2>
       <p class="sub" style="margin:0">Anuncio de video (VAST) que se pasa al tocar Ver, antes de que arranque el episodio. Funciona en la web y en la app. Si el anuncio no llega en unos segundos, el episodio arranca igual.</p>
@@ -238,7 +274,33 @@ function setSw(el,on){el.classList.toggle('active',!!on);el.dataset.on=on?'1':''
 function swOn(el){return el.dataset.on==='1'}
 function pill(el,en,test){if(!en){el.textContent='Apagado';el.className='pill'}else if(test){el.textContent='Prueba';el.className='pill test'}else{el.textContent='En vivo';el.className='pill live'}}
 // AdMob se quitó: la app ya no muestra sus anuncios. Esta config guarda solo el video de HilltopAds.
-function renderAds(a){ADS=a||{};renderVast(ADS)}
+function renderAds(a){ADS=a||{};renderVast(ADS);renderSio(ADS)}
+function sioStatus(){
+  const b=swOn($('#sw-sban')),i=swOn($('#sw-sint')),t=swOn($('#sw-stest'));
+  pill($('#sst'),b||i,t);
+  const sb=$('#sbon');sb.textContent=b?'Activo':'Desactivado';sb.className='st '+(b?'on':'off');
+  const si=$('#sion');si.textContent=i?'Activo':'Desactivado';si.className='st '+(i?'on':'off');
+}
+function renderSio(a){
+  a=a||{};setSw($('#sw-sban'),a.sioBanner);setSw($('#sw-shide'),a.sioHideOnPlayer!==false);
+  setSw($('#sw-sint'),a.sioInter);setSw($('#sw-stest'),a.sioTest);
+  $('#spos').value=a.sioPosition==='top'?'top':'bottom';
+  const ev=String(a.sioInterEvery||5);$('#severy').value=[...$('#severy').options].some(o=>o.value===ev)?ev:'5';
+  $('#sapp').value=a.sioAppId||'';$('#sapp').classList.remove('bad');sioStatus();
+}
+for(const id of ['#sw-sban','#sw-shide','#sw-sint','#sw-stest'])$(id).onclick=()=>{setSw($(id),!swOn($(id)));sioStatus();$('#o6').textContent='Tienes cambios sin guardar'};
+for(const id of ['#spos','#severy','#sapp'])$(id).addEventListener('change',()=>{$('#o6').textContent='Tienes cambios sin guardar'});
+$('#ssave').onclick=async()=>{
+  $('#e6').textContent='';$('#o6').textContent='';
+  const app=$('#sapp').value.trim();const okApp=/^\\d{6,12}$/.test(app);$('#sapp').classList.toggle('bad',!okApp);
+  if(!okApp){$('#e6').textContent='El App ID de Start.io son solo números (portal.start.io → Apps)';return}
+  const ads={...ADS,enabled:false,interEnabled:false,sioAppId:app,sioBanner:swOn($('#sw-sban')),sioHideOnPlayer:swOn($('#sw-shide')),
+    sioPosition:$('#spos').value,sioInter:swOn($('#sw-sint')),sioInterEvery:Number($('#severy').value),sioTest:swOn($('#sw-stest'))};
+  $('#ssave').disabled=true;
+  try{const d=await call({action:'ads',ads});renderAds(d.ads);$('#o6').textContent='Guardado ✓'}
+  catch(ex){if(ex.message==='401'){logout()}else{$('#e6').textContent=ex.message}}
+  finally{$('#ssave').disabled=false}
+};
 function vastStatus(){
   const on=swOn($('#sw-ven'));pill($('#vst'),on,false);
   const v=$('#von');v.textContent=on?'Activo':'Desactivado';v.className='st '+(on?'on':'off');

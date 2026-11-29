@@ -5,33 +5,35 @@ import android.content.SharedPreferences;
 import android.os.Handler;
 import android.os.Looper;
 
-import com.google.android.gms.ads.AdError;
-import com.google.android.gms.ads.AdRequest;
-import com.google.android.gms.ads.FullScreenContentCallback;
-import com.google.android.gms.ads.LoadAdError;
-import com.google.android.gms.ads.interstitial.InterstitialAd;
-import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
+import com.startapp.sdk.adsbase.Ad;
+import com.startapp.sdk.adsbase.StartAppAd;
+import com.startapp.sdk.adsbase.adlisteners.AdDisplayListener;
+import com.startapp.sdk.adsbase.adlisteners.AdEventListener;
 
 import org.json.JSONObject;
 
+import java.util.function.Consumer;
+
 /**
- * Intersticial de AdMob antes de reproducir un video (la "pre-roll" de la app).
+ * Anuncio de pantalla completa de Start.io antes de reproducir un video.
  *
  * Se carga de antemano; al abrir el reproductor (/ver), si hay uno listo y ya pasó el
  * tiempo mínimo configurado en /admin, se muestra y al cerrarlo empieza el video.
  * Si no hay anuncio listo, el video abre directo: nunca se hace esperar al usuario.
+ * Cuando sí se mostró, la página /ver no pasa además el video de HilltopAds.
  */
 final class AdInterstitial {
 
-    private static final long MAX_AGE_MS = 55 * 60_000L;   // AdMob invalida un intersticial cargado tras 1 h
+    private static final long MAX_AGE_MS = 30 * 60_000L;   // un anuncio cargado hace mucho se descarta y se pide otro
 
     private final Activity act;
     private final SharedPreferences prefs;
     private final Handler ui = new Handler(Looper.getMainLooper());
 
-    private String unit;
+    private boolean enabled;
+    private boolean sdkReady;
     private long everyMs = 5 * 60_000L;
-    private InterstitialAd ad;
+    private StartAppAd ad;
     private long loadedAt;
     private boolean loading;
     private boolean showing;
@@ -44,37 +46,59 @@ final class AdInterstitial {
         this.prefs = prefs;
     }
 
-    /** Aplica la config de /api/app-config (objeto "inter", o null si está apagado). */
-    void configure(JSONObject c, String appId) {
-        String u = c == null ? "" : c.optString("unit", "");
-        boolean test = c != null && c.optBoolean("test", true);
-        boolean ok = u.startsWith("ca-app-pub-") && u.contains("/") && (test || samePublisher(u, appId));
-        if (!ok) { unit = null; ad = null; return; }
+    /** Aplica la config de /api/app-config (startio.inter, o null si está apagado). */
+    void configure(JSONObject c) {
+        if (c == null) { enabled = false; ad = null; return; }
+        enabled = true;
         everyMs = Math.max(1, Math.min(120, c.optInt("every", 5))) * 60_000L;
-        if (!u.equals(unit)) { unit = u; ad = null; failures = 0; }
+        preload();
+    }
+
+    /** El SDK de Start.io terminó de iniciar: ya se puede pedir el primer anuncio. */
+    void onSdkReady() {
+        sdkReady = true;
         preload();
     }
 
     /**
-     * Llamar antes de abrir el reproductor. Si muestra el anuncio devuelve true y ejecuta
-     * {@code then} al cerrarlo; si no, devuelve false y la navegación sigue normal.
+     * Llamar antes de abrir el reproductor. Si muestra el anuncio devuelve true y, al cerrarlo,
+     * ejecuta {@code then} con true (se vio) o false (no se pudo mostrar). Si devuelve false,
+     * la navegación sigue normal.
      */
-    boolean showBefore(Runnable then) {
-        if (unit == null || showing || destroyed) return false;
+    boolean showBefore(Consumer<Boolean> then) {
+        if (!enabled || !sdkReady || showing || destroyed) return false;
         if (System.currentTimeMillis() - prefs.getLong("inter_last", 0) < everyMs) return false;
         if (ad == null || System.currentTimeMillis() - loadedAt > MAX_AGE_MS) { ad = null; preload(); return false; }
 
-        InterstitialAd a = ad;
+        StartAppAd a = ad;
         ad = null;
         showing = true;
-        a.setFullScreenContentCallback(new FullScreenContentCallback() {
-            @Override public void onAdShowedFullScreenContent() {
-                prefs.edit().putLong("inter_last", System.currentTimeMillis()).apply();
-            }
-            @Override public void onAdDismissedFullScreenContent() { done(then); }
-            @Override public void onAdFailedToShowFullScreenContent(AdError e) { done(then); }
-        });
-        a.show(act);
+        final boolean[] seen = { false };
+        final boolean[] finished = { false };
+        Runnable finish = () -> {
+            if (finished[0]) return;
+            finished[0] = true;
+            showing = false;
+            if (!destroyed) then.accept(seen[0]);
+            // El siguiente se precarga al salir del reproductor (setOnPlayer(false)), no durante el video.
+        };
+        try {
+            a.showAd(new AdDisplayListener() {
+                @Override public void adHidden(Ad x) { ui.post(finish); }
+                @Override public void adDisplayed(Ad x) {
+                    seen[0] = true;
+                    prefs.edit().putLong("inter_last", System.currentTimeMillis()).apply();
+                }
+                @Override public void adClicked(Ad x) { }
+                @Override public void adNotDisplayed(Ad x) { ui.post(finish); }
+            });
+        } catch (Throwable t) {
+            finish.run();
+        }
+        // Red de seguridad: si el anuncio no aparece en 8 s, o el SDK nunca avisa que se cerró
+        // (2 min), el video se abre igual.
+        ui.postDelayed(() -> { if (!seen[0]) finish.run(); }, 8_000L);
+        ui.postDelayed(finish, 120_000L);
         return true;
     }
 
@@ -90,36 +114,33 @@ final class AdInterstitial {
         ad = null;
     }
 
-    private void done(Runnable then) {
-        showing = false;
-        if (!destroyed) then.run();
-        // El siguiente se precarga al salir del reproductor (setOnPlayer(false)), no durante el video.
-    }
-
     private void preload() {
-        if (unit == null || ad != null || loading || destroyed || onPlayer) return;
+        if (!enabled || !sdkReady || ad != null || loading || destroyed || onPlayer) return;
         loading = true;
-        final String forUnit = unit;
-        InterstitialAd.load(act, forUnit, new AdRequest.Builder().build(), new InterstitialAdLoadCallback() {
-            @Override public void onAdLoaded(InterstitialAd loaded) {
-                loading = false;
-                if (destroyed || !forUnit.equals(unit)) return;
-                ad = loaded; loadedAt = System.currentTimeMillis(); failures = 0;
-            }
-            @Override public void onAdFailedToLoad(LoadAdError e) {
-                loading = false;
-                // Reintento con espera creciente (1, 2, 4… hasta 15 min).
-                if (failures < 6 && !destroyed) {
-                    long wait = Math.min(900_000L, 60_000L << failures++);
-                    ui.postDelayed(AdInterstitial.this::preload, wait);
+        final StartAppAd a = new StartAppAd(act);
+        try {
+            a.loadAd(new AdEventListener() {
+                @Override public void onReceiveAd(Ad x) {
+                    ui.post(() -> {
+                        loading = false;
+                        if (destroyed || !enabled) return;
+                        ad = a; loadedAt = System.currentTimeMillis(); failures = 0;
+                    });
                 }
-            }
-        });
-    }
-
-    private static boolean samePublisher(String unitId, String appId) {
-        if (appId == null) return false;
-        int a = unitId.indexOf('/'), b = appId.indexOf('~');
-        return a > 0 && b > 0 && unitId.substring(0, a).equals(appId.substring(0, b));
+                @Override public void onFailedToReceiveAd(Ad x) {
+                    // No se vuelve a pedir desde acá (Start.io lo pide así): se reintenta más tarde,
+                    // con espera creciente (1, 2, 4… hasta 15 min).
+                    ui.post(() -> {
+                        loading = false;
+                        if (failures < 6 && !destroyed) {
+                            long wait = Math.min(900_000L, 60_000L << failures++);
+                            ui.postDelayed(AdInterstitial.this::preload, wait);
+                        }
+                    });
+                }
+            });
+        } catch (Throwable t) {
+            loading = false;
+        }
     }
 }
