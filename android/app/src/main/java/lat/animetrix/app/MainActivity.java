@@ -506,9 +506,29 @@ public class MainActivity extends Activity {
 
     /** ¿Se bloquea esta petición del reproductor? (y la cuenta, para saber si el bloqueador frenó el video) */
     private boolean blockPlayer(WebResourceRequest req) {
-        if (!fromPlayer(req) || !AdBlocker.blocks(blockMode, req.getUrl())) return false;
+        if (!fromPlayer(req) || fromOwnPage(req) || !AdBlocker.blocks(blockMode, req.getUrl())) return false;
         blockedOnPage.incrementAndGet();
         return true;
+    }
+
+    /**
+     * Pedidos hechos por la propia página /ver (no por el iframe del reproductor): son el video
+     * publicitario de Animetrix (VAST de HilltopAds) y no se bloquean. Los anuncios de los
+     * reproductores externos llevan como Referer el dominio del reproductor, no animetrix.lat.
+     */
+    private boolean fromOwnPage(WebResourceRequest req) {
+        String ref = req.getRequestHeaders() == null ? null : req.getRequestHeaders().get("Referer");
+        if (ref == null || ref.isEmpty()) return false;
+        try { return isOwnHttps(Uri.parse(ref)); } catch (Exception e) { return false; }
+    }
+
+    /** "Más información" del video publicitario: se abre en el navegador (solo enlaces web). */
+    private void openAdClick(String target) {
+        if (target == null) return;
+        Uri t = Uri.parse(target);
+        if (!"https".equalsIgnoreCase(t.getScheme()) && !"http".equalsIgnoreCase(t.getScheme())) return;
+        if (t.getHost() == null || isOwnHost(t.getHost())) return;
+        openExternal(t);
     }
 
     /** ¿La petición viene del reproductor de video (página /ver o el iframe de InkaCat)? */
@@ -638,7 +658,11 @@ public class MainActivity extends Activity {
             // Ventana principal: solo animetrix.lat por HTTPS. Telegram se abre en su app (solo si el usuario tocó).
             // Todo lo demás es un anuncio o redirección → bloqueado.
             if (isOwnHttps(u) && "/compartir".equals(u.getPath())) { shareTitle(u); return true; }
-            if (isOwnHttps(u) && "/app-accion".equals(u.getPath())) { appAction(u.getQueryParameter("a")); return true; }
+            if (isOwnHttps(u) && "/app-accion".equals(u.getPath())) {
+                if ("anuncio".equals(u.getQueryParameter("a"))) openAdClick(u.getQueryParameter("u"));
+                else appAction(u.getQueryParameter("a"));
+                return true;
+            }
             // Antes de abrir el reproductor: intersticial de AdMob (si está activo y ya pasó el tiempo mínimo).
             if (isOwnHttps(u) && u.getPath() != null && u.getPath().startsWith("/ver") && banner != null
                 && banner.showBeforePlayer(() -> { if (web != null) web.loadUrl(u.toString()); })) return true;

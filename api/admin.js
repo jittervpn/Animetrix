@@ -230,6 +230,31 @@ button{font:inherit;cursor:pointer}
       <p class="hint" style="text-align:center">Los interruptores no se aplican hasta que tocas <b>Guardar AdMob</b>.</p>
       <p class="err" id="e3"></p><p class="ok" id="o3"></p>
     </div>
+    <div class="sec" id="vastsec">
+      <h2>Video antes del episodio (HilltopAds) <span class="pill" id="vst">—</span></h2>
+      <p class="sub" style="margin:0">Anuncio de video (VAST) que se pasa al tocar Ver, antes de que arranque el episodio. Funciona en la web y en la app. Si el anuncio no llega en unos segundos, el episodio arranca igual.</p>
+      <div class="row" style="border-top:0">
+        <div><b>Mostrar video</b><div class="st" id="von">—</div></div>
+        <button class="sw" id="sw-ven" aria-label="Mostrar video antes del episodio"></button>
+      </div>
+      <div class="field">
+        <label for="vurl">Link VAST</label>
+        <input id="vurl" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://…">
+        <p class="hint">HilltopAds → Manage Site &amp; Zones → tu zona Video VAST → código <b>VAST</b> (no el de Google IMA).</p>
+      </div>
+      <div class="field">
+        <label for="vevery">Frecuencia</label>
+        <select id="vevery"><option value="0">Antes de cada video</option><option value="2">Como máximo uno cada 2 minutos</option><option value="5">Uno cada 5 minutos</option><option value="10">Uno cada 10 minutos</option><option value="15">Uno cada 15 minutos</option><option value="30">Uno cada 30 minutos</option><option value="60">Uno por hora</option></select>
+      </div>
+      <div class="field">
+        <label for="vskip">Botón "Saltar anuncio"</label>
+        <select id="vskip"><option value="5">A los 5 segundos</option><option value="10">A los 10 segundos</option><option value="15">A los 15 segundos</option><option value="0">Sin botón (se ve completo)</option></select>
+        <p class="hint">Si el anuncio trae su propio tiempo para saltar, se usa ese.</p>
+      </div>
+      <p class="note">Los cambios tardan hasta 10 minutos en llegar a todos (caché de las páginas). Si también tienes encendido el intersticial de AdMob, se verían dos anuncios seguidos.</p>
+      <button class="btn" id="vsave">Guardar video</button>
+      <p class="err" id="e5"></p><p class="ok" id="o5"></p>
+    </div>
     <p class="foot">Sesión solo en este dispositivo · <a href="#" id="out">Salir</a></p>
   </div>
 </div>
@@ -285,7 +310,7 @@ function renderAds(a){
   const ev=String(ADS.interEvery||5);$('#ievery').value=[...$('#ievery').options].some(o=>o.value===ev)?ev:'5';
   $('#appid').value=ADS.appId||'';$('#unit').value=ADS.bannerId||'';$('#pos').value=ADS.position||'bottom';
   $('#appid').classList.remove('bad');$('#unit').classList.remove('bad');
-  adsStatus();
+  adsStatus();renderVast(ADS);
 }
 for(const id of ['#sw-en','#sw-test','#sw-play','#sw-ien','#sw-itest'])$(id).onclick=()=>{setSw($(id),!swOn($(id)));adsStatus();dirty()};
 function dirty(){const o=$('#o3');o.textContent='Tienes cambios sin guardar';o.className='ok dirty'}
@@ -301,13 +326,37 @@ $('#save').onclick=async()=>{
   if(!checkField($('#iunit'),UNIT_RE)){$('#e3').textContent='Revisa el ID del intersticial (formato ca-app-pub-…/…)';return}
   const ads={enabled:swOn($('#sw-en')),test:swOn($('#sw-test')),hideOnPlayer:swOn($('#sw-play')),
     appId:$('#appid').value.trim(),bannerId:$('#unit').value.trim(),position:$('#pos').value,
-    interEnabled:swOn($('#sw-ien')),interTest:swOn($('#sw-itest')),interId:$('#iunit').value.trim(),interEvery:Number($('#ievery').value)};
+    interEnabled:swOn($('#sw-ien')),interTest:swOn($('#sw-itest')),interId:$('#iunit').value.trim(),interEvery:Number($('#ievery').value),
+    vastEnabled:ADS.vastEnabled,vastUrl:ADS.vastUrl,vastEvery:ADS.vastEvery,vastSkip:ADS.vastSkip};
   const appChanged=ads.appId!==(ADS.appId||'');
   $('#save').disabled=true;
   try{const d=await call({action:'ads',ads});renderAds(d.ads);
     $('#o3').textContent=appChanged?'Guardado. El nuevo App ID se aplica en el próximo build del APK.':'Guardado ✓'}
   catch(ex){if(ex.message==='401'){logout()}else{$('#e3').textContent=ex.message}}
   finally{$('#save').disabled=false}
+};
+function vastStatus(){
+  const on=swOn($('#sw-ven'));pill($('#vst'),on,false);
+  const v=$('#von');v.textContent=on?'Activo':'Desactivado';v.className='st '+(on?'on':'off');
+}
+function renderVast(a){
+  a=a||{};setSw($('#sw-ven'),a.vastEnabled);$('#vurl').value=a.vastUrl||'';$('#vurl').classList.remove('bad');
+  const pick=(el,val,def)=>{const v=String(val??def);el.value=[...el.options].some(o=>o.value===v)?v:String(def)};
+  pick($('#vevery'),a.vastEvery,0);pick($('#vskip'),a.vastSkip,5);vastStatus();
+}
+$('#sw-ven').onclick=()=>{setSw($('#sw-ven'),!swOn($('#sw-ven')));vastStatus();$('#o5').textContent='Tienes cambios sin guardar'};
+for(const id of ['#vurl','#vevery','#vskip'])$(id).addEventListener('change',()=>{$('#o5').textContent='Tienes cambios sin guardar'});
+$('#vsave').onclick=async()=>{
+  $('#e5').textContent='';$('#o5').textContent='';
+  const url=$('#vurl').value.trim();
+  const okUrl=!url||/^https:\\/\\/[^\\s]+$/.test(url);$('#vurl').classList.toggle('bad',!okUrl);
+  if(!okUrl){$('#e5').textContent='El link VAST debe empezar con https:// (cópialo tal cual de HilltopAds)';return}
+  if(swOn($('#sw-ven'))&&!url){$('#e5').textContent='Pega el link VAST para poder mostrar el video';return}
+  const ads={...ADS,vastEnabled:swOn($('#sw-ven')),vastUrl:url,vastEvery:Number($('#vevery').value),vastSkip:Number($('#vskip').value)};
+  $('#vsave').disabled=true;
+  try{const d=await call({action:'ads',ads});renderAds(d.ads);$('#o5').textContent='Guardado ✓'}
+  catch(ex){if(ex.message==='401'){logout()}else{$('#e5').textContent=ex.message}}
+  finally{$('#vsave').disabled=false}
 };
 function renderStatus(s){
   s=s||{};const p=$('#stp');
