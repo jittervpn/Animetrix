@@ -30,6 +30,13 @@
   const ICON = {
     play: 'M7 4.5v15l13-7.5z', plus: 'M12 5v14M5 12h14', check: 'm5 12 5 5 9-10',
     close: 'M6 6l12 12M18 6 6 18', left: 'M15 5l-7 7 7 7', right: 'm9 5 7 7-7 7',
+    info: 'M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18zM12 11v5M12 7.5v.01', search: 'M11 4a7 7 0 1 0 0 14 7 7 0 1 0 0-14zm9 16-3.5-3.5',
+  };
+  /** Ícono de "reproducir" dentro de un círculo (botón Ver ahora de la app). */
+  const playCircle = () => {
+    const s = svg('M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18z'); s.classList.add('ic-pc');
+    const t = document.createElementNS('http://www.w3.org/2000/svg', 'path'); t.setAttribute('d', 'M10 8.3v7.4l6-3.7z'); t.setAttribute('class', 'tri');
+    s.append(t); return s;
   };
   const safeImg = (u) => (typeof u === 'string' && /^https:\/\/image\.tmdb\.org\//.test(u) ? u : null);
   const sized = (u, w) => u && u.replace(/\/t\/p\/(w\d+|original)\//, '/t/p/' + w + '/');
@@ -40,7 +47,8 @@
     get(k, d) { try { const v = JSON.parse(localStorage.getItem('ax_' + k)); return v ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem('ax_' + k, JSON.stringify(v)); } catch { /* sin almacenamiento */ } },
   };
-  const slim = (it) => ({ type: it.type, tmdb: it.tmdb, title: String(it.title || '').slice(0, 140), year: it.year || null, poster: safeImg(it.poster) });
+  const slim = (it) => ({ type: it.type, tmdb: it.tmdb, title: String(it.title || '').slice(0, 140), year: it.year || null, poster: safeImg(it.poster),
+    backdrop: safeImg(it.backdrop), episodes: Number.isInteger(it.episodes) && it.episodes > 0 ? it.episodes : null });
   const keyOf = (it) => it.type + ':' + it.tmdb;
   const favs = {
     all: () => store.get('list', []).filter((x) => x && TYPES[x.type] && Number.isInteger(x.tmdb)),
@@ -140,7 +148,12 @@
 
   async function viewHome() {
     const root = app();
-    if (!$('.sk-hero', root)) root.replaceChildren(h('div', { class: 'hero sk-hero' }), skeletonRow(), skeletonRow());
+    if (IN_APP) {
+      if (!$('.hcard', root)) {
+        root.replaceChildren(searchPill(''), h('div', { class: 'greet', id: 'greet' }), h('div', { class: 'hcard sk-hcard' }, h('div', { class: 'hcard-media sk' })), skeletonRow());
+        paintGreeting();
+      }
+    } else if (!$('.sk-hero', root)) root.replaceChildren(h('div', { class: 'hero sk-hero' }), skeletonRow(), skeletonRow());
     else root.append(skeletonRow(), skeletonRow());
     const [homeRes, atxRes] = await Promise.allSettled([api('home', {}), api('atx-catalog', {})]);
     if (view !== 'home') return;
@@ -154,6 +167,23 @@
     const all = [...(lists.movie || []), ...(lists.anime || []), ...(lists.serie || [])];
     if (!all.length) { root.replaceChildren(h('div', { class: 'empty' }, h('h2', {}, 'Catálogo vacío'), h('p', {}, 'Todavía no hay títulos disponibles.'))); return; }
     const feat = d.featured || all[0];
+    if (IN_APP) {
+      // Inicio de la app: buscador, saludo, destacado en tarjeta grande y "Seguir viendo" con avance.
+      root.replaceChildren(...[
+        searchPill(''), h('div', { class: 'greet', id: 'greet' }),
+        heroCard(feat),
+        continueRow(seen.all(), all),
+        row('Películas', lists.movie || [], '#/peliculas'),
+        row('Series', lists.serie || [], '#/series'),
+        row('Anime', lists.anime || [], '#/anime'),
+        row('Mejor valorados', [...all].filter((x) => x.rating >= 7).sort((a, b) => b.rating - a.rating).slice(0, 20)),
+        row('Mi lista', favs.all(), '#/mi-lista'),
+      ].filter(Boolean));
+      paintGreeting();
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1200));
+      idle(() => Object.keys(TYPES).forEach((t) => api('all', { type: t }).catch(() => {})));
+      return;
+    }
     root.replaceChildren(...[
       hero(feat), h('div', { class: 'greet', id: 'greet' }),
       row('Seguir viendo', seen.all(), null, (it) => (it.type !== 'movie' && it.ep ? 'T' + it.se + ' · E' + it.ep : null)),
@@ -190,6 +220,65 @@
         h('div', { class: 'actions' },
           h('a', { class: 'btn primary lg', href: watchUrl(it, resume?.se, resume?.ep) }, svg(ICON.play), resume ? 'Continuar' : 'Ver ahora'),
           h('a', { class: 'btn glass lg', href: '#/titulo/' + it.type + '/' + it.tmdb }, 'Más info'))));
+  }
+
+  /* ---------- inicio de la app ---------- */
+  /** Destacado en tarjeta grande (imagen alta) con los botones debajo. */
+  function heroCard(it) {
+    const src = safeImg(it.backdrop) || safeImg(it.poster);
+    const resume = seen.get(it);
+    const extra = it.type === 'movie' ? (it.runtime ? fmtRuntime(it.runtime) : null) : (it.episodes ? it.episodes + ' eps' : null);
+    const chip = [it.year, (it.genres || [])[0], extra].filter(Boolean).join(' • ');
+    const info = '#/titulo/' + it.type + '/' + it.tmdb;
+    return h('section', { class: 'hcard' },
+      h('a', { class: 'hcard-media', href: info, 'aria-label': 'Más info de ' + it.title },
+        src ? h('img', { src: big(src), alt: '', fetchpriority: 'high', decoding: 'async' }) : null,
+        h('div', { class: 'hcard-cap' }, h('h1', {}, it.title), chip ? h('span', { class: 'hcard-chip' }, chip) : null)),
+      h('div', { class: 'hcard-actions' },
+        h('a', { class: 'btn primary', href: watchUrl(it, resume?.se, resume?.ep) }, playCircle(), resume ? 'Continuar' : 'Ver ahora'),
+        h('a', { class: 'btn outline', href: info }, svg(ICON.info), 'Más info')));
+  }
+
+  /** "Seguir viendo": tarjetas horizontales que abren directo el reproductor, con barra de avance por episodios. */
+  function continueRow(items, catalog) {
+    if (!items.length) return null;
+    const byKey = new Map(catalog.map((x) => [keyOf(x), x]));
+    const cards = items.slice(0, 12).map((it) => {
+      const full = byKey.get(keyOf(it)) || {};
+      const img = safeImg(it.backdrop) || safeImg(full.backdrop) || safeImg(it.poster) || safeImg(full.poster);
+      const total = it.episodes || full.episodes || null;
+      let sub; let pct = null;
+      if (it.type !== 'movie' && it.ep) {
+        sub = 'T' + (it.se || 1) + ':E' + it.ep;
+        if (total && (it.se || 1) === 1 && it.ep <= total) {
+          pct = Math.max(4, Math.round((it.ep / total) * 100));
+          const left = total - it.ep;
+          sub += left > 0 ? ' • ' + (left === 1 ? 'falta 1' : 'faltan ' + left) : ' • último';
+        }
+      } else sub = [SINGULAR[it.type], it.year].filter(Boolean).join(' • ');
+      return h('a', { class: 'ccard', href: watchUrl(it, it.se, it.ep), 'aria-label': 'Seguir viendo ' + it.title },
+        h('div', { class: 'ccard-img' + (img && !(it.backdrop || full.backdrop) ? ' is-poster' : '') },
+          img ? h('img', { src: sized(img, img === safeImg(it.poster) || img === safeImg(full.poster) ? 'w342' : 'w300'), alt: '', loading: 'lazy', decoding: 'async' }) : poster(it),
+          h('span', { class: 'card-play' }, svg(ICON.play))),
+        h('div', { class: 'ccard-body' },
+          h('strong', {}, it.title),
+          pct != null ? h('div', { class: 'ccard-bar', role: 'progressbar', 'aria-valuenow': pct, 'aria-valuemin': 0, 'aria-valuemax': 100 }, h('i', { style: 'width:' + pct + '%' })) : null,
+          h('span', {}, sub)));
+    });
+    return h('section', { class: 'row crow' },
+      h('header', { class: 'row-head' }, h('h2', {}, 'Seguir viendo'),
+        h('a', { class: 'row-more', href: '#/mi-lista' }, 'Ver todo ', svg(ICON.right))),
+      h('div', { class: 'row-track' }, cards));
+  }
+
+  /** Buscador grande del inicio de la app (la barra superior de la app no lleva buscador). */
+  function searchPill(value) {
+    const input = h('input', { type: 'search', name: 'q', placeholder: 'Buscar anime, películas, series…', maxlength: 60, autocomplete: 'off', 'aria-label': 'Buscar', value: value || '' });
+    return h('form', { class: 'home-search', role: 'search', onsubmit: (e) => {
+      e.preventDefault();
+      const q = input.value.trim().replace(/[<>]/g, '').slice(0, 60);
+      if (q.length >= 2) location.hash = '#/buscar/' + encodeURIComponent(q);
+    } }, svg(ICON.search), input);
   }
 
   const filters = { movie: {}, serie: {}, anime: {} };
@@ -287,7 +376,7 @@
     const atxItems = atxRes.status === 'fulfilled' ? Object.values(atxRes.value.lists || {}).flat() : [];
     const items = [...(res.status === 'fulfilled' ? res.value.flatMap((r) => (r.status === 'fulfilled' ? r.value.items || [] : [])) : []), ...atxItems]
       .filter((it) => fold(it.title).includes(fq) || (it.genres || []).some((g) => fold(g) === fq) || String(it.year) === q.trim());
-    const sec = h('section', { class: 'page' }, title(),
+    const sec = h('section', { class: 'page' }, IN_APP ? searchPill(q) : null, title(),
       h('p', { class: 'page-count' }, h('strong', {}, String(items.length)), items.length === 1 ? ' resultado' : ' resultados'));
     sec.append(items.length ? h('div', { class: 'grid' }, items.map((it) => card(it)))
       : h('div', { class: 'empty' }, h('p', {}, 'No encontramos nada con ese nombre. Prueba con otra palabra, un año o un género.'), requestCard(q)));
@@ -527,7 +616,7 @@
         if (last) { location.replace(watchUrl(last, last.se, last.ep)); return; }
         view = 'home'; await viewHome(); toast('Todavía no empezaste nada. ¡Elige algo para ver!');
       }
-      else if (parts[0] === 'buscar' && !parts[1]) { nav = ''; view = 'home'; await viewHome(); setTimeout(() => $('#q')?.focus(), 200); }
+      else if (parts[0] === 'buscar' && !parts[1]) { nav = ''; view = 'home'; await viewHome(); setTimeout(() => (IN_APP ? $('.home-search input') : $('#q'))?.focus(), 200); }
       else if (parts[0] === 'azar') {
         const d = await api('home');
         const all = Object.values(d.lists || {}).flat().filter((x) => x && TYPES[x.type] && x.tmdb);
@@ -884,7 +973,15 @@
   function paintGreeting() {
     const el = $('#greet'); if (!el) return;
     const g = greeting();
-    el.replaceChildren(h('strong', {}, g.title + ' 👋'), h('span', {}, g.sub));
+    el.replaceChildren(h('strong', {}, IN_APP ? g.title : g.title + ' 👋'), h('span', {}, IN_APP ? '¿Qué quieres ver hoy?' : g.sub));
+    paintAvatar();
+  }
+  /** Inicial del nombre en el botón redondo de la barra de la app (abre el menú). */
+  function paintAvatar() {
+    const tx = $('#avatarTx'); if (!tx) return;
+    const n = userName();
+    tx.textContent = n ? n.charAt(0).toUpperCase() : '';
+    $('#avatarBtn')?.classList.toggle('no-name', !n);
   }
 
   /* ---------- aviso breve (toast) ---------- */
@@ -1007,6 +1104,8 @@
     input?.addEventListener('input', () => { clearTimeout(t); if ($('#modal')) t = setTimeout(go, 450); });
 
     initDrawer();
+    $('#avatarBtn')?.addEventListener('click', () => $('#menuBtn')?.click());
+    paintAvatar();
     if (initWatch()) return;
     if (document.body.classList.contains('legal-body')) { initContact(); resumeBanner(); return; }
 
