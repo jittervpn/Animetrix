@@ -29,7 +29,7 @@
   };
   const ICON = {
     play: 'M7 4.5v15l13-7.5z', plus: 'M12 5v14M5 12h14', check: 'm5 12 5 5 9-10',
-    close: 'M6 6l12 12M18 6 6 18', left: 'M15 5l-7 7 7 7', right: 'm9 5 7 7-7 7',
+    trash: 'M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3', close: 'M6 6l12 12M18 6 6 18', left: 'M15 5l-7 7 7 7', right: 'm9 5 7 7-7 7',
     info: 'M12 3a9 9 0 1 0 0 18 9 9 0 1 0 0-18zM12 11v5M12 7.5v.01', search: 'M11 4a7 7 0 1 0 0 14 7 7 0 1 0 0-14zm9 16-3.5-3.5',
   };
   /** Ícono de "reproducir" dentro de un círculo (botón Ver ahora de la app). */
@@ -67,6 +67,7 @@
       l.unshift({ ...slim(it), se: se ?? null, ep: ep ?? null, at: Date.now() });
       store.set('history', l.slice(0, 40));
     },
+    remove(it) { store.set('history', seen.all().filter((x) => keyOf(x) !== keyOf(it))); },
   };
 
   /* ---------- API (vía /api.php, nunca directo a InkaCat) ---------- */
@@ -388,15 +389,40 @@
     root.replaceChildren(sec);
   }
 
+  /**
+   * Mi lista y Vistos recientemente. Cada sección tiene su botón "Borrar" arriba, al lado del título
+   * (antes estaba al final de la página), y cada tarjeta una ✕ para quitar solo ese título.
+   * Todo se puede deshacer desde el aviso de abajo durante unos segundos.
+   */
   function viewList() {
     const l = favs.all();
     const hist = seen.all();
-    app().replaceChildren(h('section', { class: 'page' }, h('h1', { class: 'page-title' }, 'Mi lista'),
-      l.length ? h('div', { class: 'grid' }, l.map((it) => card(it)))
+    const head = (tag, cls, title, label, onclick) => h('div', { class: 'list-head' }, h(tag, { class: cls }, title),
+      onclick ? h('button', { class: 'btn ghost list-clear', type: 'button', onclick }, svg(ICON.trash), label) : null);
+    const tile = (it, extra, onRemove) => h('div', { class: 'ltile' }, card(it, extra),
+      h('button', { class: 'ltile-x', type: 'button', 'aria-label': 'Quitar ' + it.title, onclick: onRemove }, svg(ICON.close)));
+    const setAll = (k, v) => { store.set(k, v); viewList(); };
+    const clearFavs = () => { const prev = favs.all(); setAll('list', []); undoToast('Mi lista vacía', () => setAll('list', prev)); };
+    const clearHist = () => { const prev = seen.all(); setAll('history', []); undoToast('Historial borrado', () => setAll('history', prev)); };
+    const dropFav = (it) => { const prev = favs.all(); favs.toggle(it); viewList(); undoToast('Quitado de Mi lista', () => setAll('list', prev)); };
+    const dropSeen = (it) => { const prev = seen.all(); seen.remove(it); viewList(); undoToast('Quitado del historial', () => setAll('history', prev)); };
+    app().replaceChildren(h('section', { class: 'page' },
+      head('h1', 'page-title', 'Mi lista', 'Borrar todo', l.length ? clearFavs : null),
+      l.length ? h('div', { class: 'grid' }, l.map((it) => tile(it, null, () => dropFav(it))))
         : h('div', { class: 'empty' }, h('p', {}, 'Guarda títulos con el botón “Mi lista” y aparecerán aquí.')),
-      hist.length ? h('h2', { class: 'sub-title' }, 'Vistos recientemente') : null,
-      hist.length ? h('div', { class: 'grid' }, hist.map((it) => card(it, it.type !== 'movie' && it.ep ? 'T' + it.se + ' · E' + it.ep : null))) : null,
-      hist.length ? h('button', { class: 'btn ghost', type: 'button', onclick: () => { store.set('history', []); viewList(); } }, 'Borrar historial') : null));
+      hist.length ? head('h2', 'sub-title', 'Vistos recientemente', 'Borrar', clearHist) : null,
+      hist.length ? h('div', { class: 'grid' }, hist.map((it) => tile(it, it.type !== 'movie' && it.ep ? 'T' + it.se + ' · E' + it.ep : null, () => dropSeen(it)))) : null));
+  }
+
+  /** Aviso con botón "Deshacer" (5 s). */
+  function undoToast(msg, undo) {
+    $('.toast')?.remove();
+    let done = false;
+    const el = h('div', { class: 'toast toast-undo', role: 'status' }, h('span', {}, msg),
+      h('button', { type: 'button', onclick: () => { if (done) return; done = true; el.remove(); undo(); } }, 'Deshacer'));
+    document.body.append(el);
+    setTimeout(() => el.classList.add('out'), 5000);
+    setTimeout(() => el.remove(), 5400);
   }
 
   /* ---------- menú lateral ---------- */

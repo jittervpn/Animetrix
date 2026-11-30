@@ -762,3 +762,21 @@ html.has-cine .cine-only { display: inline-flex; }
   .apphero-cap h1 { font-size: clamp(26px, 8vw, 34px); }
   .hcard-actions .btn { height: 48px; font-size: 16px; }
 }
+
+/* Mi lista: botón Borrar arriba, al lado de cada título, y ✕ en cada tarjeta */
+.list-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.list-head .page-title, .list-head .sub-title { margin-bottom: 0; }
+.list-head + .grid, .list-head + .empty { margin-top: 16px; }
+.list-head .sub-title { margin-top: 0; }
+.list-head:not(:first-child) { margin-top: 40px; }
+.list-clear { flex: none; padding: 8px 14px; font-size: 14px; color: #ff8a8a; border-color: rgba(255,120,120,.35); }
+.list-clear svg { width: 18px; height: 18px; }
+.list-clear:active { background: rgba(255,90,90,.12); }
+.ltile { position: relative; min-width: 0; }
+.ltile-x { position: absolute; top: 6px; right: 6px; z-index: 2; width: 32px; height: 32px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; background: rgba(7,8,12,.72); color: #fff; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 0 0 1px rgba(255,255,255,.18); }
+.ltile-x svg { width: 16px; height: 16px; stroke-width: 2.6; }
+.ltile-x:active { background: #e5484d; transform: scale(.92); }
+.toast-undo { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+.toast-undo button { border: 0; background: none; color: #5b3fd6; font-weight: 900; font-size: 14px; cursor: pointer; padding: 2px 0; text-decoration: underline; text-underline-offset: 3px; }
