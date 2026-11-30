@@ -655,65 +655,72 @@ html.has-cine .cine-only { display: inline-flex; }
 .vast-sound[hidden], .vast-skip[hidden] { display: none; }
 
 /* ================= Inicio de la app (diseño nuevo) =================
-   Todo va bajo .in-app: la web sigue con su portada de siempre. */
+   Todo va bajo .in-app: la web sigue con su portada de siempre.
+   La app ya deja libre el espacio de las barras de Android (estado y navegación), así que acá
+   no se suma env(safe-area-inset-*) otra vez: eso dejaba franjas vacías arriba y abajo. */
 .top-actions { display: none; }
-.in-app .topbar, .in-app .topbar.solid { background: var(--bg); backdrop-filter: none; box-shadow: none; height: calc(66px + env(safe-area-inset-top)); gap: 10px; }
-.in-app .topbar.solid { box-shadow: 0 1px 0 var(--line); }
+.in-app { --tabbar-h: 78px; }
+.in-app .topbar { height: 66px; padding-top: 0; gap: 10px; box-shadow: none; backdrop-filter: none;
+  background: linear-gradient(180deg, rgba(7,8,12,.7), rgba(7,8,12,0)); }
+.in-app .topbar.solid { background: rgba(7,8,12,.94); backdrop-filter: blur(14px); box-shadow: 0 1px 0 var(--line); }
 .in-app .topbar .menu-btn, .in-app .topbar .search { display: none; }
-.in-app .topbar .brand { margin-left: 0; gap: 9px; }
+.in-app .topbar .brand { margin-left: 0; gap: 9px; min-width: 0; }
 .in-app .brand img { width: 32px; height: 32px; }
-.in-app .brand span { display: inline; font: 800 21px var(--display); letter-spacing: .1em; text-transform: uppercase; background: none; color: var(--acc); -webkit-text-fill-color: var(--acc); }
-.in-app .top-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
-.avatar { width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
-  background: #1b1e29; color: var(--acc); font: 800 19px var(--display); }
+.in-app .brand span { display: inline; font: 800 clamp(17px, 5.2vw, 21px) var(--display); letter-spacing: .09em; text-transform: uppercase;
+  background: none; color: var(--acc); -webkit-text-fill-color: var(--acc); text-shadow: 0 1px 10px rgba(0,0,0,.45); white-space: nowrap; }
+.in-app .top-actions { display: flex; align-items: center; gap: 10px; margin-left: auto; flex: none; }
+.avatar { width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
+  background: rgba(27,30,41,.85); color: var(--acc); font: 800 18px var(--display); backdrop-filter: blur(8px); }
 .avatar svg { display: none; width: 22px; height: 22px; color: var(--acc); }
 .avatar.no-name svg { display: block; }
 .avatar.no-name span { display: none; }
-.bell { width: 44px; height: 44px; display: grid; place-items: center; color: var(--text); }
-.bell svg { width: 26px; height: 26px; fill: currentColor; stroke-width: 1.6; }
-.bell svg path { stroke-linejoin: round; }
+.bell { width: 42px; height: 42px; display: grid; place-items: center; color: var(--text); filter: drop-shadow(0 1px 6px rgba(0,0,0,.5)); }
+.bell svg { width: 25px; height: 25px; fill: currentColor; stroke-width: 1.6; }
 
 /* buscador grande */
-.home-search { display: flex; align-items: center; gap: 12px; margin: 0 var(--pad) 22px; height: 54px; padding: 0 18px;
+.home-search { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 18px; margin: 0 0 20px;
   background: #1a1d27; border: 1px solid transparent; border-radius: 16px; transition: border-color .2s; }
 .home-search:focus-within { border-color: var(--acc); }
 .home-search svg { width: 22px; height: 22px; color: var(--muted); }
 .home-search input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font-size: 16px; font-weight: 600; }
-.home-search input::placeholder { color: #7d8396; }
+.home-search input::placeholder { color: #8b91a3; }
 .home-search input::-webkit-search-cancel-button { filter: invert(1); }
-.in-app #app > .home-search:first-child { margin-top: calc(70px + env(safe-area-inset-top)); }
 .in-app .page > .home-search { margin: 0 0 18px; }
 
-/* saludo */
-.in-app .greet { margin: 0 0 16px; gap: 4px; }
-.in-app .greet strong { font: 800 24px/1.15 var(--body); letter-spacing: -.01em; }
-.in-app .greet span { font-size: 16px; font-weight: 500; color: #a3a9ba; }
-
-/* destacado en tarjeta grande */
-.hcard { margin: 0 var(--pad) 30px; }
-.hcard-media { position: relative; display: block; height: clamp(320px, 58vh, 580px); height: clamp(320px, calc(100svh - 404px - env(safe-area-inset-top) - env(safe-area-inset-bottom)), 600px); border-radius: 22px; overflow: hidden;
-  isolation: isolate; background: radial-gradient(ellipse at 60% 30%, #23204a, var(--bg-2) 70%); box-shadow: 0 0 0 1px rgba(255,255,255,.05); }
-.hcard-media img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; animation: fadein .6s ease both; }
-.hcard-media::after { content: ''; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(0deg, rgba(7,8,12,.94) 0%, rgba(7,8,12,.55) 24%, rgba(7,8,12,0) 52%); }
-.hcard-media.sk { background: linear-gradient(100deg, var(--bg-2) 30%, #171a26 50%, var(--bg-2) 70%) 0 0/300% 100%; animation: shimmer 1.4s infinite linear; }
-.hcard-media.sk::after { display: none; }
-.hcard-cap { position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
-.hcard-cap h1 { margin: 0; font: 800 clamp(30px, 9vw, 44px)/1.05 var(--body); letter-spacing: -.025em; text-shadow: 0 2px 18px rgba(0,0,0,.6); text-wrap: balance; }
+/* primera pantalla: imagen a pantalla completa, desde arriba (detrás de ANIMETRIX) hasta los botones */
+.apphero { position: relative; isolation: isolate; display: flex; flex-direction: column;
+  min-height: calc(100vh - var(--tabbar-h)); min-height: calc(100svh - var(--tabbar-h)); margin-bottom: 26px; }
+.apphero-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; background: radial-gradient(ellipse at 60% 30%, #23204a, var(--bg) 72%); }
+.apphero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; animation: fadein .6s ease both; }
+.apphero::after { content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(7,8,12,.72) 0%, rgba(7,8,12,.38) 22%, rgba(7,8,12,0) 42%),
+              linear-gradient(0deg, var(--bg) 0%, rgba(7,8,12,.9) 16%, rgba(7,8,12,.45) 34%, rgba(7,8,12,0) 52%); }
+.apphero.sk .apphero-bg, .apphero.sk { background: linear-gradient(100deg, var(--bg-2) 30%, #171a26 50%, var(--bg-2) 70%) 0 0/300% 100%; animation: shimmer 1.4s infinite linear; }
+.apphero-in { flex: 1; display: flex; flex-direction: column; padding: 74px var(--pad) 14px; }
+.apphero .home-search { background: rgba(22,24,33,.58); border-color: rgba(255,255,255,.12); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+.apphero .home-search:focus-within { border-color: var(--acc); }
+.apphero .home-search input::placeholder { color: #b3b8c6; }
+.apphero .home-search svg { color: #c3c7d2; }
+.in-app .greet { margin: 0; gap: 4px; }
+.in-app .greet strong { font: 800 clamp(21px, 6.2vw, 25px)/1.15 var(--body); letter-spacing: -.01em; }
+.in-app .greet span { font-size: 16px; font-weight: 500; color: #b9bdca; }
+.apphero .greet { padding: 0; text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+.apphero-cap { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.apphero-cap h1 { margin: 0; font: 800 clamp(30px, 9vw, 46px)/1.04 var(--body); letter-spacing: -.025em; text-shadow: 0 2px 18px rgba(0,0,0,.6); text-wrap: balance; }
 .hcard-chip { padding: 6px 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22); background: rgba(12,13,18,.55);
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #d4d8e3; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
-.hcard-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
-.hcard-actions .btn { height: 56px; border-radius: 14px; font-size: 18px; font-weight: 800; padding: 0 12px; gap: 10px; }
-.hcard-actions .btn svg { width: 26px; height: 26px; }
+.hcard-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+.hcard-actions .btn { height: 54px; border-radius: 14px; font-size: 17px; font-weight: 800; padding: 0 10px; gap: 9px; }
+.hcard-actions .btn svg { width: 25px; height: 25px; }
 .hcard-actions .btn.primary { box-shadow: none; }
 .hcard-actions .btn.primary .ic-pc { fill: none; stroke: currentColor; stroke-width: 2; }
 .hcard-actions .btn.primary .ic-pc .tri { fill: currentColor; stroke: none; }
-.btn.outline { background: transparent; border: 1.5px solid #3b4050; color: var(--text); }
+.btn.outline { background: rgba(7,8,12,.35); border: 1.5px solid #474c5d; color: var(--text); }
 .btn.outline:active { background: rgba(255,255,255,.06); }
 
 /* títulos de filas como el diseño: sans en negrita y "Ver todo" en lima */
-.in-app .row-head h2 { font: 800 22px var(--body); letter-spacing: -.01em; }
-.in-app .row-more { color: var(--acc); font-size: 17px; font-weight: 700; }
+.in-app .row-head h2 { font: 800 21px var(--body); letter-spacing: -.01em; }
+.in-app .row-more { color: var(--acc); font-size: 16px; font-weight: 700; }
 .in-app .row-more svg { width: 18px; height: 18px; }
 .in-app .row:first-of-type:not(.hero + .row) { margin-top: 0; }
 
@@ -732,12 +739,26 @@ html.has-cine .cine-only { display: inline-flex; }
 .ccard-bar { height: 5px; border-radius: 5px; background: #2c3140; overflow: hidden; }
 .ccard-bar i { display: block; height: 100%; border-radius: inherit; background: var(--acc); }
 
-/* barra inferior más grande, con esquinas redondeadas */
+/* barras y avisos en la app: sin márgenes extra de las barras de Android (ya los pone la app) */
+.in-app body { padding-bottom: var(--tabbar-h); }
+.in-app .modal-card { padding-bottom: calc(var(--tabbar-h) + 6px); }
+.in-app .resume { bottom: calc(var(--tabbar-h) + 8px); }
+.in-app .app-banner { top: 70px; }
+.in-app .toast { bottom: calc(var(--tabbar-h) + 18px); }
+.in-app .drawer-panel { padding-top: 14px; padding-bottom: 14px; }
 @media (max-width: 820px) {
-  .in-app .tabbar { border-radius: 24px 24px 0 0; border-top: 1px solid var(--line); background: rgba(13,15,21,.98); padding: 4px 6px env(safe-area-inset-bottom); }
-  .in-app .tabbar a { padding: 11px 0 10px; font-size: 13px; gap: 5px; }
-  .in-app .tabbar a svg { width: 27px; height: 27px; }
+  .in-app .tabbar { height: var(--tabbar-h); padding: 2px 6px 0; border-radius: 24px 24px 0 0; border-top: 1px solid var(--line); background: rgba(13,15,21,.98); }
+  .in-app .tabbar a { padding: 10px 0 8px; font-size: 12.5px; gap: 4px; justify-content: center; }
+  .in-app .tabbar a svg { width: 26px; height: 26px; }
   .in-app .tabbar a.on svg { fill: currentColor; fill-opacity: .22; }
   .in-app .tabbar a.on[data-nav="home"] svg { fill-opacity: 1; }
-  .in-app body { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+}
+/* pantallas bajitas: todo más compacto para que los botones sigan a la vista */
+@media (max-height: 680px) {
+  .apphero-in { padding-top: 70px; }
+  .home-search { height: 46px; margin-bottom: 14px; }
+  .in-app .greet strong { font-size: 20px; }
+  .in-app .greet span { font-size: 14px; }
+  .apphero-cap h1 { font-size: clamp(26px, 8vw, 34px); }
+  .hcard-actions .btn { height: 48px; font-size: 16px; }
 }

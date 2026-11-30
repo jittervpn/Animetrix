@@ -149,8 +149,8 @@
   async function viewHome() {
     const root = app();
     if (IN_APP) {
-      if (!$('.hcard', root)) {
-        root.replaceChildren(searchPill(''), h('div', { class: 'greet', id: 'greet' }), h('div', { class: 'hcard sk-hcard' }, h('div', { class: 'hcard-media sk' })), skeletonRow());
+      if (!$('.apphero', root)) {
+        root.replaceChildren(h('section', { class: 'apphero sk' }, h('div', { class: 'apphero-in' }, searchPill(''), h('div', { class: 'greet', id: 'greet' }))), skeletonRow());
         paintGreeting();
       }
     } else if (!$('.sk-hero', root)) root.replaceChildren(h('div', { class: 'hero sk-hero' }), skeletonRow(), skeletonRow());
@@ -170,7 +170,6 @@
     if (IN_APP) {
       // Inicio de la app: buscador, saludo, destacado en tarjeta grande y "Seguir viendo" con avance.
       root.replaceChildren(...[
-        searchPill(''), h('div', { class: 'greet', id: 'greet' }),
         heroCard(feat),
         continueRow(seen.all(), all),
         row('Películas', lists.movie || [], '#/peliculas'),
@@ -223,20 +222,26 @@
   }
 
   /* ---------- inicio de la app ---------- */
-  /** Destacado en tarjeta grande (imagen alta) con los botones debajo. */
+  /**
+   * Primera pantalla de la app: la imagen del destacado ocupa toda la pantalla, desde arriba
+   * (detrás de la barra ANIMETRIX, que es transparente) hasta los botones. Encima van el buscador,
+   * el saludo, el título y los botones Ver ahora / Más info, siempre a la vista sobre la barra de abajo.
+   */
   function heroCard(it) {
     const src = safeImg(it.backdrop) || safeImg(it.poster);
     const resume = seen.get(it);
     const extra = it.type === 'movie' ? (it.runtime ? fmtRuntime(it.runtime) : null) : (it.episodes ? it.episodes + ' eps' : null);
     const chip = [it.year, (it.genres || [])[0], extra].filter(Boolean).join(' • ');
     const info = '#/titulo/' + it.type + '/' + it.tmdb;
-    return h('section', { class: 'hcard' },
-      h('a', { class: 'hcard-media', href: info, 'aria-label': 'Más info de ' + it.title },
-        src ? h('img', { src: big(src), alt: '', fetchpriority: 'high', decoding: 'async' }) : null,
-        h('div', { class: 'hcard-cap' }, h('h1', {}, it.title), chip ? h('span', { class: 'hcard-chip' }, chip) : null)),
-      h('div', { class: 'hcard-actions' },
-        h('a', { class: 'btn primary', href: watchUrl(it, resume?.se, resume?.ep) }, playCircle(), resume ? 'Continuar' : 'Ver ahora'),
-        h('a', { class: 'btn outline', href: info }, svg(ICON.info), 'Más info')));
+    return h('section', { class: 'apphero' },
+      h('div', { class: 'apphero-bg' }, src ? h('img', { src: big(src), alt: '', fetchpriority: 'high', decoding: 'async' }) : null),
+      h('div', { class: 'apphero-in' },
+        searchPill(''), h('div', { class: 'greet', id: 'greet' }),
+        h('a', { class: 'apphero-cap', href: info, 'aria-label': 'Más info de ' + it.title },
+          h('h1', {}, it.title), chip ? h('span', { class: 'hcard-chip' }, chip) : null),
+        h('div', { class: 'hcard-actions' },
+          h('a', { class: 'btn primary', href: watchUrl(it, resume?.se, resume?.ep) }, playCircle(), resume ? 'Continuar' : 'Ver ahora'),
+          h('a', { class: 'btn outline', href: info }, svg(ICON.info), 'Más info'))));
   }
 
   /** "Seguir viendo": tarjetas horizontales que abren directo el reproductor, con barra de avance por episodios. */
