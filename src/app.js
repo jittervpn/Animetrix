@@ -743,6 +743,11 @@
       frame.src = src;
     };
     let cfg = null; try { cfg = JSON.parse(box?.dataset.vast || 'null'); } catch { cfg = null; }
+    // La app ya mostró un anuncio de pantalla completa (Start.io) justo antes: no se pasa otro.
+    if (location.hash === '#anuncio-visto') {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch { /* sin efecto */ }
+      return startContent();
+    }
     if (!cfg || !cfg.url) return startContent();
     if (cfg.every > 0 && Date.now() - Number(store.get(VAST_KEY, 0) || 0) < cfg.every * 60000) return startContent();
 

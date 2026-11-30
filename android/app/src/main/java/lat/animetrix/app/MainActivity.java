@@ -251,7 +251,7 @@ public class MainActivity extends Activity {
         }
         maybeInviteTelegram();
 
-        // Banner de AdMob (se enciende/apaga y configura desde animetrix.lat/admin).
+        // Anuncios de Start.io: banner + pantalla completa antes del video (se configuran desde animetrix.lat/admin).
         banner = new AdBanner(this, findViewById(R.id.content), findViewById(R.id.ad_slot));
         banner.start();
 
@@ -663,9 +663,13 @@ public class MainActivity extends Activity {
                 else appAction(u.getQueryParameter("a"));
                 return true;
             }
-            // Antes de abrir el reproductor: intersticial de AdMob (si está activo y ya pasó el tiempo mínimo).
+            // Antes de abrir el reproductor: pantalla completa de Start.io (si está activa y ya pasó el tiempo mínimo).
+            // Si el anuncio se vio, /ver se abre con #anuncio-visto y la web no pasa además el video de HilltopAds.
             if (isOwnHttps(u) && u.getPath() != null && u.getPath().startsWith("/ver") && banner != null
-                && banner.showBeforePlayer(() -> { if (web != null) web.loadUrl(u.toString()); })) return true;
+                && banner.showBeforePlayer(seen -> {
+                    if (web == null) return;
+                    web.loadUrl(seen ? u.buildUpon().fragment("anuncio-visto").build().toString() : u.toString());
+                })) return true;
             if (isOwnHttps(u)) return false;
             if (isTelegram(u) && req.hasGesture()) { openExternal(u); return true; }
             // Fuera del reproductor, un toque en un anuncio de Google se abre en el navegador.
