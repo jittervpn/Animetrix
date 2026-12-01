@@ -734,6 +734,11 @@
   function initPlayerUi() {
     const frame = $('#player'); const load = $('#pLoad');
     if (frame && load) {
+      // El reproductor de AnimetrixLat avisa apenas arranca su intro: se quita "Cargando video…" al instante
+      // (antes se esperaba a que el reproductor terminara de cargar todo y la intro pasaba tapada).
+      window.addEventListener('message', (e) => {
+        if (e.source === frame.contentWindow && e.data && e.data.source === 'animetrixlat') load.classList.add('done');
+      });
       let done = false;
       const hide = () => { if (done) return; done = true; setTimeout(() => load.classList.add('done'), 500); };
       if (document.readyState === 'complete') hide(); else frame.addEventListener('load', hide);
