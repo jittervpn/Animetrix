@@ -1,8 +1,11 @@
-// POST /api/pedido — un usuario pide una película/serie/anime. Llega por Telegram al administrador.
+// POST /api/pedido — un usuario pide una película/serie/anime. Llega por Telegram al administrador
+// y queda guardado para avisarle (por Telegram con @Animetrixlat_bot y en la app) cuando se suba.
+// GET /api/pedido?ids=a,b — estado de los pedidos de este dispositivo (la app y la web lo consultan).
 // Protecciones: solo POST JSON desde la propia web, tamaño máximo, validación en el servidor,
 // campo trampa para bots, límite estricto por IP y global, texto escapado antes de enviarlo.
 import { asText } from '../lib/inkaflix.js';
-import { securityHeaders, sendJson, logSuspicious } from '../lib/http.js';
+import { securityHeaders, sendJson, logSuspicious, rateLimited } from '../lib/http.js';
+import { tgUser, newId, validId, getPedido, savePedido, chatOf, botReady, botName, startLink, watchUrl } from '../lib/pedidos.js';
 
 const TYPES = { movie: '🎬 Película', serie: '📺 Serie', anime: '⭐ Anime' };
 const perIp = new Map();
@@ -30,11 +33,6 @@ async function readBody(req) {
 
 const REASONS = { consulta: '💬 Consulta', problema: '🛠️ Problema técnico', privacidad: '🔒 Privacidad / datos', derechos: '⚖️ Derechos de autor', otro: '📨 Otro' };
 
-function tgUser(v) {
-  const t = typeof v === 'string' ? v.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') : '';
-  if (!t) return '';
-  return /^[A-Za-z][A-Za-z0-9_]{4,31}$/.test(t) ? t : null;
-}
 
 async function toAdmin(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN || '';
@@ -75,8 +73,22 @@ async function contact(req, res, b, ip) {
   return sendJson(res, 200, { ok: true });
 }
 
+/** Estado de hasta 20 pedidos por su id (los ids son aleatorios: solo los conoce quien hizo el pedido). */
+async function status(req, res) {
+  if (rateLimited(req, 30)) { res.setHeader('Retry-After', '60'); return sendJson(res, 429, { error: 'Demasiadas peticiones' }); }
+  const raw = Array.isArray(req.query?.ids) ? req.query.ids[0] : req.query?.ids;
+  const ids = [...new Set(String(raw || '').split(/[,.]/).filter(validId))].slice(0, 20);
+  const found = await Promise.all(ids.map((id) => getPedido(id).catch(() => null)));
+  const items = found.filter(Boolean).map((p) => ({
+    id: p.id, title: p.title, type: p.type, status: p.status,
+    tg: !!p.chat, url: p.status === 'subido' ? (p.link ? watchUrl(p.link.t, p.link.id) : null) : null,
+  }));
+  return sendJson(res, 200, { items });
+}
+
 export default async function handler(req, res) {
   securityHeaders(res, false);
+  if (req.method === 'GET') return status(req, res);
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return sendJson(res, 405, { error: 'Método no permitido' }); }
 
   const site = req.headers['sec-fetch-site'];
@@ -98,32 +110,40 @@ export default async function handler(req, res) {
   const year = /^\d{4}$/.test(String(b.year || '')) && +b.year >= 1900 && +b.year <= 2100 ? String(b.year) : '';
   const note = asText(b.note, 200) || '';
   const name = asText(b.name, 24) || '';
-  const tgRaw = typeof b.tg === 'string' ? b.tg.trim().replace(/^https?:\/\/t\.me\//i, '').replace(/^@/, '') : '';
-  if (tgRaw && !/^[A-Za-z][A-Za-z0-9_]{4,31}$/.test(tgRaw)) return sendJson(res, 400, { error: 'El usuario de Telegram no es válido (ej: @animetrixlat)' });
-  const tg = tgRaw;
+  const tg = tgUser(b.tg);
   if (!title || title.length < 2) return sendJson(res, 400, { error: 'Escribe el nombre del título' });
   if (!type) return sendJson(res, 400, { error: 'Elige si es película, serie o anime' });
+  if (!tg) return sendJson(res, 400, { error: tg === '' ? 'Escribe tu @ de Telegram para avisarte cuando lo subamos' : 'El usuario de Telegram no es válido (ej: @animetrixlat)' });
   if (limited(ip)) { logSuspicious(req, 'pedido-rate-limit'); res.setHeader('Retry-After', '600'); return sendJson(res, 429, { error: 'Ya enviaste varios pedidos. Prueba en unos minutos.' }); }
 
   const token = process.env.TELEGRAM_BOT_TOKEN || '';
   const chat = process.env.TELEGRAM_ADMIN_CHAT_ID || '';
   const via = /AnimetrixApp\//.test(String(req.headers['user-agent'] || '')) ? 'app' : 'web';
   console.log(`[animetrix-pedido] ${type} "${title}" ${year} via=${via}`);
-  if (!token || !chat) return sendJson(res, 503, { error: 'Los pedidos no están disponibles por ahora' });
+
+  // Se guarda para poder avisar. Si ese @ ya abrió el bot de avisos antes, queda vinculado solo.
+  const p = { id: newId(), at: Date.now(), status: 'pendiente', title, type, year, note, name, tg, via, chat: null };
+  try { p.chat = await chatOf(tg); } catch { /* sin vínculo */ }
+  try { await savePedido(p); } catch (e) {
+    console.error('[animetrix-pedido] no se pudo guardar:', e.message);
+    return sendJson(res, 502, { error: 'No se pudo enviar el pedido. Intenta más tarde.' });
+  }
 
   const text = `<b>📥 Nuevo pedido</b>\n\n${TYPES[type]}: <b>${esc(title)}</b>${year ? ` (${year})` : ''}`
     + (note ? `\n💬 ${esc(note)}` : '')
-    + (tg ? `\n✈️ Telegram: <a href="https://t.me/${tg}">@${tg}</a>` : '\n✈️ Telegram: no lo indicó')
-    + (name ? `\n👤 Nombre: ${esc(name)}` : '') + `\n📱 Desde la ${via}`;
-  try {
+    + `\n✈️ Telegram: <a href="https://t.me/${tg}">@${tg}</a>${p.chat ? ' (avisos activos)' : ''}`
+    + (name ? `\n👤 Nombre: ${esc(name)}` : '') + `\n📱 Desde la ${via}`
+    + `\n\nCuando lo subas, márcalo en animetrix.lat/admin → Pedidos (o se detecta solo si el nombre coincide).`;
+  if (token && chat) try {
     const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: chat, text, parse_mode: 'HTML' }), signal: AbortSignal.timeout(8000),
     });
     if (!r.ok) throw new Error('telegram ' + r.status);
   } catch (e) {
+    // El pedido ya quedó guardado (y se ve en el panel); solo falló el mensaje al administrador.
     console.error('[animetrix-pedido] no se pudo enviar:', e.message);
-    return sendJson(res, 502, { error: 'No se pudo enviar el pedido. Intenta más tarde.' });
   }
-  return sendJson(res, 200, { ok: true });
+  const bn = botReady() ? await botName() : null;
+  return sendJson(res, 200, { ok: true, id: p.id, linked: !!p.chat, bot: bn, start: bn ? startLink(bn, p.id) : null });
 }

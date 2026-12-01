@@ -12,6 +12,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Build;
+import android.webkit.CookieManager;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -32,6 +33,7 @@ import java.util.Locale;
  *  - más episodios   → "Nuevo episodio de …"
  *  - aviso activo    → "Estamos actualizando…"
  *  - versión nueva   → "Actualización disponible"
+ *  - pedido subido   → "¡Ya subimos tu pedido!" (solo los pedidos hechos desde este teléfono)
  * No usa servicios de terceros: no se comparte ningún dato del usuario.
  */
 final class Notifier {
@@ -71,13 +73,33 @@ final class Notifier {
         js.schedule(job);
     }
 
+    /**
+     * Copia los ids de los pedidos que la web guardó en la cookie "ax_ped" (solo ids aleatorios, ningún dato
+     * personal) para que la revisión en segundo plano pueda preguntar por ellos. Llamar en el hilo principal.
+     */
+    static void syncPedidos(Context c) {
+        try {
+            String all = CookieManager.getInstance().getCookie(SITE);
+            String ids = "";
+            if (all != null) for (String part : all.split(";")) {
+                String kv = part.trim();
+                if (kv.startsWith("ax_ped=")) ids = kv.substring(7);
+            }
+            ids = ids.replaceAll("[^A-Za-z0-9_.-]", "");
+            if (ids.length() > 300) ids = ids.substring(0, 300);
+            SharedPreferences p = c.getSharedPreferences("notify", Context.MODE_PRIVATE);
+            if (!ids.equals(p.getString("ped_ids", ""))) p.edit().putString("ped_ids", ids).apply();
+        } catch (Exception ignored) { /* sin WebView disponible */ }
+    }
+
     /** Hace la consulta y muestra las notificaciones que correspondan. Llamar fuera del hilo principal. */
     static synchronized Result check(Context c) {
         Result out = new Result();
-        JSONObject data;
-        try { data = new JSONObject(fetch()); } catch (Exception e) { return out; }
-
         SharedPreferences p = c.getSharedPreferences("notify", Context.MODE_PRIVATE);
+        String ped = p.getString("ped_ids", "");
+        JSONObject data;
+        try { data = new JSONObject(fetch(ped)); } catch (Exception e) { return out; }
+
         SharedPreferences.Editor ed = p.edit();
 
         // ---- catálogo: títulos y episodios nuevos
@@ -103,6 +125,29 @@ final class Notifier {
                 if (!added.isEmpty()) notifyAdded(c, added);
                 for (int i = 0; i < Math.min(3, episodes.size()); i++) notifyEpisode(c, episodes.get(i));
             }
+        }
+
+        // ---- pedidos de este teléfono que ya se subieron (una sola vez cada uno)
+        JSONArray done = data.optJSONArray("ped");
+        if (done != null && done.length() > 0) {
+            String seen = p.getString("ped_seen", "");
+            StringBuilder now = new StringBuilder(seen);
+            for (int i = 0; i < done.length(); i++) {
+                JSONObject it = done.optJSONObject(i);
+                if (it == null) continue;
+                String id = it.optString("id", "");
+                if (id.isEmpty() || ("," + seen + ",").contains("," + id + ",")) continue;
+                String url = it.optString("url", SITE + "/");
+                if (!url.startsWith(SITE + "/")) url = SITE + "/";
+                int nid = 400 + Math.abs(id.hashCode() % 90);
+                show(c, CH_NEWS, nid, "🎉 ¡Ya subimos tu pedido!",
+                    it.optString("title", "Tu pedido") + " ya está en Animetrix. ¡Toca para verlo!", openSite(c, url, nid), null);
+                if (now.length() > 0) now.append(',');
+                now.append(id);
+            }
+            String s = now.toString();
+            if (s.length() > 1500) s = s.substring(s.length() - 1500);
+            ed.putString("ped_seen", s);
         }
 
         // ---- aviso del equipo (mantenimiento, "estamos actualizando")
@@ -212,8 +257,9 @@ final class Notifier {
 
     /* --------------------------------------------------------------- red */
 
-    private static String fetch() throws Exception {
-        HttpURLConnection con = (HttpURLConnection) new URL(ENDPOINT).openConnection();
+    private static String fetch(String ped) throws Exception {
+        String url = ENDPOINT + (ped != null && !ped.isEmpty() ? "?ped=" + ped : "");
+        HttpURLConnection con = (HttpURLConnection) new URL(url).openConnection();
         try {
             con.setConnectTimeout(10000);
             con.setReadTimeout(15000);
