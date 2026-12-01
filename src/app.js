@@ -775,6 +775,78 @@
     btn?.addEventListener('click', () => setCompat(frame.hasAttribute('sandbox'), true));
   }
 
+  /* ---------- intro animada al abrir la app ----------
+     La animación es CSS (ver .intro en app.css) y la activa /assets/inapp-2.js antes de pintar.
+     Acá: tocar para saltarla, sacarla del DOM al terminar y un sonido corto hecho con Web Audio. */
+  function initIntro() {
+    const el = $('#intro');
+    if (!el || !document.documentElement.classList.contains('intro-on')) { el?.remove(); return; }
+    let gone = false;
+    const done = () => {
+      if (gone) return; gone = true;
+      document.documentElement.classList.remove('intro-on');
+      el.remove();
+    };
+    el.addEventListener('animationend', (e) => { if (e.target === el) done(); });
+    el.addEventListener('pointerdown', () => { el.classList.add('skip'); setTimeout(done, 320); }, { once: true });
+    setTimeout(done, 3400);   // por si el WebView no avisa el final de la animación
+    // Cuánto lleva la animación (la CSS empezó antes de que cargara este script).
+    const anim = el.getAnimations?.()[0];
+    const elapsed = anim && typeof anim.currentTime === 'number' ? anim.currentTime / 1000 : 0.25;
+    if (store.get('intro_sound', true)) introSound(elapsed);
+  }
+
+  /** "Tudum" de Animetrix: soplido que sube, golpe grave con acorde brillante y salida. Sin archivos de audio. */
+  function introSound(elapsed) {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      const ctx = new AC();
+      const go = () => {
+        if (ctx.state !== 'running') { ctx.close?.(); return; }   // el sistema no deja sonar sin un toque: intro muda
+        const t0 = ctx.currentTime - elapsed;
+        const master = ctx.createGain(); master.gain.value = 0.55; master.connect(ctx.destination);
+        const at = (sec) => Math.max(ctx.currentTime + 0.01, t0 + sec);
+        const noise = (dur) => {
+          const b = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * dur), ctx.sampleRate); const d = b.getChannelData(0);
+          for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+          const n = ctx.createBufferSource(); n.buffer = b; return n;
+        };
+        const whoosh = (start, dur, f1, f2, peak) => {
+          if (t0 + start + dur < ctx.currentTime) return;
+          const n = noise(dur); const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 1.4;
+          const g = ctx.createGain(); const s0 = at(start);
+          bp.frequency.setValueAtTime(f1, s0); bp.frequency.exponentialRampToValueAtTime(f2, s0 + dur);
+          g.gain.setValueAtTime(0.0001, s0); g.gain.exponentialRampToValueAtTime(peak, s0 + dur * 0.7); g.gain.exponentialRampToValueAtTime(0.0001, s0 + dur);
+          n.connect(bp).connect(g).connect(master); n.start(s0); n.stop(s0 + dur + 0.05);
+        };
+        whoosh(0.12, 0.75, 260, 2600, 0.16);                 // el logo se dibuja
+        const hit = at(0.84);                                  // destello
+        if (t0 + 0.84 > ctx.currentTime - 0.05) {
+          const o = ctx.createOscillator(); const g = ctx.createGain(); o.type = 'sine';
+          o.frequency.setValueAtTime(120, hit); o.frequency.exponentialRampToValueAtTime(42, hit + 0.7);
+          g.gain.setValueAtTime(0.0001, hit); g.gain.exponentialRampToValueAtTime(0.9, hit + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, hit + 1.3);
+          o.connect(g).connect(master); o.start(hit); o.stop(hit + 1.4);
+          const c = noise(0.08); const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 1800; const cg = ctx.createGain();
+          cg.gain.setValueAtTime(0.25, hit); cg.gain.exponentialRampToValueAtTime(0.0001, hit + 0.08);
+          c.connect(hp).connect(cg).connect(master); c.start(hit);
+          [440, 554.37, 659.25, 880, 1108.73].forEach((f, i) => {   // La mayor con novena, brillante
+            const v = ctx.createOscillator(); const vg = ctx.createGain(); v.type = i < 3 ? 'triangle' : 'sine';
+            v.frequency.value = f; v.detune.value = (i % 2 ? 4 : -4);
+            const st = hit + 0.04 + i * 0.035;
+            vg.gain.setValueAtTime(0.0001, st); vg.gain.exponentialRampToValueAtTime(0.06, st + 0.05); vg.gain.exponentialRampToValueAtTime(0.0001, st + 1.6);
+            v.connect(vg).connect(master); v.start(st); v.stop(st + 1.7);
+          });
+        }
+        whoosh(2.15, 0.6, 2200, 300, 0.08);                  // zoom hacia el inicio
+        setTimeout(() => ctx.close?.(), 3500);
+      };
+      if (ctx.state === 'suspended') {
+        ctx.resume().then(go, () => ctx.close?.());
+        setTimeout(() => { if (ctx.state !== 'running') ctx.close?.(); }, 600);   // sin permiso para sonar: no queda colgado
+      } else go();
+    } catch { /* sin sonido */ }
+  }
+
   /* ---------- video publicitario (VAST) antes del episodio ----------
      La página /ver trae data-vast en .player y el iframe del reproductor con data-src.
      Se pide el anuncio (siguiendo redirecciones VAST Wrapper), se pasa en un <video> propio y,
@@ -1134,6 +1206,7 @@
     form?.addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(t); go(); });
     input?.addEventListener('input', () => { clearTimeout(t); if ($('#modal')) t = setTimeout(go, 450); });
 
+    initIntro();
     initDrawer();
     $('#avatarBtn')?.addEventListener('click', () => $('#menuBtn')?.click());
     paintAvatar();
