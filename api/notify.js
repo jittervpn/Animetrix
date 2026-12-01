@@ -1,9 +1,11 @@
 // /api/notify — lo consulta la app de Android cada ~30 min para mostrar notificaciones.
 // Devuelve: catálogo compacto (para detectar estrenos y episodios nuevos),
 // el aviso activo (mantenimiento) y la última versión de la app.
+// Con ?ped=id1.id2 (pedidos hechos desde ese teléfono) también devuelve los que ya se subieron.
 import { catalogAll, TYPES, asText } from '../lib/inkaflix.js';
 import { securityHeaders, rateLimited, sendJson } from '../lib/http.js';
 import avisos from '../avisos.js';
+import { validId, getPedido, watchUrl } from '../lib/pedidos.js';
 
 const REPO = 'jittervpn/Animetrix';
 let appCache = { t: 0, v: null };
@@ -45,5 +47,11 @@ export default async function handler(req, res) {
     ? { id: asText(a.id, 60) || 'aviso', title: asText(a.titulo, 80) || 'Animetrix', body: asText(a.mensaje, 240) || '' }
     : null;
 
-  return sendJson(res, 200, { v: 1, app: await latestApp(), notice, items }, 120);
+  const raw = Array.isArray(req.query?.ped) ? req.query.ped[0] : req.query?.ped;
+  const ids = [...new Set(String(raw || '').split(/[.,]/).filter(validId))].slice(0, 20);
+  const ped = (await Promise.all(ids.map((id) => getPedido(id).catch(() => null))))
+    .filter((p) => p && p.status === 'subido')
+    .map((p) => ({ id: p.id, title: p.title, url: p.link ? watchUrl(p.link.t, p.link.id) : 'https://www.animetrix.lat/' }));
+
+  return sendJson(res, 200, { v: 1, app: await latestApp(), notice, items, ped }, ids.length ? 0 : 120);
 }

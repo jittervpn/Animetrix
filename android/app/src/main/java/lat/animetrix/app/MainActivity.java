@@ -700,6 +700,7 @@ public class MainActivity extends Activity {
         public void onPageFinished(WebView view, String url) {
             if (cine) fitCineSoon();
             hideLoader();
+            Notifier.syncPedidos(MainActivity.this);
         }
 
         @Override
@@ -912,6 +913,7 @@ public class MainActivity extends Activity {
         if (!pip) memWatch(false);   // en imagen en imagen el video sigue reproduciéndose
         if (banner != null) banner.onPause();
         CookieManager.getInstance().flush();
+        Notifier.syncPedidos(this);   // pedidos hechos en esta sesión: para avisar cuando se suban
     }
     @Override protected void onResume() {
         super.onResume();

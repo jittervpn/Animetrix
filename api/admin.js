@@ -1,6 +1,7 @@
 // ==========================================================================
 //  Panel de admin — encender/apagar Películas, Series y Anime,
-//  el video publicitario (HilltopAds) antes de cada episodio y Start.io en la app.
+//  el video publicitario (HilltopAds) antes de cada episodio, Start.io en la app
+//  y los pedidos de los usuarios (marcar como subido → el bot @Animetrixlat_bot les avisa).
 //  Entra en /admin, escribe tu clave (ADMIN_SECRET) y usa los interruptores.
 //  La clave nunca viaja en la URL: va en una cabecera y se valida en servidor.
 // ==========================================================================
@@ -10,6 +11,34 @@ import { getFlags, setFlag } from '../lib/flags.js';
 import { TYPES } from '../lib/inkaflix.js';
 import { getAds, setAds } from '../lib/ads.js';
 import { getStatus, publishStatus, setAuto } from '../lib/status.js';
+import {
+  SITE, esc, bot, botReady, botName, webhookSecret, listPedidos, getPedido, savePedido, markDone,
+} from '../lib/pedidos.js';
+
+const HOOK = `${SITE}/api/tg-pedidos`;
+
+/** Enlace de Animetrix → { t, id }. Acepta /abrir?t=…&id=…, /ver?t=…&id=…, #/titulo/tipo/id o "anime/123". */
+function parseLink(v) {
+  const s = String(v || '').trim();
+  if (!s) return null;
+  let m = /[?&]t=(movie|serie|anime)&(?:amp;)?id=(\d{1,9})/.exec(s) || /titulo\/(movie|serie|anime)\/(\d{1,9})/.exec(s) || /^(movie|serie|anime)[/: ](\d{1,9})$/.exec(s);
+  if (!m) { const e = new Error('No reconozco ese enlace. Copia el de la ficha o de "Compartir" en Animetrix.'); e.userError = true; throw e; }
+  return { t: m[1], id: Number(m[2]) };
+}
+
+/** Estado del bot de avisos: nombre y si el webhook apunta a este sitio. */
+async function botState() {
+  if (!botReady()) return { ready: false };
+  try {
+    const [name, info] = await Promise.all([botName(), bot('getWebhookInfo')]);
+    return { ready: true, name, connected: info.url === HOOK, other: info.url && info.url !== HOOK ? info.url : null, error: info.last_error_message || null };
+  } catch (e) { return { ready: true, failed: e.message }; }
+}
+
+const pubPedido = (p) => ({
+  id: p.id, at: p.at, status: p.status, title: p.title, type: p.type, year: p.year, note: p.note, name: p.name,
+  tg: p.tg, via: p.via, avisos: !!p.chat, doneAt: p.doneAt || null, by: p.by || null, tgSent: !!p.tgSent, link: p.link || null,
+});
 
 function validKey(given) {
   const real = process.env.ADMIN_SECRET || '';
@@ -83,6 +112,44 @@ export default async function handler(req, res) {
       return sendJson(res, 200, { ads });
     }
 
+    // Pedidos de los usuarios
+    if (b.action === 'pedidos') {
+      const [list, botInfo] = await Promise.all([listPedidos(150), botState()]);
+      return sendJson(res, 200, { pedidos: list.map(pubPedido), bot: botInfo });
+    }
+    if ((b.action === 'pedido-done' || b.action === 'pedido-drop' || b.action === 'pedido-reopen') && typeof b.id === 'string') {
+      const p = await getPedido(b.id);
+      if (!p) return sendJson(res, 404, { error: 'Ese pedido ya no existe' });
+      if (b.action === 'pedido-done') {
+        let link;
+        try { link = parseLink(b.link); } catch (e) { return sendJson(res, 400, { error: e.message }); }
+        await markDone(p, link, 'admin');
+        console.log(`[animetrix-admin] pedido subido (aviso Telegram: ${p.tgSent ? 'sí' : 'no'})`);
+      } else if (b.action === 'pedido-drop') {
+        p.status = 'descartado'; p.doneAt = Date.now();
+        if (p.chat && botReady()) {
+          try { await bot('sendMessage', { chat_id: p.chat, parse_mode: 'HTML', text: `Sobre tu pedido <b>${esc(p.title)}</b>: por ahora no lo pudimos conseguir 😔. Si aparece, lo publicamos en el canal @animetrixlat.` }); } catch { /* sin aviso */ }
+        }
+        await savePedido(p);
+      } else {
+        p.status = 'pendiente'; p.doneAt = null; p.tgSent = false; await savePedido(p);
+      }
+      return sendJson(res, 200, { pedido: pubPedido(p) });
+    }
+    // Conectar el bot de avisos: Telegram le manda los mensajes del bot a /api/tg-pedidos
+    if (b.action === 'bot-connect') {
+      if (!botReady()) return sendJson(res, 400, { error: 'Primero agrega PEDIDOS_BOT_TOKEN en Vercel (token de @Animetrixlat_bot de @BotFather) y vuelve a desplegar.' });
+      const now = await botState();
+      if (now.other && b.force !== true) return sendJson(res, 409, { error: 'Ese bot ya está conectado a otro lugar', other: now.other });
+      await bot('setWebhook', { url: HOOK, secret_token: webhookSecret(), allowed_updates: ['message'], drop_pending_updates: true, max_connections: 10 });
+      try {
+        await bot('setMyCommands', { commands: [{ command: 'pedidos', description: 'Ver tus pedidos' }, { command: 'baja', description: 'Dejar de recibir avisos' }] });
+        await bot('setMyDescription', { description: 'Te aviso cuando Animetrix sube la película, serie o anime que pediste. Haz tu pedido en la app y toca "Activar aviso en Telegram".' });
+      } catch { /* opcional */ }
+      console.log('[animetrix-admin] bot de avisos conectado');
+      return sendJson(res, 200, { bot: await botState() });
+    }
+
     // Cambiar un interruptor
     if (b.action === 'set' && TYPES.includes(b.type) && typeof b.on === 'boolean') {
       const flags = await setFlag(b.type, b.on);
@@ -140,6 +207,17 @@ button{font:inherit;cursor:pointer}
 .pill.live{background:#1f4d27;color:#8ff59c}.pill.test{background:#4d3f12;color:#ffd75e}
 .dirty{color:#ffd75e!important}
 .ok{color:#5bd66a;font-size:14px;margin:12px 0 0;min-height:18px}
+.ped{border:1px solid #20242f;border-radius:14px;padding:12px 14px;margin-top:10px;background:#0b0d13}
+.ped b{font-size:15.5px}.ped .meta{font-size:12.5px;color:#9aa3b2;margin-top:2px}
+.ped .tgx{font-size:12.5px;margin-top:6px}.ped .tgx a{color:#7cc4ff}
+.ped .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.ped .acts button{flex:1;min-width:120px;padding:9px;border-radius:10px;border:0;font-weight:800;background:#c8ff2e;color:#07080c}
+.ped .acts button.sec2{background:#2a2f3c;color:#eef1f7}
+.ped .lnk{display:none;margin-top:10px}.ped.open .lnk{display:block}
+.ped .lnk input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #20242f;background:#07080c;color:#eef1f7;font:13px/1.4 system-ui}
+.tabs{display:flex;gap:6px;margin-top:14px}.tabs button{flex:1;padding:8px;border-radius:10px;border:1px solid #20242f;background:#0b0d13;color:#9aa3b2;font-weight:700;font-size:13px}
+.tabs button.on{background:#c8ff2e;color:#07080c;border-color:#c8ff2e}
+.botbox{font-size:13.5px;margin-top:12px;padding:10px 12px;border-radius:12px;border:1px solid #20242f;background:#0b0d13}
 .note{font-size:12.5px;color:#9aa3b2;background:#0b0d13;border:1px solid #20242f;border-radius:12px;padding:10px 12px;margin-top:14px}
 </style></head><body>
 <div class="card">
@@ -156,6 +234,15 @@ button{font:inherit;cursor:pointer}
     <p class="sub">Un cambio se aplica en todo el sitio y la app en ~20 segundos.</p>
     <div id="rows"></div>
     <p class="err" id="e2"></p>
+
+    <div class="sec" id="pedsec">
+      <h2>Pedidos <span class="pill" id="pcount">—</span></h2>
+      <p class="sub" style="margin:0">Lo que piden los usuarios. Al marcar <b>Subido</b>, el bot de avisos le escribe por Telegram y la app le muestra una notificación. Si el nombre coincide con un título del catálogo, se marca solo (revisión cada 10 min).</p>
+      <div class="botbox" id="botbox">Cargando bot de avisos…</div>
+      <div class="tabs"><button data-f="pendiente" class="on">Pendientes</button><button data-f="subido">Subidos</button><button data-f="descartado">No disponibles</button></div>
+      <div id="peds"></div>
+      <p class="err" id="e7"></p><p class="ok" id="o7"></p>
+    </div>
 
     <div class="sec" id="estado">
       <h2>Estado del reproductor <span class="pill" id="stp">—</span></h2>
@@ -347,9 +434,71 @@ $('#st-maint').onclick=()=>sendStatus('maint');
 $('#sw-auto').onclick=async()=>{const on=!swOn($('#sw-auto'));setSw($('#sw-auto'),on);$('#e4').textContent='';
   try{const d=await call({action:'status-auto',on});renderStatus(d.status);$('#o4').textContent=on?'Aviso automático encendido ✓':'Aviso automático apagado ✓'}
   catch(ex){setSw($('#sw-auto'),!on);if(ex.message==='401'){logout()}else{$('#e4').textContent=ex.message}}};
+/* ---- pedidos ---- */
+const TNAME={movie:'🎬 Película',serie:'📺 Serie',anime:'⭐ Anime'};
+let PEDS=[],PF='pendiente';
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+function renderBot(b){
+  const box=$('#botbox');box.textContent='';
+  if(!b||!b.ready){box.append(el('span','off','⚠️ Falta el bot de avisos. '),el('span','','En Vercel → animetrix → Settings → Environment Variables agrega PEDIDOS_BOT_TOKEN con el token de @Animetrixlat_bot (te lo da @BotFather) y vuelve a desplegar.'));return}
+  if(b.failed){box.append(el('span','off','⚠️ Telegram no responde con ese token: '+b.failed));return}
+  const name='@'+(b.name||'Animetrixlat_bot');
+  if(b.connected){box.append(el('span','on','✅ '+name+' conectado'),el('span','',' — los usuarios activan el aviso desde la app.'));if(b.error)box.append(el('div','hint','Último error de Telegram: '+b.error));return}
+  box.append(el('span','dirty',name+' todavía no recibe mensajes. '));
+  const btn=el('button','btn','Conectar '+name);btn.style.marginTop='10px';
+  btn.onclick=async()=>{btn.disabled=true;$('#e7').textContent='';
+    try{let d;try{d=await call({action:'bot-connect'})}catch(ex){
+        if(ex.message==='Ese bot ya está conectado a otro lugar'&&confirm('Ese bot ya recibe sus mensajes en otro servicio ('+(b.other||'otro lugar')+'). ¿Conectarlo a Animetrix igual? El otro servicio dejará de recibir mensajes de ese bot.')){d=await call({action:'bot-connect',force:true})}else throw ex}
+      renderBot(d.bot);$('#o7').textContent='Bot conectado ✓'}
+    catch(ex){if(ex.message==='401'){logout()}else{$('#e7').textContent=ex.message;btn.disabled=false}}};
+  box.append(btn);
+  if(b.other)box.append(el('div','hint','Ahora está conectado a: '+b.other));
+}
+function fmtDate(t){return t?new Date(t).toLocaleString('es-AR',{dateStyle:'short',timeStyle:'short'}):''}
+function renderPeds(){
+  const box=$('#peds');box.textContent='';
+  const pend=PEDS.filter(p=>p.status==='pendiente').length;$('#pcount').textContent=pend+' pendiente'+(pend===1?'':'s');
+  const list=PEDS.filter(p=>p.status===PF);
+  if(!list.length){box.append(el('p','hint',PF==='pendiente'?'No hay pedidos pendientes 🎉':'Nada por aquí.'));return}
+  for(const p of list){
+    const c=el('div','ped');
+    c.append(el('b','',p.title),el('div','meta',[TNAME[p.type]||p.type,p.year,fmtDate(p.at),'desde la '+p.via].filter(Boolean).join(' · ')));
+    if(p.note)c.append(el('div','meta','💬 '+p.note));
+    const t=el('div','tgx');
+    if(p.tg){const a=el('a','','@'+p.tg);a.href='https://t.me/'+p.tg;a.target='_blank';a.rel='noopener';t.append('✈️ ',a,el('span',p.avisos?'on':'off',p.avisos?'  · aviso por Telegram activo':'  · todavía no activó el aviso en el bot'))}
+    else t.append('✈️ sin Telegram');
+    c.append(t);
+    if(p.status==='subido')c.append(el('div','meta','✅ Subido '+fmtDate(p.doneAt)+(p.by==='auto'?' (detectado solo)':'')+(p.tgSent?' · avisado por Telegram':' · sin aviso por Telegram')));
+    const acts=el('div','acts');
+    if(p.status==='pendiente'){
+      const lnk=el('div','lnk');const inp=el('input');inp.placeholder='Enlace en Animetrix (opcional): ficha o Compartir';inp.autocomplete='off';
+      const ok=el('button','','Confirmar: ya está subido');ok.style.marginTop='8px';ok.style.width='100%';
+      lnk.append(inp,ok);
+      const done=el('button','','✅ Subido');done.onclick=()=>{c.classList.toggle('open');inp.focus()};
+      const drop=el('button','sec2','❌ No disponible');
+      ok.onclick=()=>act(p,'pedido-done',{link:inp.value.trim()},ok);
+      drop.onclick=()=>{if(confirm('¿Marcar "'+p.title+'" como no disponible?'+(p.avisos?' El bot le avisará.':'')))act(p,'pedido-drop',{},drop)};
+      acts.append(done,drop);c.append(acts,lnk);
+    }else{
+      const re=el('button','sec2','↩ Volver a pendiente');re.onclick=()=>act(p,'pedido-reopen',{},re);acts.append(re);c.append(acts);
+    }
+    box.append(c);
+  }
+}
+async function act(p,action,extra,btn){
+  btn.disabled=true;$('#e7').textContent='';$('#o7').textContent='';
+  try{const d=await call({action,id:p.id,...extra});PEDS=PEDS.map(x=>x.id===p.id?d.pedido:x);renderPeds();
+    $('#o7').textContent=action==='pedido-done'?(d.pedido.tgSent?'Marcado como subido y avisado por Telegram ✓':'Marcado como subido ✓ (la app le avisará'+(d.pedido.avisos?'':'; no activó el aviso de Telegram')+')'):'Listo ✓'}
+  catch(ex){if(ex.message==='401'){logout()}else{$('#e7').textContent=ex.message;btn.disabled=false}}
+}
+for(const b of document.querySelectorAll('.tabs button'))b.onclick=()=>{PF=b.dataset.f;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));renderPeds()};
+async function loadPeds(){
+  try{const d=await call({action:'pedidos'});PEDS=d.pedidos||[];renderBot(d.bot);renderPeds()}
+  catch(ex){if(ex.message==='401'){logout()}else{$('#botbox').textContent='';$('#e7').textContent='No se pudieron cargar los pedidos: '+ex.message}}
+}
 function logout(){KEY='';sessionStorage.removeItem('ax_admin');$('#panel').classList.add('hide');$('#login').classList.remove('hide');$('#e1').textContent='La sesión expiró, entra de nuevo.'}
 async function open(){
-  try{const d=await call({action:'get'});$('#login').classList.add('hide');$('#panel').classList.remove('hide');render(d.flags);renderAds(d.ads);renderStatus(d.status)}
+  try{const d=await call({action:'get'});$('#login').classList.add('hide');$('#panel').classList.remove('hide');render(d.flags);renderAds(d.ads);renderStatus(d.status);loadPeds()}
   catch(ex){if(ex.message==='401'){$('#e1').textContent='Clave incorrecta'}else{$('#e1').textContent=ex.message}KEY='';sessionStorage.removeItem('ax_admin')}
 }
 $('#enter').onclick=()=>{KEY=$('#k').value.trim();if(!KEY)return;sessionStorage.setItem('ax_admin',KEY);$('#enter').disabled=true;open().finally(()=>{$('#enter').disabled=false})};
