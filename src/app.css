@@ -780,3 +780,71 @@ html.has-cine .cine-only { display: inline-flex; }
 .ltile-x:active { background: #e5484d; transform: scale(.92); }
 .toast-undo { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
 .toast-undo button { border: 0; background: none; color: #5b3fd6; font-weight: 900; font-size: 14px; cursor: pointer; padding: 2px 0; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ================= Intro animada al abrir la app (~2,9 s) =================
+   Arranca desde el mismo logo del splash de Android. Es solo CSS: se ve desde el primer cuadro y,
+   aunque falle el JavaScript, termina sola (queda invisible y no bloquea toques). */
+.intro { display: none; }
+.intro-on .intro { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 45%, #10121c 0%, #07080c 62%);
+  animation: intro-out .7s cubic-bezier(.6,0,.4,1) 2.25s forwards; }
+.intro-on body { overflow: hidden; }
+.intro.skip { animation: intro-out .3s ease forwards !important; }
+.intro-stage { position: relative; display: grid; justify-items: center; animation: intro-zoom .75s cubic-bezier(.7,0,.3,1) 2.2s forwards; }
+
+/* logo: el contorno se dibuja, se llena de luz y late */
+.intro-logo { width: 156px; height: 156px; margin: -14px 0 -18px; overflow: visible; filter: drop-shadow(0 0 0 rgba(200,255,46,0));
+  animation: intro-pop .55s cubic-bezier(.2,1.4,.4,1) .05s both, intro-glow 1.4s ease .85s both, intro-lift .6s cubic-bezier(.3,0,.2,1) 1.05s forwards; }
+.intro-a { fill: url(#ig); fill-opacity: .16; stroke: url(#ig); stroke-width: 1.4; stroke-linejoin: round;
+  stroke-dasharray: 190; stroke-dashoffset: 190;
+  animation: intro-draw .6s cubic-bezier(.6,0,.2,1) .05s forwards, intro-fill .3s ease .66s forwards; }
+.intro-notch { fill: #07080c; opacity: 0; animation: intro-fade .2s ease .8s forwards; }
+
+/* destello: anillos, rayos y chispas que salen del logo */
+.intro-ring, .intro-rays, .intro-parts { position: absolute; left: 50%; top: 64px; pointer-events: none; }
+.intro-ring { width: 120px; height: 120px; margin: -60px 0 0 -60px; border-radius: 50%; border: 2px solid rgba(200,255,46,.85);
+  opacity: 0; animation: intro-ring .9s cubic-bezier(.1,.6,.3,1) .82s forwards; }
+.intro-ring.r2 { border-color: rgba(123,92,255,.8); animation-delay: .95s; }
+.intro-rays { width: 520px; height: 520px; margin: -260px 0 0 -260px; border-radius: 50%; opacity: 0;
+  background: conic-gradient(from 0deg, transparent 0 8deg, rgba(200,255,46,.16) 10deg, transparent 14deg 40deg, rgba(123,92,255,.16) 44deg, transparent 48deg 80deg,
+    rgba(200,255,46,.12) 83deg, transparent 87deg 125deg, rgba(123,92,255,.14) 128deg, transparent 132deg 170deg, rgba(200,255,46,.14) 174deg, transparent 178deg 215deg,
+    rgba(123,92,255,.14) 219deg, transparent 223deg 260deg, rgba(200,255,46,.12) 263deg, transparent 267deg 305deg, rgba(123,92,255,.14) 309deg, transparent 313deg);
+  -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%); mask: radial-gradient(circle, #000 18%, transparent 68%);
+  animation: intro-rays 2s ease-out .8s forwards; }
+.intro-parts { width: 0; height: 0; }
+.intro-parts i { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; opacity: 0;
+  background: #c8ff2e; box-shadow: 0 0 10px 2px rgba(200,255,46,.7);
+  animation: intro-spark .95s cubic-bezier(.1,.7,.3,1) calc(.86s + var(--t)) forwards; }
+.intro-parts i:nth-child(even) { background: #a48bff; box-shadow: 0 0 10px 2px rgba(123,92,255,.75); }
+
+/* nombre: letra por letra, con brillo que lo cruza */
+.intro-word { position: relative; display: flex; margin-top: 18px; padding: 4px 2px;
+  font: 800 clamp(32px, 10vw, 46px)/1 var(--display); letter-spacing: .14em; color: var(--acc);
+  text-shadow: 0 0 18px rgba(200,255,46,.35); }
+.intro-word span { display: inline-block; opacity: 0; transform: translateY(70%) scale(.9); filter: blur(6px);
+  animation: intro-letter .5s cubic-bezier(.2,.9,.3,1.2) calc(1.08s + var(--i) * .055s) forwards, intro-flash .42s ease calc(1.62s + var(--i) * .045s); }
+.intro-shine { display: none; }
+.intro-tag { margin: 12px 0 0; font-size: 12.5px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: #9aa1b5; opacity: 0;
+  animation: intro-fade .5s ease 1.6s forwards; }
+
+@keyframes intro-pop { from { opacity: .5; transform: scale(.86); } }
+@keyframes intro-draw { to { stroke-dashoffset: 0; } }
+@keyframes intro-fill { to { fill-opacity: 1; stroke-opacity: 0; } }
+@keyframes intro-fade { to { opacity: 1; } }
+@keyframes intro-glow { 0% { filter: drop-shadow(0 0 0 rgba(200,255,46,0)); } 18% { filter: drop-shadow(0 0 26px rgba(200,255,46,.9)); }
+  100% { filter: drop-shadow(0 0 12px rgba(200,255,46,.35)); } }
+@keyframes intro-lift { to { transform: translateY(-6px) scale(.94); } }
+@keyframes intro-ring { 0% { opacity: .95; transform: scale(.6); } 100% { opacity: 0; transform: scale(3.4); border-width: 1px; } }
+@keyframes intro-rays { 0% { opacity: 0; transform: scale(.4) rotate(0); } 25% { opacity: 1; } 100% { opacity: 0; transform: scale(1.15) rotate(50deg); } }
+@keyframes intro-spark { 0% { opacity: 1; transform: rotate(var(--a)) translateX(30px) scale(var(--s)); }
+  100% { opacity: 0; transform: rotate(var(--a)) translateX(var(--d)) scale(0); } }
+@keyframes intro-letter { to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes intro-flash { 45% { color: #fff; text-shadow: 0 0 22px rgba(255,255,255,.9), 0 0 40px rgba(200,255,46,.8); } }
+@keyframes intro-zoom { to { transform: scale(7); opacity: 0; filter: blur(4px); } }
+@keyframes intro-out { 0% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-on .intro { animation: intro-out .4s ease .6s forwards !important; }
+  .intro-on .intro * { animation-duration: .01s !important; animation-delay: 0s !important; }
+}
+@media (prefers-reduced-motion: reduce) { .intro-on .intro-stage { animation: none !important; } }
