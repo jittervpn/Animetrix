@@ -54,6 +54,8 @@ public class MainActivity extends Activity {
 
     private static final String HOME = "https://www.animetrix.lat/";
     private static final String TELEGRAM = "https://t.me/animetrixlat";
+    private static final int REQ_NATIVE = 7301;
+    private String nativeNext = null;   // /ver del siguiente episodio, mientras el reproductor nativo está abierto
 
     private WebView web;
     private ProgressBar progress;
@@ -193,7 +195,8 @@ public class MainActivity extends Activity {
         // Sin las marcas de "visor web" ("; wv" y "Version/4.0"): algunos servidores de video no cargan
         // dentro de apps y con ellas el reproductor se quedaba buscando servidor.
         String ua = s.getUserAgentString().replace("; wv)", ")").replace(" Version/4.0", "");
-        s.setUserAgentString(ua + " AnimetrixApp/" + BuildConfig.VERSION_NAME + " AnimetrixCine/1");
+        // AnimetrixExo/1: tiene reproductor nativo (ExoPlayer); los videos de AnimetrixLat se abren en PlayerActivity.
+        s.setUserAgentString(ua + " AnimetrixApp/" + BuildConfig.VERSION_NAME + " AnimetrixCine/1 AnimetrixExo/1");
         hideRequestedWith(s);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) s.setSafeBrowsingEnabled(true);
 
@@ -259,6 +262,41 @@ public class MainActivity extends Activity {
             Notifier.Result r = Notifier.check(getApplicationContext());
             if (r.latestCode > BuildConfig.VERSION_CODE && r.updateUrl != null) runOnUiThread(() -> offerUpdate(r));
         }, "animetrix-open-check").start();
+    }
+
+    /* ------------------------------------------------ reproductor nativo (ExoPlayer) */
+
+    /** /app-accion?a=ver-nativo&u=<video>&t=<título>&n=<siguiente /ver>: lo pide la página de ver al tocar play. */
+    private void openNative(Uri u) {
+        String video = u.getQueryParameter("u");
+        if (video == null || !video.startsWith("https://")) return;
+        String next = u.getQueryParameter("n");
+        nativeNext = next != null && next.matches("^/ver\\?[\\w=&%.-]+$") ? next : null;
+        Intent i = new Intent(this, PlayerActivity.class)
+            .putExtra(PlayerActivity.EXTRA_URL, video)
+            .putExtra(PlayerActivity.EXTRA_TITLE, u.getQueryParameter("t"))
+            .putExtra(PlayerActivity.EXTRA_HAS_NEXT, nativeNext != null);
+        try { startActivityForResult(i, REQ_NATIVE); } catch (Exception e) { toast("No se pudo abrir el reproductor"); }
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode != REQ_NATIVE || web == null) return;
+        String action = data != null ? data.getStringExtra(PlayerActivity.RESULT_ACTION) : null;
+        if (PlayerActivity.ACTION_NEXT.equals(action) && nativeNext != null) {
+            // Siguiente episodio: se abre su página con ?nativo=1 y el video arranca solo en el reproductor nativo
+            // (antes, el anuncio de pantalla completa si corresponde, igual que al abrir cualquier episodio).
+            Uri next = Uri.parse(HOME).buildUpon().encodedPath("/ver").encodedQuery(Uri.parse(nativeNext).getEncodedQuery())
+                .appendQueryParameter("nativo", "1").build();
+            if (banner == null || !banner.showBeforePlayer(seen -> {
+                if (web != null) web.loadUrl(seen ? next.buildUpon().fragment("anuncio-visto").build().toString() : next.toString());
+            })) web.loadUrl(next.toString());
+        } else if (PlayerActivity.ACTION_WEB.equals(action)) {
+            // No se pudo en el reproductor nativo: el reproductor web de la página lo reproduce él mismo.
+            web.evaluateJavascript("(function(){var f=document.getElementById('player');if(f&&f.contentWindow)f.contentWindow.postMessage({target:'animetrixlat',cmd:'inline'},'*')})()", null);
+        }
+        nativeNext = null;
     }
 
     /* ------------------------------------------------ opciones del menú lateral */
@@ -660,6 +698,7 @@ public class MainActivity extends Activity {
             if (isOwnHttps(u) && "/compartir".equals(u.getPath())) { shareTitle(u); return true; }
             if (isOwnHttps(u) && "/app-accion".equals(u.getPath())) {
                 if ("anuncio".equals(u.getQueryParameter("a"))) openAdClick(u.getQueryParameter("u"));
+                else if ("ver-nativo".equals(u.getQueryParameter("a"))) openNative(u);
                 else appAction(u.getQueryParameter("a"));
                 return true;
             }

@@ -729,6 +729,23 @@
   const IN_APP = /AnimetrixApp\//.test(navigator.userAgent);
   if (IN_APP) document.documentElement.classList.add('in-app');
   if (/AnimetrixCine\//.test(navigator.userAgent)) document.documentElement.classList.add('has-cine');
+  // App con reproductor nativo (ExoPlayer): los videos de AnimetrixLat se abren en la app al tocar play.
+  const NATIVE = IN_APP && /AnimetrixExo\//.test(navigator.userAgent);
+  // Siguiente episodio pedido desde el reproductor nativo: se abre solo, sin volver a tocar play.
+  const NATIVE_NEXT = NATIVE && new URLSearchParams(location.search).get('nativo') === '1';
+  const isAtx = (u) => /^https:\/\/animetrixlat\.vercel\.app\//.test(String(u || ''));
+  const withAuto = (u) => (NATIVE_NEXT && isAtx(u) && !/[?&]autoplay=1/.test(u) ? u + (u.includes('?') ? '&' : '?') + 'autoplay=1' : u);
+
+  /** El reproductor de AnimetrixLat pide abrir el video en el reproductor nativo de la app. */
+  function openNative(frame, d) {
+    const src = String(d.src || '');
+    if (!/^https:\/\/[^\s]+$/.test(src)) return;
+    let w = {}; try { w = JSON.parse($('[data-watch]')?.dataset.watch || '{}'); } catch { w = {}; }
+    const title = String(w.title || d.title || 'Animetrix') + (w.type !== 'movie' && w.ep ? ' · T' + w.se + ' E' + w.ep : '');
+    const next = $('.ep-nav a.btn.primary')?.getAttribute('href') || '';
+    const q = new URLSearchParams({ a: 'ver-nativo', u: src, t: title.slice(0, 160), n: /^\/ver\?[\w=&%.-]+$/.test(next) ? next : '' });
+    location.href = '/app-accion?' + q.toString();
+  }
 
   /* Pantalla "Cargando video…" sobre el reproductor + barra del modo cine (se esconde sola). */
   function initPlayerUi() {
@@ -737,8 +754,11 @@
       // El reproductor de AnimetrixLat avisa apenas arranca su intro: se quita "Cargando video…" al instante
       // (antes se esperaba a que el reproductor terminara de cargar todo y la intro pasaba tapada).
       window.addEventListener('message', (e) => {
-        if (e.source === frame.contentWindow && e.data && e.data.source === 'animetrixlat') load.classList.add('done');
+        if (e.source !== frame.contentWindow || !e.data || e.data.source !== 'animetrixlat') return;
+        load.classList.add('done');
+        if (NATIVE && e.data.event === 'native') openNative(frame, e.data);
       });
+      if (!frame.dataset.src && frame.src !== withAuto(frame.src)) frame.src = withAuto(frame.src);
       let done = false;
       const hide = () => { if (done) return; done = true; setTimeout(() => load.classList.add('done'), 500); };
       if (document.readyState === 'complete') hide(); else frame.addEventListener('load', hide);
@@ -937,7 +957,7 @@
         frame.addEventListener('load', hide, { once: true });
         setTimeout(hide, 15000);
       }
-      frame.src = src;
+      frame.src = withAuto(src);
     };
     let cfg = null; try { cfg = JSON.parse(box?.dataset.vast || 'null'); } catch { cfg = null; }
     // La app ya mostró un anuncio de pantalla completa (Start.io) justo antes: no se pasa otro.

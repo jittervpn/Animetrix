@@ -56,4 +56,9 @@ dependencies {
     implementation 'com.google.android.gms:play-services-ads:25.4.0'
     // Start.io: banner y pantalla completa de la app (App ID y encendido desde /admin).
     implementation 'com.startapp:inapp-sdk:5.+'
+    // Reproductor nativo ExoPlayer (Media3) para los videos de AnimetrixLat (.mp4 y HLS .m3u8). Ver PlayerActivity.
+    def media3 = '1.8.0'
+    implementation "androidx.media3:media3-exoplayer:$media3"
+    implementation "androidx.media3:media3-exoplayer-hls:$media3"
+    implementation "androidx.media3:media3-ui:$media3"
 }
