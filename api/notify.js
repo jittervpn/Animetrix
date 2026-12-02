@@ -10,20 +10,37 @@ import { validId, getPedido, watchUrl } from '../lib/pedidos.js';
 const REPO = 'jittervpn/Animetrix';
 let appCache = { t: 0, v: null };
 
+const TAG_RE = /^app-v(\d+)\.(\d+)\.(\d+)$/;
+const asVersion = (tag) => {
+  const m = TAG_RE.exec(String(tag || ''));
+  return m ? { code: Number(m[3]), name: `${m[1]}.${m[2]}.${m[3]}`, url: `https://github.com/${REPO}/releases/latest/download/Animetrix.apk` } : null;
+};
+
+/**
+ * Última versión publicada de la app. Primero se lee la redirección de github.com/…/releases/latest
+ * (no tiene el límite de 60 consultas por hora de la API de GitHub, que en Vercel se agota porque la IP es
+ * compartida y dejaba a la app sin aviso de actualización); si falla, la API.
+ */
 async function latestApp() {
-  if (Date.now() - appCache.t < 10 * 60e3) return appCache.v;
+  if (Date.now() - appCache.t < (appCache.v ? 10 : 1) * 60e3) return appCache.v;
   let v = null;
   try {
-    const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
-      headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'Animetrix' },
-      redirect: 'error', signal: AbortSignal.timeout(5000),
+    const r = await fetch(`https://github.com/${REPO}/releases/latest`, {
+      headers: { 'User-Agent': 'Animetrix' }, redirect: 'manual', signal: AbortSignal.timeout(5000),
     });
-    if (r.ok) {
-      const j = await r.json();
-      const m = /^app-v(\d+)\.(\d+)\.(\d+)$/.exec(String(j.tag_name || ''));
-      if (m) v = { code: Number(m[3]), name: `${m[1]}.${m[2]}.${m[3]}`, url: 'https://github.com/jittervpn/Animetrix/releases/latest/download/Animetrix.apk' };
-    }
-  } catch { /* sin datos de versión */ }
+    const loc = r.headers.get('location') || '';
+    v = asVersion(decodeURIComponent(loc.split('/releases/tag/')[1] || ''));
+  } catch { /* se prueba con la API */ }
+  if (!v) {
+    try {
+      const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
+        headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'Animetrix' },
+        redirect: 'error', signal: AbortSignal.timeout(5000),
+      });
+      if (r.ok) v = asVersion((await r.json()).tag_name);
+      else console.error('[animetrix-notify] GitHub API', r.status);
+    } catch { /* sin datos de versión */ }
+  }
   appCache = { t: Date.now(), v: v ?? appCache.v };
   return appCache.v;
 }

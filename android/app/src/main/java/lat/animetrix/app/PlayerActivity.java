@@ -6,17 +6,22 @@ import android.content.pm.ActivityInfo;
 import android.graphics.Color;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.util.TypedValue;
 import android.view.Gravity;
+import android.view.DisplayCutout;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.widget.Button;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.OptIn;
@@ -28,6 +33,7 @@ import androidx.media3.datasource.DefaultDataSource;
 import androidx.media3.datasource.DefaultHttpDataSource;
 import androidx.media3.exoplayer.ExoPlayer;
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory;
+import androidx.media3.ui.AspectRatioFrameLayout;
 import androidx.media3.ui.PlayerView;
 
 /**
@@ -49,6 +55,8 @@ public class PlayerActivity extends Activity {
     private String url;
     private boolean hasNext;
     private long resumeAt = 0;
+    private Button fitBtn;
+    private LinearLayout topBar;
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -61,7 +69,55 @@ public class PlayerActivity extends Activity {
         if (saved != null) resumeAt = saved.getLong(KEY_POS, resumeAt);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+        // Pantalla completa de verdad: el video ocupa también la zona del notch / cámara y detrás de las barras.
+        if (Build.VERSION.SDK_INT >= 28) {
+            WindowManager.LayoutParams lp = getWindow().getAttributes();
+            lp.layoutInDisplayCutoutMode = Build.VERSION.SDK_INT >= 30
+                ? WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+                : WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+            getWindow().setAttributes(lp);
+        }
+        if (Build.VERSION.SDK_INT >= 30) getWindow().setDecorFitsSystemWindows(false);
         buildUi(in.getStringExtra(EXTRA_TITLE));
+        hideBars();
+    }
+
+    /* ---------------- ajuste del video (mismo ajuste que el reproductor web: "video_fit") */
+
+    private boolean fillScreen() {
+        return !VideoFit.CONTAIN.equals(getSharedPreferences("app", MODE_PRIVATE).getString("video_fit", VideoFit.COVER));
+    }
+
+    @OptIn(markerClass = UnstableApi.class)
+    private void applyFit() {
+        boolean fill = fillScreen();
+        // Ampliar: llena toda la pantalla (recorta un poco los bordes). Ajustar: se ve el cuadro entero.
+        view.setResizeMode(fill ? AspectRatioFrameLayout.RESIZE_MODE_ZOOM : AspectRatioFrameLayout.RESIZE_MODE_FIT);
+        if (fitBtn != null) fitBtn.setText(fill ? "⤡ Ajustar" : "⤢ Ampliar");
+    }
+
+    private void toggleFit() {
+        boolean fill = !fillScreen();
+        getSharedPreferences("app", MODE_PRIVATE).edit().putString("video_fit", fill ? VideoFit.COVER : VideoFit.CONTAIN).apply();
+        applyFit();
+        Toast.makeText(this, fill ? R.string.fit_cover : R.string.fit_contain, Toast.LENGTH_SHORT).show();
+    }
+
+    /* ---------------- barras del sistema ocultas (se ven deslizando desde el borde) */
+
+    @SuppressWarnings("deprecation")
+    private void hideBars() {
+        if (Build.VERSION.SDK_INT >= 30) {
+            WindowInsetsController c = getWindow().getInsetsController();
+            if (c != null) {
+                c.hide(WindowInsets.Type.systemBars());
+                c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+            }
+        } else {
+            getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
+                | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_STABLE);
+        }
     }
 
     private int dp(int v) {
@@ -95,7 +151,7 @@ public class PlayerActivity extends Activity {
         root.addView(view, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 
         // Barra de arriba: volver, título y "Siguiente".
-        LinearLayout bar = new LinearLayout(this);
+        LinearLayout bar = topBar = new LinearLayout(this);
         bar.setOrientation(LinearLayout.HORIZONTAL);
         bar.setGravity(Gravity.CENTER_VERTICAL);
         bar.setPadding(dp(8), dp(10), dp(16), dp(10));
@@ -118,6 +174,12 @@ public class PlayerActivity extends Activity {
         name.setSingleLine(true);
         name.setEllipsize(TextUtils.TruncateAt.END);
         bar.addView(name, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+
+        fitBtn = pill("⤡ Ajustar", false);
+        fitBtn.setOnClickListener(v -> toggleFit());
+        LinearLayout.LayoutParams fp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, dp(40));
+        fp.rightMargin = dp(8);
+        bar.addView(fitBtn, fp);
 
         if (hasNext) {
             Button next = pill("Siguiente ›", true);
@@ -155,7 +217,18 @@ public class PlayerActivity extends Activity {
 
         // La barra de arriba aparece y se esconde junto con los controles del reproductor.
         view.setControllerVisibilityListener((PlayerView.ControllerVisibilityListener) bar::setVisibility);
+        // El video llega hasta los bordes; los botones se corren lo justo para no quedar debajo del notch.
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
+            int l = 0, t = 0, r = 0;
+            if (Build.VERSION.SDK_INT >= 28) {
+                DisplayCutout dc = insets.getDisplayCutout();
+                if (dc != null) { l = dc.getSafeInsetLeft(); t = dc.getSafeInsetTop(); r = dc.getSafeInsetRight(); }
+            }
+            topBar.setPadding(dp(8) + l, dp(10) + t, dp(16) + r, dp(10));
+            return insets;
+        });
         setContentView(root);
+        applyFit();
     }
 
     @OptIn(markerClass = UnstableApi.class)
@@ -209,11 +282,11 @@ public class PlayerActivity extends Activity {
         out.putLong(KEY_POS, player != null ? player.getCurrentPosition() : resumeAt);
     }
 
+    @Override protected void onResume() { super.onResume(); hideBars(); }
+
     @Override
     public void onWindowFocusChanged(boolean hasFocus) {
         super.onWindowFocusChanged(hasFocus);
-        if (hasFocus) getWindow().getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY
-            | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
-            | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_STABLE);
+        if (hasFocus) hideBars();
     }
 }
