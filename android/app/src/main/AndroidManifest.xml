@@ -73,6 +73,14 @@
             </intent-filter>
         </activity>
 
+        <!-- Reproductor nativo (ExoPlayer) para los videos de AnimetrixLat. Solo lo abre la propia app. -->
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen"
+            android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode" />
+
         <!-- Revisión periódica de novedades (no se puede invocar desde otras apps). -->
         <service
             android:name=".CheckJob"
