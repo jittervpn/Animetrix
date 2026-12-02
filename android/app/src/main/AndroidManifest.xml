@@ -73,6 +73,21 @@
             </intent-filter>
         </activity>
 
+        <!-- PRUEBA de ExoPlayer: ícono aparte "Probar ExoPlayer" (solo en el APK de prueba). -->
+        <activity
+            android:name=".ExoTestActivity"
+            android:exported="true"
+            android:label="Probar ExoPlayer"
+            android:taskAffinity="lat.animetrix.app.exoprueba"
+            android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
         <!-- Revisión periódica de novedades (no se puede invocar desde otras apps). -->
         <service
             android:name=".CheckJob"
