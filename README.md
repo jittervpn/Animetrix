@@ -90,7 +90,19 @@ Todo se configura en **animetrix.lat/admin → AdMob · Banner**:
 - **Intersticial antes del video**: pantalla completa al abrir el reproductor (`/ver`), con un mínimo de minutos entre uno y otro. Si no hay anuncio listo, el video abre directo.
 - `/ads.txt` y `/app-ads.txt` son archivos fijos en `public/` (AdSense + vendedores autorizados de Start.io).
 
-Necesita la misma Blob store que ya usan los interruptores (`BLOB_READ_WRITE_TOKEN`) y `ADMIN_SECRET`.
+Necesita el almacén de datos (`STORE_URL` + `STORE_KEY`, ver abajo) y `ADMIN_SECRET`.
+
+## Almacén de datos (tu hosting)
+
+Los ajustes del panel, los pedidos y el estado del canal de Telegram se guardan en tu hosting, no en Vercel Blob
+(el plan gratis de Vercel Blob tiene un tope de operaciones por mes y al pasarlo suspende el almacenamiento 30 días).
+
+1. Abre `hosting/animetrix-store.php`, cambia `CLAVE` por una clave larga y aleatoria (32+ caracteres).
+2. Súbelo a `public_html` de tu hosting (cPanel/hPanel → Administrador de archivos).
+3. En Vercel, en **animetrix** y **animetrixlat**: `STORE_URL = https://tu-dominio/animetrix-store.php` y
+   `STORE_KEY = la misma clave`. Vuelve a desplegar.
+
+Los datos quedan en la carpeta `animetrix-data` (fuera de `public_html` si el hosting lo permite).
 
 ## Probar en tu PC
 

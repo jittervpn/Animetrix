@@ -5,7 +5,7 @@
 //   /pedidos       muestra el estado de sus pedidos
 //   /baja          deja de recibir avisos
 import { timingSafeEqual } from 'node:crypto';
-import { del } from '@vercel/blob';
+import { del } from '../lib/store.js';
 import { securityHeaders, sendJson, logSuspicious } from '../lib/http.js';
 import {
   SITE, TYPES, esc, bot, botReady, webhookSecret, getPedido, savePedido, listPedidos, rememberChat, tellDone, watchUrl,
