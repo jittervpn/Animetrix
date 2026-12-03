@@ -104,6 +104,11 @@ Los ajustes del panel, los pedidos y el estado del canal de Telegram se guardan 
 
 Los datos quedan en la carpeta `animetrix-data` (fuera de `public_html` si el hosting lo permite).
 
+Si el dominio principal está en Vercel (como animetrix.lat), usa un subdominio para el hosting
+(p. ej. `datos.animetrix.lat`, registro A a la IP del hosting). Mientras ese subdominio no tenga su propio
+certificado, pon `STORE_TLS_NAME = nombre del servidor` (p. ej. `server66.shared.spaceship.host`): la
+conexión se verifica con el certificado del servidor y sigue cifrada.
+
 ## Probar en tu PC
 
 ```bash
