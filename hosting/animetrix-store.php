@@ -45,7 +45,7 @@ if (!is_dir($dir) && !@mkdir($dir, 0700, true)) {
     if (!is_dir($dir)) @mkdir($dir, 0700, true);
 }
 if (!is_dir($dir) || !is_writable($dir)) out(500, ['error' => 'No se puede escribir en la carpeta animetrix-data']);
-if (strpos(realpath($dir), realpath(__DIR__)) === 0 && !file_exists($dir . '/.htaccess')) {
+if (!file_exists($dir . "/.htaccess")) {
     @file_put_contents($dir . '/.htaccess', "Require all denied\nDeny from all\n");
 }
 
