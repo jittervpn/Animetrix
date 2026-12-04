@@ -415,21 +415,76 @@ function putFile(url, file, size, headers, onBytes) {
   });
 }
 
+// Permiso de Supabase (…/storage/v1/object/upload/sign/<bucket>/<ruta>?token=…): se sube por partes (TUS),
+// porque la puerta de la nube rechaza (413) los archivos grandes enviados de una sola vez.
+function tusTarget(url) {
+  try {
+    const u = new URL(url);
+    const m = /\/storage\/v1\/object\/upload\/sign\/([^/]+)\/(.+)$/.exec(decodeURIComponent(u.pathname));
+    const token = u.searchParams.get('token');
+    return m && token ? { endpoint: `${u.origin}/storage/v1/upload/resumable/sign`, bucket: m[1], object: m[2], token } : null;
+  } catch { return null; }
+}
+
+const TUS_CHUNK = 6 * 1024 * 1024;   // Supabase pide partes de exactamente 6 MB (menos la última)
+async function uploadTus(t, file, size, onBytes) {
+  const b64 = (v) => Buffer.from(v).toString('base64');
+  const base = { 'Tus-Resumable': '1.0.0', 'x-signature': t.token };
+  const cr = await fetch(t.endpoint, {
+    method: 'POST',
+    headers: { ...base, 'Upload-Length': String(size), 'x-upsert': 'true',
+      'Upload-Metadata': [`bucketName ${b64(t.bucket)}`, `objectName ${b64(t.object)}`, `contentType ${b64('video/mp4')}`, `cacheControl ${b64('3600')}`].join(',') },
+    signal: AbortSignal.timeout(60000),
+  });
+  const loc = cr.headers.get('location');
+  if (cr.status !== 201 || !loc) throw new Error(`la nube respondió ${cr.status} al empezar la subida: ${(await cr.text().catch(() => '')).slice(0, 200)}`);
+  mask(loc);
+  const fh = await fsp.open(file, 'r');
+  try {
+    let off = 0, fails = 0;
+    while (off < size) {
+      const len = Math.min(TUS_CHUNK, size - off);
+      const chunk = Buffer.alloc(len);
+      await fh.read(chunk, 0, len, off);
+      try {
+        const r = await fetch(loc, {
+          method: 'PATCH',
+          headers: { ...base, 'Upload-Offset': String(off), 'Content-Type': 'application/offset+octet-stream' },
+          body: chunk, signal: AbortSignal.timeout(180000),
+        });
+        if (r.status !== 204) throw new Error(`la nube respondió ${r.status}: ${(await r.text().catch(() => '')).slice(0, 200)}`);
+        off = Number(r.headers.get('upload-offset')) || off + len;
+        fails = 0;
+        onBytes(off);
+      } catch (e) {
+        if (++fails > 6) throw e;
+        console.log(`parte en ${off} falló (${e.message}); reintento ${fails}`);
+        await sleep(3000 * fails);
+        // Se pregunta hasta dónde llegó para seguir desde ahí.
+        const h = await fetch(loc, { method: 'HEAD', headers: base, signal: AbortSignal.timeout(30000) }).catch(() => null);
+        const got = Number(h?.headers.get('upload-offset'));
+        if (Number.isFinite(got) && got >= 0) off = got;
+      }
+    }
+  } finally { await fh.close(); }
+}
+
 async function uploadCloud(file, inner) {
   const size = fs.statSync(file).size;
   const filename = safeName(path.basename(file));
   const up = await bot('cloudurl', { filename, size, mime: 'video/mp4' });
   mask(up.url);
   let shown = -1;
-  for (const t of [1, 2]) {
-    try {
-      await putFile(up.url, file, size, { 'Content-Type': 'video/mp4', ...(up.headers || {}) },
-        (n) => { const p = pctOf(n, size); if (p !== shown) { shown = p; progress(`⬆️ Subiendo ${gb(size)} a tu nube… ${p}%`); } });
-      break;
-    } catch (e) {
-      if (t === 2) throw e;
-      console.log('reintento de subida a la nube:', e.message);
-      await sleep(5000);
+  const onBytes = (n) => { const p = pctOf(n, size); if (p !== shown) { shown = p; progress(`⬆️ Subiendo ${gb(size)} a tu nube… ${p}%`); } };
+  const tus = tusTarget(up.url);
+  if (tus) await uploadTus(tus, file, size, onBytes);
+  else {
+    for (const t of [1, 2]) {
+      try { await putFile(up.url, file, size, { 'Content-Type': 'video/mp4', ...(up.headers || {}) }, onBytes); break; } catch (e) {
+        if (t === 2) throw e;
+        console.log('reintento de subida a la nube:', e.message);
+        await sleep(5000);
+      }
     }
   }
   await bot('clouddone', { path: up.path, filename, size, inner });
