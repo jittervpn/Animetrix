@@ -1,25 +1,43 @@
 name: Canal de Telegram (publicación automática)
 
 on:
-  # La publicación automática ahora la hace Vercel (/api/cron-telegram, activado por cron-job.org).
-  # Este flujo queda solo para uso manual.
+  # Cada 10 minutos le pide a Vercel (/api/cron-telegram) que publique lo nuevo en el canal.
+  # Se identifica con el token OIDC de GitHub: no hace falta ningún secreto ni cron-job.org.
+  schedule:
+    - cron: '*/10 * * * *'
   workflow_dispatch:
     inputs:
       mode:
-        description: 'check = novedades · intro = estrenar el canal · weekly = resumen semanal'
+        description: 'check = publicar novedades ahora · intro = estrenar el canal · weekly = resumen semanal'
         default: check
         type: choice
         options: [check, intro, weekly]
 
 permissions:
   contents: read
+  id-token: write   # para el token OIDC con el que Vercel reconoce este flujo
 
 concurrency:
   group: telegram-poster
   cancel-in-progress: false
 
 jobs:
+  # Publicación normal: la hace Vercel con el estado guardado en tu hosting.
+  vercel:
+    if: github.event_name == 'schedule' || inputs.mode == 'check'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publicar novedades
+        run: |
+          oidc=$(curl -fsS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=animetrix-cron" | jq -r .value)
+          code=$(curl -sS -o resp.json -w '%{http_code}' --max-time 120 -X POST -H "Authorization: Bearer $oidc" https://www.animetrix.lat/api/cron-telegram)
+          echo "HTTP $code"; cat resp.json; echo
+          test "$code" = 200
+
+  # Solo manual: estrenar el canal o forzar el resumen semanal con el script anterior.
   post:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode != 'check'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -41,7 +59,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: '@animetrixlat'
-          MODE: ${{ github.event_name == 'schedule' && (github.event.schedule == '0 0 * * 1' && 'weekly' || 'check') || inputs.mode }}
+          MODE: ${{ inputs.mode }}
         run: node scripts/telegram-post.mjs
 
       - name: Guardar estado
