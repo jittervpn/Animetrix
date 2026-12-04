@@ -1,10 +1,17 @@
 name: Exportar llave de firma (manual)
 
-# Descifra la llave de firma de la app y la entrega en un .zip cifrado con tu secreto EXPORT_PASS
-# (AES-256), junto con el alias y la contraseña. El repositorio es público: el .zip solo se abre
-# con EXPORT_PASS, y nada sensible se escribe en el registro. El artefacto se borra solo en 1 día.
+# Descifra la llave de firma de la app y la entrega cifrada, junto con el alias y la contraseña.
+# El repositorio es público, así que nunca sale en claro:
+#  - con el campo "clave" (llave pública RSA en base64): se cifra para quien tenga la llave privada;
+#  - si no, con el secreto EXPORT_PASS: un .zip AES-256 que se abre con esa contraseña.
+# Nada sensible se escribe en el registro. El artefacto se borra solo en 1 día.
 on:
   workflow_dispatch:
+    inputs:
+      clave:
+        description: 'Llave pública RSA (PEM en base64). Vacío = usar el secreto EXPORT_PASS'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -20,10 +27,11 @@ jobs:
         env:
           SIGNING_KEY: ${{ secrets.ANDROID_SIGNING_KEY }}
           EXPORT_PASS: ${{ secrets.EXPORT_PASS }}
+          CLAVE: ${{ inputs.clave }}
         run: |
           set -eu
           if [ -z "$SIGNING_KEY" ]; then echo "::error::Falta el secreto ANDROID_SIGNING_KEY"; exit 1; fi
-          if [ ${#EXPORT_PASS} -lt 12 ]; then echo "::error::Crea el secreto EXPORT_PASS (mínimo 12 caracteres)"; exit 1; fi
+          if [ -z "$CLAVE" ] && [ ${#EXPORT_PASS} -lt 12 ]; then echo "::error::Pon una llave pública o crea el secreto EXPORT_PASS (mínimo 12 caracteres)"; exit 1; fi
           D="$RUNNER_TEMP/firma"; mkdir -p "$D"
           printf '%s' "$SIGNING_KEY" > "$RUNNER_TEMP/k"
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in android/signing/release.jks.enc -out "$D/release.jks" -pass file:"$RUNNER_TEMP/k"
@@ -40,13 +48,25 @@ jobs:
           } > "$D/contraseña.txt"
           keytool -list -v -keystore "$D/release.jks" -storepass:file "$RUNNER_TEMP/k" -alias animetrix \
             | grep -E "SHA1:|SHA256:" | sed 's/^\s*/Huella /' >> "$D/contraseña.txt"
-          cd "$D" && 7z a -tzip -mem=AES256 -p"$EXPORT_PASS" "$RUNNER_TEMP/llave-animetrix.zip" release.jks contraseña.txt > /dev/null
+          O="$RUNNER_TEMP/salida"; mkdir -p "$O"
+          if [ -n "$CLAVE" ]; then
+            # Cifrado híbrido: el .tar con AES-256 (clave al azar) y esa clave con la llave pública RSA (OAEP).
+            printf '%s' "$CLAVE" | base64 -d > "$RUNNER_TEMP/pub.pem"
+            tar -C "$D" -cf "$RUNNER_TEMP/firma.tar" release.jks contraseña.txt
+            openssl rand -hex 32 > "$RUNNER_TEMP/aes"
+            openssl enc -aes-256-cbc -pbkdf2 -iter 100000 -in "$RUNNER_TEMP/firma.tar" -out "$O/firma.tar.enc" -pass file:"$RUNNER_TEMP/aes"
+            openssl pkeyutl -encrypt -pubin -inkey "$RUNNER_TEMP/pub.pem" -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 \
+              -in "$RUNNER_TEMP/aes" -out "$O/clave.enc"
+            rm -f "$RUNNER_TEMP/aes" "$RUNNER_TEMP/firma.tar"
+          else
+            cd "$D" && 7z a -tzip -mem=AES256 -p"$EXPORT_PASS" "$O/llave-animetrix.zip" release.jks contraseña.txt > /dev/null
+          fi
           rm -f "$RUNNER_TEMP/k" "$D/release.jks" "$D/contraseña.txt"
-          echo "Listo: descarga 'llave-animetrix' abajo, en Artifacts, y ábrelo con tu EXPORT_PASS."
+          echo "Listo: descarga 'llave-animetrix' abajo, en Artifacts."
 
       - uses: actions/upload-artifact@v4
         with:
           name: llave-animetrix
-          path: ${{ runner.temp }}/llave-animetrix.zip
+          path: ${{ runner.temp }}/salida/
           retention-days: 1
           if-no-files-found: error
