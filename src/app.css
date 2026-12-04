@@ -861,3 +861,67 @@ html.has-cine .cine-only { display: inline-flex; }
   .intro-on .intro * { animation-duration: .01s !important; animation-delay: 0s !important; }
 }
 @media (prefers-reduced-motion: reduce) { .intro-on .intro-stage { animation: none !important; } }
+
+/* ---------- Navidad: del 1 de diciembre al 1 de enero (lo activa /assets/inapp-3.js) ----------
+   Todo es CSS liviano: la nieve se mueve con transform (no repinta) y no aparece en el reproductor. */
+html.navidad { --acc-2: #ff4d5e; }   /* los brillos violetas pasan a rojo navideño; el lima queda como verde */
+.navidad body::before, .navidad body::after {
+  content: ''; position: fixed; left: 0; right: 0; z-index: 35; pointer-events: none; will-change: transform;
+}
+.navidad body::before {
+  top: -256px; height: calc(100vh + 256px); opacity: .75;
+  background-image: radial-gradient(circle at 18px 26px, rgba(255,255,255,0.95) 1.8px, transparent 3.0px), radial-gradient(circle at 92px 64px, rgba(255,255,255,0.95) 1.4px, transparent 2.6px), radial-gradient(circle at 170px 20px, rgba(255,255,255,0.95) 2.2px, transparent 3.4px), radial-gradient(circle at 230px 110px, rgba(255,255,255,0.95) 1.6px, transparent 2.8px), radial-gradient(circle at 54px 150px, rgba(255,255,255,0.95) 2.0px, transparent 3.2px), radial-gradient(circle at 140px 182px, rgba(255,255,255,0.95) 1.3px, transparent 2.5px), radial-gradient(circle at 205px 230px, rgba(255,255,255,0.95) 1.9px, transparent 3.1px), radial-gradient(circle at 10px 214px, rgba(255,255,255,0.95) 1.2px, transparent 2.4px); background-size: 256px 256px;
+  animation: ax-nieve 16s linear infinite;
+}
+.navidad body::after {
+  top: -180px; height: calc(100vh + 180px); opacity: .5;
+  background-image: radial-gradient(circle at 30px 40px, rgba(255,255,255,0.9) 1.1px, transparent 2.3px), radial-gradient(circle at 110px 12px, rgba(255,255,255,0.9) 0.9px, transparent 2.1px), radial-gradient(circle at 160px 96px, rgba(255,255,255,0.9) 1.2px, transparent 2.4px), radial-gradient(circle at 70px 120px, rgba(255,255,255,0.9) 0.8px, transparent 2.0px), radial-gradient(circle at 20px 160px, rgba(255,255,255,0.9) 1.0px, transparent 2.2px), radial-gradient(circle at 130px 150px, rgba(255,255,255,0.9) 0.9px, transparent 2.1px); background-size: 180px 180px; background-position: 40px 0;
+  animation: ax-nieve-2 24s linear infinite;
+}
+@keyframes ax-nieve { to { transform: translateY(256px); } }
+@keyframes ax-nieve-2 { to { transform: translateY(180px); } }
+.navidad body.watch::before, .navidad body.watch::after { display: none; }
+/* Gorro de Papá Noel sobre el logo */
+.navidad .brand { position: relative; }
+.navidad .brand::before {
+  content: ''; position: absolute; left: -8px; top: -12px; width: 28px; height: 23px; pointer-events: none;
+  background: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32"%3E%3Cpath d="M5 25C8 13 17 4 29 5.5c4 .5 6.5 3.5 5.8 7.2C30 9.8 24 12 22.5 25z" fill="%23e63946"/%3E%3Cpath d="M9 20c3-7 9-12 16-13" stroke="%23b5202e" stroke-width="2" fill="none" stroke-linecap="round" opacity=".55"/%3E%3Crect x="2" y="21.5" width="25" height="7.5" rx="3.75" fill="%23f4f6fb"/%3E%3Ccircle cx="35" cy="13.5" r="4.2" fill="%23f4f6fb"/%3E%3C/svg%3E') no-repeat center / contain; transform: rotate(-20deg);
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,.45));
+}
+.navidad .in-app .brand::before, .in-app.navidad .brand::before { left: -7px; top: -13px; width: 30px; height: 25px; }
+/* Guirnalda de luces bajo la barra de arriba: dos tiras que titilan alternadas */
+.navidad .topbar::before, .navidad .topbar::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -9px; height: 12px; pointer-events: none;
+  background-repeat: repeat-x; background-size: 112px 12px;
+}
+.navidad .topbar::before {
+  background-image:
+    linear-gradient(rgba(255,255,255,.16), rgba(255,255,255,.16)),
+    radial-gradient(circle at 14px 7px, #ff4d5e 2.6px, rgba(255,77,94,.35) 4.5px, transparent 6.5px),
+    radial-gradient(circle at 70px 7px, #ffd23f 2.6px, rgba(255,210,63,.35) 4.5px, transparent 6.5px);
+  background-size: 100% 1px, 112px 12px, 112px 12px; background-position: 0 3px, 0 0, 0 0;
+  animation: ax-luces 1.8s ease-in-out infinite alternate;
+}
+.navidad .topbar::after {
+  background-image:
+    radial-gradient(circle at 42px 7px, #c8ff2e 2.6px, rgba(200,255,46,.35) 4.5px, transparent 6.5px),
+    radial-gradient(circle at 98px 7px, #4dabff 2.6px, rgba(77,171,255,.35) 4.5px, transparent 6.5px);
+  animation: ax-luces 1.8s ease-in-out .9s infinite alternate;
+}
+@keyframes ax-luces { from { opacity: 1; } to { opacity: .35; } }
+/* Fin de año (31 y 1): luces doradas y plateadas */
+.anio-nuevo .topbar::before {
+  background-image:
+    linear-gradient(rgba(255,255,255,.16), rgba(255,255,255,.16)),
+    radial-gradient(circle at 14px 7px, #ffd23f 2.6px, rgba(255,210,63,.4) 4.5px, transparent 6.5px),
+    radial-gradient(circle at 70px 7px, #fff 2.4px, rgba(255,255,255,.35) 4.5px, transparent 6.5px);
+}
+.anio-nuevo .topbar::after {
+  background-image:
+    radial-gradient(circle at 42px 7px, #f5c542 2.6px, rgba(245,197,66,.4) 4.5px, transparent 6.5px),
+    radial-gradient(circle at 98px 7px, #e9ecf5 2.4px, rgba(233,236,245,.35) 4.5px, transparent 6.5px);
+}
+.navidad .greet strong { text-shadow: 0 0 18px rgba(255,77,94,.35); }
+@media (prefers-reduced-motion: reduce) {
+  .navidad body::before, .navidad body::after, .navidad .topbar::before, .navidad .topbar::after { animation: none; }
+}
