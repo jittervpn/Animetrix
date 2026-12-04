@@ -138,6 +138,8 @@ public class MainActivity extends Activity {
     private volatile String blockMode = AdBlocker.STRICT;   // modo de la página /ver actual
     private final java.util.concurrent.atomic.AtomicInteger blockedOnPage = new java.util.concurrent.atomic.AtomicInteger();
     private volatile boolean playedOnPage;
+    /** El reproductor ya está bajando video (segmentos .m3u8/.ts/.mp4…): no está trabado, aunque todavía no se vea avanzar. */
+    private volatile boolean mediaOnPage;
     private long firstTouchAt;          // primer toque en el reproductor (el usuario intentó dar play)
     private String softForUrl;          // página que se recargó en modo suave
     private String askedForUrl;         // página en la que ya se ofreció reintentar
@@ -474,6 +476,7 @@ public class MainActivity extends Activity {
         playerPageUrl = url;
         blockedOnPage.set(0);
         playedOnPage = false;
+        mediaOnPage = false;
         firstTouchAt = 0;
         memHandler.removeCallbacks(stallCheck);
         blockMode = url.equals(softForUrl) ? AdBlocker.SOFT : AdBlocker.startMode();
@@ -502,10 +505,14 @@ public class MainActivity extends Activity {
             androidx.webkit.WebViewCompat.addDocumentStartJavaScript(w,
                 // Cuenta como "arrancó" un video que avanzó más de 2 s y dura más de 90 s (o es en vivo),
                 // así un anuncio corto no se confunde con la película.
+                // Además se engancha play(): algunos reproductores (InkaCat) ponen el <video> dentro de un
+                // shadow DOM y su timeupdate no llega al documento.
                 "(function(){if(window.__axPlay)return;window.__axPlay=1;var sent=0;" +
-                "document.addEventListener('timeupdate',function(e){if(sent)return;try{var t=e.target;" +
-                "if(t&&t.nodeName==='VIDEO'&&t.currentTime>2&&(!isFinite(t.duration)||t.duration>90)&&window.axPlay){sent=1;axPlay.postMessage('playing');}" +
-                "}catch(x){}},true);})();", all);
+                "function chk(t){if(sent)return;try{if(t&&t.nodeName==='VIDEO'&&t.currentTime>2&&(!isFinite(t.duration)||t.duration>90)&&window.axPlay){sent=1;axPlay.postMessage('playing');}}catch(x){}}" +
+                "document.addEventListener('timeupdate',function(e){chk(e.target);},true);" +
+                "try{var P=HTMLMediaElement.prototype,op=P.play;P.play=function(){var v=this;" +
+                "if(!v.__axW){v.__axW=1;v.addEventListener('timeupdate',function(){chk(v);});}return op.apply(this,arguments);};}catch(x){}" +
+                "})();", all);
         } catch (Throwable ignored) { /* sin aviso: el bloqueador funciona igual que antes */ }
     }
 
@@ -519,7 +526,7 @@ public class MainActivity extends Activity {
 
     /** El usuario tocó el reproductor hace 15 s y el video no arrancó: si el bloqueador cortó algo, se ofrece reintentar. */
     private void checkStall() {
-        if (!onPlayer || playedOnPage || web == null || isFinishing() || isDestroyed()) return;
+        if (!onPlayer || playedOnPage || mediaOnPage || fullscreenView != null || web == null || isFinishing() || isDestroyed()) return;
         if (!AdBlocker.STRICT.equals(blockMode)) return;
         if (blockedOnPage.get() == 0) {
             // Todavía no se bloqueó nada: se vuelve a mirar en un rato (hasta 1 min después del primer toque).
@@ -540,6 +547,21 @@ public class MainActivity extends Activity {
             })
             .setNegativeButton(R.string.stall_wait, null)
             .show();
+    }
+
+    /** ¿Es un pedido de video (lista HLS/DASH, segmentos o archivo de video)? Sirve para saber que el reproductor anda. */
+    private static boolean isVideoData(WebResourceRequest req) {
+        Uri u = req.getUrl();
+        String p = u == null || u.getPath() == null ? "" : u.getPath().toLowerCase(Locale.ROOT);
+        if (p.endsWith(".m3u8") || p.endsWith(".mpd") || p.endsWith(".ts") || p.endsWith(".m4s")
+            || p.endsWith(".mp4") || p.endsWith(".webm") || p.endsWith(".mkv")) return true;
+        java.util.Map<String, String> h = req.getRequestHeaders();
+        if (h == null) return false;
+        for (java.util.Map.Entry<String, String> e : h.entrySet()) {
+            // El navegador pide el video por partes (Range) aunque la dirección no termine en .mp4.
+            if ("range".equalsIgnoreCase(e.getKey()) && e.getValue() != null && e.getValue().startsWith("bytes=")) return true;
+        }
+        return false;
     }
 
     /** ¿Se bloquea esta petición del reproductor? (y la cuenta, para saber si el bloqueador frenó el video) */
@@ -721,6 +743,10 @@ public class MainActivity extends Activity {
         public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
             Uri u = req.getUrl();
             if (blockPlayer(req)) return AdBlocker.empty(u);
+            if (onPlayer && !mediaOnPage && !fromOwnPage(req) && isVideoData(req)) {
+                mediaOnPage = true;   // el video está bajando: no se ofrece "¿No arranca el video?"
+                memHandler.removeCallbacks(stallCheck);
+            }
             return super.shouldInterceptRequest(view, req);
         }
 

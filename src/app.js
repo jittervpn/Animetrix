@@ -801,7 +801,7 @@
   }
 
   /* ---------- intro animada al abrir la app ----------
-     La animación es CSS (ver .intro en app.css) y la activa /assets/inapp-2.js antes de pintar.
+     La animación es CSS (ver .intro en app.css) y la activa /assets/inapp-3.js antes de pintar.
      Acá: tocar para saltarla, sacarla del DOM al terminar y un sonido corto hecho con Web Audio. */
   function initIntro() {
     const el = $('#intro');
@@ -1066,11 +1066,24 @@
   const cleanName = (v) => String(v || '').normalize('NFC').replace(/[^\p{L}\p{N} '._-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 24);
   const userName = () => cleanName(store.get('user_name', ''));
   function greeting() {
-    const hr = new Date().getHours();
+    const now = new Date();
+    const hr = now.getHours();
     const part = hr < 6 ? 'Buenas noches' : hr < 13 ? 'Buenos días' : hr < 20 ? 'Buenas tardes' : 'Buenas noches';
     const n = userName();
     const visits = Number(store.get('visits', 0)) || 0;
+    const fest = festiveGreeting(now);
+    if (fest) return { title: n ? `${fest.title}, ${n}` : fest.title, sub: fest.sub, emoji: fest.emoji };
     return { title: n ? `${part}, ${n}` : part, sub: visits > 1 ? '¡Qué bueno verte de nuevo! ¿Qué vemos hoy?' : '¿Qué vemos hoy?' };
+  }
+  /** Saludo de las fiestas (solo con el diseño navideño activo: 1 de diciembre al 1 de enero). */
+  function festiveGreeting(now) {
+    const root = document.documentElement.classList;
+    if (!root.contains('navidad')) return null;
+    const m = now.getMonth(); const d = now.getDate();
+    if (m === 0) return { title: `¡Feliz ${now.getFullYear()}`, sub: 'Arrancamos el año con lo mejor. ¿Qué vemos hoy?', emoji: '🎆' };
+    if (m === 11 && d === 31) return { title: '¡Feliz fin de año', sub: 'Una peli para esperar las doce. ¿Qué vemos?', emoji: '🥂' };
+    if (m === 11 && (d === 24 || d === 25)) return { title: '¡Feliz Navidad', sub: 'Lo mejor para ver en familia. ¿Qué vemos hoy?', emoji: '🎄' };
+    return { title: '¡Felices fiestas', sub: 'Maratones navideños y estrenos. ¿Qué vemos hoy?', emoji: '🎄' };
   }
   function welcome() {
     if (store.get('welcomed', false)) { store.set('visits', (Number(store.get('visits', 0)) || 0) + 1); return; }
@@ -1101,7 +1114,8 @@
   function paintGreeting() {
     const el = $('#greet'); if (!el) return;
     const g = greeting();
-    el.replaceChildren(h('strong', {}, IN_APP ? g.title : g.title + ' 👋'), h('span', {}, IN_APP ? '¿Qué quieres ver hoy?' : g.sub));
+    const title = g.emoji ? g.title + '! ' + g.emoji : (IN_APP ? g.title : g.title + ' 👋');
+    el.replaceChildren(h('strong', {}, title), h('span', {}, IN_APP && !g.emoji ? '¿Qué quieres ver hoy?' : g.sub));
     paintAvatar();
   }
   /** Inicial del nombre en el botón redondo de la barra de la app (abre el menú). */
