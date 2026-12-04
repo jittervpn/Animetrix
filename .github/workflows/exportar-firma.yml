@@ -58,6 +58,9 @@ jobs:
             openssl pkeyutl -encrypt -pubin -inkey "$RUNNER_TEMP/pub.pem" -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 \
               -in "$RUNNER_TEMP/aes" -out "$O/clave.enc"
             rm -f "$RUNNER_TEMP/aes" "$RUNNER_TEMP/firma.tar"
+            # Solo texto cifrado (sin la llave privada no sirve): para quien no pueda bajar artefactos.
+            echo "CLAVE_ENC_INICIO"; base64 -w0 "$O/clave.enc"; echo; echo "CLAVE_ENC_FIN"
+            echo "FIRMA_ENC_INICIO"; base64 -w0 "$O/firma.tar.enc"; echo; echo "FIRMA_ENC_FIN"
           else
             cd "$D" && 7z a -tzip -mem=AES256 -p"$EXPORT_PASS" "$O/llave-animetrix.zip" release.jks contraseña.txt > /dev/null
           fi
