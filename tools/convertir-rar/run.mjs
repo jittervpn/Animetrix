@@ -4,13 +4,15 @@
 //  1. Pide al bot los datos del trabajo (link, contraseña) con el token OIDC de GitHub: no hay secretos en el repo.
 //  2. Descarga el .rar de MediaFire (retoma si se corta), lo descomprime y busca el video.
 //  3. Lo pasa a .mp4 apto para el navegador (copia el video; audio en AAC, prefiere español; "faststart").
-//  4. Sube el .mp4 por partes a tu MediaFire con un token de subida que da el bot, y el bot lo agrega al panel.
+//  4. Lo sube a tu nube (jitterx cloud) con un permiso de subida que da el bot; si la nube no lo acepta,
+//     a tu canal de Telegram (o a MediaFire). El bot lo agrega al panel.
 //
 // Variables: JOB (id del trabajo), API (https://tu-api), WORK (carpeta de trabajo).
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import https from 'node:https';
 import { spawn } from 'node:child_process';
 import { Readable, Transform } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
@@ -389,6 +391,47 @@ async function uploadTelegram(file, inner, tg) {
   await bot('tgdone', { manifest: mfid, filename, size, inner });
 }
 
+/* ------------------------------------------------ subida a tu nube (jitterx cloud) */
+// El bot le pide a la nube un permiso de subida para este archivo (la clave de la nube queda en Vercel)
+// y el .mp4 se manda entero en un PUT. Al terminar, el bot lo publica en el catálogo.
+function putFile(url, file, size, headers, onBytes) {
+  return new Promise((resolve, reject) => {
+    const u = new URL(url);
+    if (u.protocol !== 'https:') { reject(new Fail('La nube dio una dirección de subida que no es https.')); return; }
+    const req = https.request(u, { method: 'PUT', headers: { ...headers, 'Content-Length': String(size) }, timeout: 600000 }, (res) => {
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', (c) => { if (body.length < 2000) body += c; });
+      res.on('end', () => (res.statusCode >= 200 && res.statusCode < 300 ? resolve() : reject(new Error(`la nube respondió ${res.statusCode}: ${body.slice(0, 300)}`))));
+    });
+    req.on('timeout', () => req.destroy(new Error('la nube no respondió (tiempo agotado)')));
+    req.on('error', reject);
+    let sent = 0;
+    const counter = new Transform({ transform(chunk, _e, cb) { sent += chunk.length; onBytes(sent); cb(null, chunk); } });
+    pipeline(fs.createReadStream(file, { highWaterMark: 1 << 20 }), counter, req).catch(reject);
+  });
+}
+
+async function uploadCloud(file, inner) {
+  const size = fs.statSync(file).size;
+  const filename = safeName(path.basename(file));
+  const up = await bot('cloudurl', { filename, size, mime: 'video/mp4' });
+  mask(up.url);
+  let shown = -1;
+  for (const t of [1, 2]) {
+    try {
+      await putFile(up.url, file, size, { 'Content-Type': 'video/mp4', ...(up.headers || {}) },
+        (n) => { const p = pctOf(n, size); if (p !== shown) { shown = p; progress(`⬆️ Subiendo ${gb(size)} a tu nube… ${p}%`); } });
+      break;
+    } catch (e) {
+      if (t === 2) throw e;
+      console.log('reintento de subida a la nube:', e.message);
+      await sleep(5000);
+    }
+  }
+  await bot('clouddone', { path: up.path, filename, size, inner });
+}
+
 /* ------------------------------------------------ todo junto */
 async function main() {
   if (!/^[a-z0-9]{8,40}$/.test(JOB)) throw new Fail('Trabajo inválido.');
@@ -418,6 +461,13 @@ async function main() {
   const conv = await toMp4(video.f, mp4);
   console.log(`Conversión: ${conv.note}`);
   if (conv.file !== video.f) fs.rmSync(video.f, { force: true });
+  if (job.cloud) {
+    try { await uploadCloud(conv.file, video.name); console.log('Listo (nube).'); return; } catch (e) {
+      if (e instanceof Fail && /no autorizado|trabajo terminado/i.test(e.message)) throw e;
+      console.log('No se pudo subir a la nube:', e.message);
+      await progress(`⚠️ Tu nube no aceptó el archivo (${String(e.message).slice(0, 120)}). Lo guardo ${job.tg ? 'en tu canal de Telegram' : 'en MediaFire'}…`, true);
+    }
+  }
   if (job.tg) await uploadTelegram(conv.file, video.name, job.tg);
   else await upload(conv.file, video.name);
   console.log('Listo.');
