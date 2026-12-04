@@ -96,44 +96,47 @@ async function fromPage(page) {
   throw new Error('la página de MediaFire no tiene el link de descarga');
 }
 
+/** Mira el link sin bajarlo: ¿es el archivo (y cuánto pesa) o una página? */
+async function probe(url) {
+  const r = await fetch(url, { headers: { 'User-Agent': UA, Range: 'bytes=0-0' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+  const html = /text\/html/i.test(r.headers.get('content-type') || '');
+  const total = Number((r.headers.get('content-range') || '').split('/')[1]) || (r.status === 200 ? Number(r.headers.get('content-length')) || 0 : 0);
+  try { await r.body?.cancel(); } catch { /* nada */ }
+  return { ok: r.ok && !html, status: r.status, html, total, final: r.url || url };
+}
+
+// La descarga la hace curl: con archivos de varios GB, fetch de Node a veces se cae al final
+// (error interno "assert(!this.paused)") y el proceso muere sin avisar. curl además retoma si se corta.
 async function download(link, page, dest) {
-  const urls = [link];
-  let have = 0, total = 0, triedPage = false, lastErr = '';
-  for (let attempt = 1; attempt <= 8; attempt++) {
-    const url = urls[urls.length - 1];
-    let r;
-    try {
-      r = await fetch(url, { headers: { 'User-Agent': UA, ...(have ? { Range: `bytes=${have}-` } : {}) }, redirect: 'follow' });
-    } catch (e) { lastErr = e.message; await sleep(4000 * attempt); continue; }
-    const html = /text\/html/i.test(r.headers.get('content-type') || '');
-    if (!r.ok || html) {
-      lastErr = html ? 'el link abre una página, no el archivo (venció o no es directo)' : `respondió ${r.status}`;
-      try { await r.body?.cancel(); } catch { /* nada */ }
+  let url = link, lastErr = '', triedPage = false;
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    let p;
+    try { p = await probe(url); } catch (e) { lastErr = e.message; await sleep(4000 * attempt); continue; }
+    if (!p.ok) {
+      lastErr = p.html ? 'el link abre una página, no el archivo (venció o no es directo)' : `respondió ${p.status}`;
       if (!triedPage && page) {
         triedPage = true;
-        try { urls.push(await fromPage(page)); continue; } catch (e) { lastErr += `; ${e.message}`; }
+        try { url = await fromPage(page); continue; } catch (e) { lastErr += `; ${e.message}`; }
       }
-      if (r.status >= 400 && r.status < 500 || html) break;
+      if ((p.status >= 400 && p.status < 500) || p.html) break;
       await sleep(4000 * attempt);
       continue;
     }
-    if (r.status === 200 && have) have = 0;   // el servidor no retomó: empezar de nuevo
-    const cr = (r.headers.get('content-range') || '').split('/')[1];
-    total = Number(cr) || (have + Number(r.headers.get('content-length') || 0)) || total;
-    let got = have;
-    const count = new Transform({
-      transform(c, _e, cb) {
-        got += c.length;
-        progress(`⬇️ Descargando ${gb(total)}… ${pctOf(got, total)}%`);
-        cb(null, c);
-      },
-    });
+    const total = p.total;
+    const size = () => { try { return fs.statSync(dest).size; } catch { return 0; } };
+    const timer = setInterval(() => progress(`⬇️ Descargando ${gb(total)}… ${pctOf(size(), total)}%`), 5000);
+    let r;
     try {
-      await pipeline(Readable.fromWeb(r.body), count, fs.createWriteStream(dest, { flags: have ? 'a' : 'w' }));
-    } catch (e) { lastErr = e.message; }
-    have = fs.statSync(dest).size;
-    if (total && have >= total) return { size: have, name: decodeURIComponent(new URL(r.url || url).pathname.split('/').pop() || '').replace(/\+/g, ' ') };
-    if (!total && !lastErr) return { size: have, name: '' };
+      r = await run('curl', ['-fsSL', '--retry', '5', '--retry-all-errors', '--retry-delay', '5', '--connect-timeout', '30',
+        '-C', '-', '-A', UA, '-o', dest, p.final]);
+    } finally { clearInterval(timer); }
+    const have = size();
+    if (r.code === 0 && have > 0 && (!total || have >= total)) {
+      return { size: have, name: decodeURIComponent(new URL(p.final).pathname.split('/').pop() || '').replace(/\+/g, ' ') };
+    }
+    lastErr = `la descarga se cortó (curl ${r.code}${r.out.trim() ? `: ${r.out.trim().split('\n').pop().slice(0, 160)}` : ''})`;
+    if (r.code === 33 || r.code === 22) { try { fs.rmSync(dest, { force: true }); } catch { /* nada */ } }   // no retoma o link vencido: de cero
+    if (r.code === 22 && page && !triedPage) { triedPage = true; try { url = await fromPage(page); } catch { /* sigue con el mismo */ } }
     await sleep(3000 * attempt);
   }
   const mf = /mediafire\.com/i.test(link);
@@ -473,7 +476,11 @@ async function main() {
   console.log('Listo.');
 }
 
-if (process.argv.includes('--cancelado')) {
+if (process.argv.includes('--fallo')) {
+  // Paso final del flujo si el convertidor se cayó sin avisar (si ya avisó, el bot lo ignora).
+  bot('fail', { error: 'El convertidor de GitHub se cortó de golpe. Mandame el link de nuevo; si se repite, avisá.' }, 2)
+    .catch((e) => console.error(e.message)).finally(() => process.exit(0));
+} else if (process.argv.includes('--cancelado')) {
   // Paso final del flujo si GitHub lo cortó (por tiempo): avisar en Telegram.
   bot('fail', { error: 'GitHub cortó la conversión porque tardó demasiado. Probá de nuevo; si se repite, el archivo es muy pesado.' }, 2)
     .catch((e) => console.error(e.message)).finally(() => process.exit(0));
