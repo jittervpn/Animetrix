@@ -1,0 +1,52 @@
+name: Exportar llave de firma (manual)
+
+# Descifra la llave de firma de la app y la entrega en un .zip cifrado con tu secreto EXPORT_PASS
+# (AES-256), junto con el alias y la contraseña. El repositorio es público: el .zip solo se abre
+# con EXPORT_PASS, y nada sensible se escribe en el registro. El artefacto se borra solo en 1 día.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Armar el .zip cifrado
+        env:
+          SIGNING_KEY: ${{ secrets.ANDROID_SIGNING_KEY }}
+          EXPORT_PASS: ${{ secrets.EXPORT_PASS }}
+        run: |
+          set -eu
+          if [ -z "$SIGNING_KEY" ]; then echo "::error::Falta el secreto ANDROID_SIGNING_KEY"; exit 1; fi
+          if [ ${#EXPORT_PASS} -lt 12 ]; then echo "::error::Crea el secreto EXPORT_PASS (mínimo 12 caracteres)"; exit 1; fi
+          D="$RUNNER_TEMP/firma"; mkdir -p "$D"
+          printf '%s' "$SIGNING_KEY" > "$RUNNER_TEMP/k"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in android/signing/release.jks.enc -out "$D/release.jks" -pass file:"$RUNNER_TEMP/k"
+          # Comprueba que la llave abre con esa contraseña y tiene el alias "animetrix".
+          keytool -list -keystore "$D/release.jks" -storepass:file "$RUNNER_TEMP/k" -alias animetrix > /dev/null
+          {
+            echo "Llave de firma de la app Animetrix"
+            echo "Archivo: release.jks"
+            echo "Alias: animetrix"
+            printf 'Contraseña del almacén: %s\n' "$SIGNING_KEY"
+            printf 'Contraseña de la llave: %s\n' "$SIGNING_KEY"
+            echo
+            echo "Guárdala en un lugar seguro: sin esta llave no se pueden publicar actualizaciones de la app."
+          } > "$D/contraseña.txt"
+          keytool -list -v -keystore "$D/release.jks" -storepass:file "$RUNNER_TEMP/k" -alias animetrix \
+            | grep -E "SHA1:|SHA256:" | sed 's/^\s*/Huella /' >> "$D/contraseña.txt"
+          cd "$D" && 7z a -tzip -mem=AES256 -p"$EXPORT_PASS" "$RUNNER_TEMP/llave-animetrix.zip" release.jks contraseña.txt > /dev/null
+          rm -f "$RUNNER_TEMP/k" "$D/release.jks" "$D/contraseña.txt"
+          echo "Listo: descarga 'llave-animetrix' abajo, en Artifacts, y ábrelo con tu EXPORT_PASS."
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llave-animetrix
+          path: ${{ runner.temp }}/llave-animetrix.zip
+          retention-days: 1
+          if-no-files-found: error
