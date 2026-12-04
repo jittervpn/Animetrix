@@ -70,3 +70,10 @@ jobs:
           JOB: ${{ inputs.job }}
           API: ${{ inputs.api }}
         run: node tools/convertir-rar/run.mjs --cancelado
+
+      - name: Avisar si falló
+        if: failure()
+        env:
+          JOB: ${{ inputs.job }}
+          API: ${{ inputs.api }}
+        run: node tools/convertir-rar/run.mjs --fallo
