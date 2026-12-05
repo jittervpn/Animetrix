@@ -1,9 +1,11 @@
 name: Diagnóstico app Android (emulador)
 
 # Compila el APK de esta rama, lo abre en un emulador y muestra el registro de errores (logcat).
-# Solo a mano. No publica nada.
+# A mano, o solo con cada cambio en la rama de prueba. No publica nada.
 on:
   workflow_dispatch:
+  push:
+    branches: [app-oficial-android-studio]
 
 permissions:
   contents: read
