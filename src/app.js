@@ -705,8 +705,8 @@
   }
 
   /* ---------- reproductor: bloqueo de anuncios y modo compatible ---------- */
-  /* Escudo anti-redirección: si un anuncio del reproductor intenta sacar al usuario de la página,
-     el navegador pregunta "¿Salir?" y con "Quedarme" el anuncio se cancela sin recargar el video.
+  /* Escudo anti-redirección: en "modo compatible", si un anuncio del reproductor intenta sacar al usuario
+     de la página, el navegador pregunta "¿Salir?" y con "Quedarme" el anuncio se cancela sin recargar el video.
      Los enlaces y botones propios del sitio, y el botón Atrás, salen sin preguntar. */
   function adShield() {
     if (!$('#player')) return;
@@ -715,7 +715,9 @@
     document.addEventListener('click', (e) => { if (e.target.closest('a[href], button[type=submit], form button')) leave(); }, true);
     document.addEventListener('submit', leave, true);
     window.addEventListener('beforeunload', (e) => {
-      if (leaving) return;
+      // Con la protección activada el reproductor ya no puede sacarte de la página (sandbox):
+      // no hace falta preguntar nada. Solo se pregunta en "modo compatible".
+      if (leaving || $('#player')?.hasAttribute('sandbox')) return;
       e.preventDefault(); e.returnValue = '';
     });
     window.addEventListener('pageshow', () => { leaving = false; });
