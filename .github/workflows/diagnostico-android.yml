@@ -1,0 +1,56 @@
+name: Diagnóstico app Android (emulador)
+
+# Compila el APK de esta rama, lo abre en un emulador y muestra el registro de errores (logcat).
+# A mano, o solo con cada cambio en la rama de prueba. No publica nada.
+on:
+  workflow_dispatch:
+  push:
+    branches: [app-oficial-android-studio]
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Firma temporal (solo para la prueba)
+        run: |
+          KS="$RUNNER_TEMP/tmp.jks"
+          keytool -genkeypair -keystore "$KS" -storepass prueba123 -alias tmp -keypass prueba123 -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Prueba" >/dev/null
+          { echo "ANDROID_KEYSTORE_PATH=$KS"; echo "ANDROID_KEYSTORE_PASSWORD=prueba123"; echo "ANDROID_KEY_ALIAS=tmp"; echo "ANDROID_KEY_PASSWORD=prueba123"; } >> "$GITHUB_ENV"
+      - name: Compilar APK
+        working-directory: android
+        env:
+          VERSION_CODE: '999'
+          VERSION_NAME: prueba
+        run: ./gradlew assembleRelease --no-daemon
+      - name: Activar KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Abrir la app en el emulador
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: |
+            adb install -r android/app/build/outputs/apk/release/app-release.apk
+            adb logcat -c
+            adb shell am start -W -n lat.animetrix.app/.MainActivity || true
+            sleep 30
+            adb exec-out screencap -p > pantalla.png || true
+            echo "===== PROCESO ====="; adb shell pidof lat.animetrix.app || echo "la app NO está corriendo"
+            echo "===== ERRORES ====="; adb logcat -d -b crash || true
+            echo "===== ACTIVIDAD ====="; adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" || true
+            echo "===== LOGCAT (app) ====="; adb logcat -d | grep -iE "AndroidRuntime|FATAL|lat\.animetrix|Exception|Caused by" | head -150 || true

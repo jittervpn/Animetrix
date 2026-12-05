@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Animetrix</string>
-    <string name="offline_title">Sin conexión</string>
-    <string name="offline_text">No pudimos cargar Animetrix. Revisa tu internet y vuelve a intentar.</string>
+    <string name="offline_title">No se pudo conectar con Animetrix</string>
+    <string name="offline_text">Verifica tu conexión a internet o intenta recargar la página.</string>
     <string name="retry">Reintentar</string>
     <string name="exit_hint">Presiona atrás otra vez para salir</string>
     <string name="ad_blocked">Anuncio bloqueado</string>
@@ -33,4 +33,6 @@
     <string name="fit_cover">Pantalla completa</string>
     <string name="fit_contain">Video completo</string>
     <string name="fit_hint">Pellizca la pantalla para ver el video completo o ampliado</string>
+    <string name="studio_name">Inkaflix Studio</string>
+    <string name="loading_animetrix">Cargando Animetrix…</string>
 </resources>
