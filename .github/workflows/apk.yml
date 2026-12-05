@@ -13,7 +13,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write   # para dejar el APK en un enlace de descarga directa (pre-release)
 
 jobs:
   apk:
@@ -41,6 +41,20 @@ jobs:
       - name: APK en el registro (opcional)
         if: inputs.en_registro
         run: base64 -w 50000 out/Animetrix-studio.apk | sed 's/^/APKB64 /'
+      # Enlace fijo de descarga directa, sin iniciar sesión:
+      # https://github.com/jittervpn/Animetrix/releases/download/app-studio-apk/Animetrix-studio.apk
+      # Es una "pre-release": no cuenta como la última versión, así que no se mezcla con las
+      # actualizaciones de la app actual.
+      - name: Publicar enlace de descarga
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view app-studio-apk >/dev/null 2>&1; then
+            gh release create app-studio-apk --prerelease --latest=false --target "$GITHUB_SHA" \
+              --title "App de Android Studio (prueba)" \
+              --notes "APK de prueba de la app hecha en Android Studio (com.inkaflix.studio.lat). No es la app oficial."
+          fi
+          gh release upload app-studio-apk out/Animetrix-studio.apk --clobber
       - uses: actions/upload-artifact@v4
         with:
           name: Animetrix-studio-apk
