@@ -3,6 +3,10 @@ package lat.animetrix.app;
 import android.annotation.SuppressLint;
 import android.Manifest;
 import android.app.Activity;
+import androidx.activity.ComponentActivity;
+import androidx.compose.ui.platform.ComposeView;
+import lat.animetrix.app.studio.StudioScreens;
+import lat.animetrix.app.studio.adblock.AdBlockerEngine;
 import android.app.AlertDialog;
 import android.app.PictureInPictureParams;
 import android.util.Rational;
@@ -50,7 +54,7 @@ import java.util.Locale;
  *    "el video arrancó" (axPlay), que solo acepta ese texto y no devuelve datos.
  *  - Sin permisos de cámara/micrófono/ubicación, solo HTTPS, Navegación Segura activa.
  */
-public class MainActivity extends Activity {
+public class MainActivity extends ComponentActivity {
 
     private static final String HOME = "https://www.animetrix.lat/";
     private static final String TELEGRAM = "https://t.me/animetrixlat";
@@ -159,7 +163,8 @@ public class MainActivity extends Activity {
         progress = findViewById(R.id.progress);
         offline = findViewById(R.id.offline);
         loader = findViewById(R.id.loader);
-        findViewById(R.id.retry).setOnClickListener(v -> retry());
+        // Pantallas de carga y sin conexión hechas en Android Studio (Compose).
+        StudioScreens.install((ComposeView) loader, (ComposeView) offline, this::retry);
 
         WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG);
 
@@ -566,7 +571,10 @@ public class MainActivity extends Activity {
 
     /** ¿Se bloquea esta petición del reproductor? (y la cuenta, para saber si el bloqueador frenó el video) */
     private boolean blockPlayer(WebResourceRequest req) {
-        if (!fromPlayer(req) || fromOwnPage(req) || !AdBlocker.blocks(blockMode, req.getUrl())) return false;
+        if (!fromPlayer(req) || fromOwnPage(req)) return false;
+        String host = req.getUrl() == null ? null : req.getUrl().getHost();
+        // Además de la lista propia, las redes de anuncios conocidas del bloqueador de Android Studio.
+        if (!AdBlocker.blocks(blockMode, req.getUrl()) && !(host != null && AdBlockerEngine.INSTANCE.isKnownAdDomain(host))) return false;
         blockedOnPage.incrementAndGet();
         return true;
     }
