@@ -5,7 +5,7 @@ name: Diagnóstico app Android (emulador)
 on:
   workflow_dispatch:
   push:
-    branches: [app-oficial-android-studio]
+    branches: [app-oficial-android-studio, escudos]
 
 permissions:
   contents: read
@@ -26,6 +26,8 @@ jobs:
           KS="$RUNNER_TEMP/tmp.jks"
           keytool -genkeypair -keystore "$KS" -storepass prueba123 -alias tmp -keypass prueba123 -keyalg RSA -keysize 2048 -validity 30 -dname "CN=Prueba" >/dev/null
           { echo "ANDROID_KEYSTORE_PATH=$KS"; echo "ANDROID_KEYSTORE_PASSWORD=prueba123"; echo "ANDROID_KEY_ALIAS=tmp"; echo "ANDROID_KEY_PASSWORD=prueba123"; } >> "$GITHUB_ENV"
+      - name: Actualizar listas de filtros (Escudos)
+        run: python3 tools/escudos/compilar.py || true
       - name: Compilar APK
         working-directory: android
         env:
@@ -47,10 +49,17 @@ jobs:
           script: |
             adb install -r android/app/build/outputs/apk/release/app-release.apk
             adb logcat -c
+            adb shell pm grant lat.animetrix.app android.permission.POST_NOTIFICATIONS || true
             adb shell am start -W -n lat.animetrix.app/.MainActivity || true
-            sleep 30
+            sleep 25
+            echo "===== REPRODUCTOR ====="
+            adb shell am start -W -a android.intent.action.VIEW -d "https://www.animetrix.lat/ver?t=anime\&id=312359\&se=1\&ep=1" lat.animetrix.app || true
+            sleep 40
+            adb shell input tap 540 700 || true
+            sleep 20
             adb exec-out screencap -p > pantalla.png || true
             echo "===== PROCESO ====="; adb shell pidof lat.animetrix.app || echo "la app NO está corriendo"
             echo "===== ERRORES ====="; adb logcat -d -b crash || true
             echo "===== ACTIVIDAD ====="; adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" || true
-            echo "===== LOGCAT (app) ====="; adb logcat -d | grep -iE "AndroidRuntime|FATAL|lat\.animetrix|Exception|Caused by" | head -150 || true
+            echo "===== ESCUDOS ====="; adb logcat -d -s Escudos:I | tail -60 || true
+            echo "===== LOGCAT (app) ====="; adb logcat -d | grep -iE "AndroidRuntime|FATAL|lat\.animetrix|chromium.*Uncaught" | head -80 || true
