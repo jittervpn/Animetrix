@@ -6,6 +6,11 @@ on:
   push:
     branches: [app-studio]
   workflow_dispatch:
+    inputs:
+      en_registro:
+        description: 'Copiar también el APK (base64) en el registro'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,6 +37,10 @@ jobs:
           mkdir -p out
           cp app/build/outputs/apk/debug/*.apk out/Animetrix-studio.apk
           ls -l out
+          sha256sum out/Animetrix-studio.apk
+      - name: APK en el registro (opcional)
+        if: inputs.en_registro
+        run: base64 -w 50000 out/Animetrix-studio.apk | sed 's/^/APKB64 /'
       - uses: actions/upload-artifact@v4
         with:
           name: Animetrix-studio-apk
