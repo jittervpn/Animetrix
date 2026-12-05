@@ -48,7 +48,9 @@ jobs:
             adb install -r android/app/build/outputs/apk/release/app-release.apk
             adb logcat -c
             adb shell am start -W -n lat.animetrix.app/.MainActivity || true
-            sleep 25
+            sleep 30
+            adb exec-out screencap -p > pantalla.png || true
             echo "===== PROCESO ====="; adb shell pidof lat.animetrix.app || echo "la app NO está corriendo"
             echo "===== ERRORES ====="; adb logcat -d -b crash || true
+            echo "===== ACTIVIDAD ====="; adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" || true
             echo "===== LOGCAT (app) ====="; adb logcat -d | grep -iE "AndroidRuntime|FATAL|lat\.animetrix|Exception|Caused by" | head -150 || true
