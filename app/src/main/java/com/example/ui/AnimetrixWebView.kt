@@ -192,6 +192,18 @@ fun AnimetrixWebView(
           return false
         }
 
+        // Sin la ventana "Confirmar navegación": se sigue de largo y, si era un anuncio que intentaba
+        // sacarte a otro sitio, shouldOverrideUrlLoading lo bloquea igual (sin mostrar nada).
+        override fun onJsBeforeUnload(
+          view: WebView?,
+          url: String?,
+          message: String?,
+          result: android.webkit.JsResult?,
+        ): Boolean {
+          result?.confirm()
+          return true
+        }
+
         override fun onShowCustomView(view: View?, callback: CustomViewCallback?) {
           if (view != null && callback != null) {
             onEnterFullscreen(view, callback)
