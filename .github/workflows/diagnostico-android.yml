@@ -46,25 +46,4 @@ jobs:
           arch: x86_64
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
-          script: |
-            adb install -r android/app/build/outputs/apk/release/app-release.apk
-            adb logcat -c
-            adb shell pm grant lat.animetrix.app android.permission.POST_NOTIFICATIONS || true
-            adb shell am start -W -n lat.animetrix.app/.MainActivity || true
-            sleep 25
-            echo "===== REPRODUCTOR ====="
-            adb shell am start -W -a android.intent.action.VIEW -d "https://www.animetrix.lat/ver?t=anime\&id=312359\&se=1\&ep=1" lat.animetrix.app || true
-            sleep 35
-            # Toca el centro del reproductor (arriba de la pantalla, debajo de la barra).
-            read W H <<< "$(adb shell wm size | tail -1 | sed 's/.*: //; s/x/ /')"
-            adb shell input tap $((W/2)) $((H*22/100)) || true
-            sleep 25
-            adb shell input tap $((W/2)) $((H*22/100)) || true
-            sleep 20
-            adb exec-out screencap -p > pantalla.png || true
-            echo "===== CAPTURA (base64) ====="; python3 -c "import base64,sys;print(base64.b64encode(open('pantalla.png','rb').read()).decode())" | fold -w 50000 | sed 's/^/IMGB64 /' || true
-            echo "===== PROCESO ====="; adb shell pidof lat.animetrix.app || echo "la app NO está corriendo"
-            echo "===== ERRORES ====="; adb logcat -d -b crash || true
-            echo "===== ACTIVIDAD ====="; adb shell dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" || true
-            echo "===== ESCUDOS ====="; adb logcat -d -s Escudos:I | tail -60 || true
-            echo "===== LOGCAT (app) ====="; adb logcat -d | grep -iE "AndroidRuntime|FATAL|lat\.animetrix|chromium.*Uncaught" | head -80 || true
+          script: bash tools/escudos/probar-emulador.sh
