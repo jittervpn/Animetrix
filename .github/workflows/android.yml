@@ -3,7 +3,7 @@ name: App Android (APK)
 on:
   push:
     branches: [main]
-    paths: ['android/**', '.github/workflows/android.yml']
+    paths: ['android/**', 'tools/escudos/**', '.github/workflows/android.yml']
   workflow_dispatch:
 
 permissions:
@@ -72,6 +72,12 @@ jobs:
           else
             echo "::warning::No hay App ID de AdMob en el panel: el APK usa el ID de prueba de Google."
           fi
+
+      # Escudos (bloqueador tipo Brave): listas de filtros al día en cada versión. Si no se pueden
+      # descargar, se usan las que ya están en el repo.
+      - name: Actualizar listas de filtros (Escudos)
+        run: |
+          python3 tools/escudos/compilar.py || echo "::warning::No se pudieron actualizar las listas, se usan las del repo."
 
       - name: Compilar APK
         working-directory: android

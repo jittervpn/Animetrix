@@ -141,6 +141,12 @@ public class MainActivity extends ComponentActivity {
        reintentar con bloqueo suave (siguen bloqueadas las ventanas emergentes y redirecciones). */
     private volatile String blockMode = AdBlocker.STRICT;   // modo de la página /ver actual
     private final java.util.concurrent.atomic.AtomicInteger blockedOnPage = new java.util.concurrent.atomic.AtomicInteger();
+    /**
+     * Dominios que pidió la propia página de Animetrix (el video VAST de HilltopAds y sus redirecciones,
+     * píxeles y archivos). Quedan permitidos toda la sesión: así el VAST nunca se bloquea, aunque
+     * algún pedido suyo llegue sin la cabecera Referer.
+     */
+    private final java.util.Set<String> vastHosts = java.util.Collections.newSetFromMap(new java.util.concurrent.ConcurrentHashMap<>());
     private volatile boolean playedOnPage;
     /** El reproductor ya está bajando video (segmentos .m3u8/.ts/.mp4…): no está trabado, aunque todavía no se vea avanzar. */
     private volatile boolean mediaOnPage;
@@ -226,6 +232,7 @@ public class MainActivity extends ComponentActivity {
 
         VideoFit.install(web);
         AdBlocker.init(this);
+        Escudos.cargar(this);   // listas tipo Brave (EasyList, uBlock, malware…), en segundo plano
         installPlayWatch(web);   // avisa cuando un video arranca (para saber si el bloqueador lo frena)
         web.setOnTouchListener((v, ev) -> {
             if (onPlayer && firstTouchAt == 0 && ev.getActionMasked() == android.view.MotionEvent.ACTION_DOWN) {
@@ -518,6 +525,10 @@ public class MainActivity extends ComponentActivity {
                 "try{var P=HTMLMediaElement.prototype,op=P.play;P.play=function(){var v=this;" +
                 "if(!v.__axW){v.__axW=1;v.addEventListener('timeupdate',function(){chk(v);});}return op.apply(this,arguments);};}catch(x){}" +
                 "})();", all);
+            // Escudos (como Brave): en cada marco, antes que sus scripts, se aplican los scriptlets de uBlock y
+            // el CSS que oculta anuncios de ese sitio (assets/escudos/scriptlets.js; pide sus reglas a la app).
+            String escudos = Escudos.libreria(this);
+            if (!escudos.isEmpty()) androidx.webkit.WebViewCompat.addDocumentStartJavaScript(w, escudos, all);
         } catch (Throwable ignored) { /* sin aviso: el bloqueador funciona igual que antes */ }
     }
 
@@ -570,13 +581,51 @@ public class MainActivity extends ComponentActivity {
     }
 
     /** ¿Se bloquea esta petición del reproductor? (y la cuenta, para saber si el bloqueador frenó el video) */
+    /**
+     * Escudos (como Brave): ¿se bloquea esta petición del reproductor? (y la cuenta, para saber si el
+     * bloqueador frenó el video). Nunca se bloquea lo de Animetrix ni lo que pidió su propia página (VAST).
+     *  - Maliciosos (URLhaus, uBO Badware, Adcash): siempre.
+     *  - Modo completo: además las listas de anuncios y rastreo (EasyList, EasyPrivacy, uBlock…),
+     *    salvo las páginas de los reproductores y los datos del video, que nunca se cortan por ellas.
+     *  - Modo suave ("¿No arranca el video?"): solo los maliciosos y los que cuelgan la app.
+     */
     private boolean blockPlayer(WebResourceRequest req) {
         if (!fromPlayer(req) || fromOwnPage(req)) return false;
-        String host = req.getUrl() == null ? null : req.getUrl().getHost();
-        // Además de la lista propia, las redes de anuncios conocidas del bloqueador de Android Studio.
-        if (!AdBlocker.blocks(blockMode, req.getUrl()) && !(host != null && AdBlockerEngine.INSTANCE.isKnownAdDomain(host))) return false;
-        blockedOnPage.incrementAndGet();
-        return true;
+        Uri u = req.getUrl();
+        String host = u == null || u.getHost() == null ? null : u.getHost().toLowerCase(Locale.ROOT);
+        if (host == null || isOwnHost(host) || vastHosts.contains(host)) return false;
+        boolean block;
+        if (Escudos.esMalware(host)) block = true;
+        else if (AdBlocker.blocks(blockMode, u)) block = true;
+        else if (!AdBlocker.STRICT.equals(blockMode)) block = false;
+        else if (isDocument(req) || isVideoData(req)) block = false;
+        else block = AdBlockerEngine.INSTANCE.isKnownAdDomain(host) || Escudos.bloquea(u, false);
+        if (block && blockedOnPage.incrementAndGet() <= 40) android.util.Log.i("Escudos", "bloqueado " + host);
+        return block;
+    }
+
+    /**
+     * Reglas de los Escudos para el marco que las pide. Solo en el reproductor y con el bloqueo completo:
+     * fuera del reproductor (anuncios propios de Animetrix, Telegram…) se responde vacío.
+     */
+    private WebResourceResponse escudosRespuesta(Uri u) {
+        String host = u.getQueryParameter("h");
+        boolean activo = onPlayer && AdBlocker.STRICT.equals(blockMode) && host != null && !isOwnHost(host);
+        String json = activo ? Escudos.reglasJson(host, true) : "{}";
+        java.util.Map<String, String> h = new java.util.HashMap<>();
+        h.put("Access-Control-Allow-Origin", "*");
+        h.put("Cache-Control", "no-store");
+        return new WebResourceResponse("application/json", "utf-8", 200, "OK", h,
+            new java.io.ByteArrayInputStream(json.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
+    }
+
+    /** ¿Es la página de un marco (HTML)? Los reproductores son páginas: no se cortan por las listas generales. */
+    private static boolean isDocument(WebResourceRequest req) {
+        if (req.isForMainFrame()) return true;
+        java.util.Map<String, String> h = req.getRequestHeaders();
+        String acc = null;
+        if (h != null) for (java.util.Map.Entry<String, String> e : h.entrySet()) if ("accept".equalsIgnoreCase(e.getKey())) acc = e.getValue();
+        return acc != null && acc.startsWith("text/html");
     }
 
     /**
@@ -750,6 +799,10 @@ public class MainActivity extends ComponentActivity {
         @Override
         public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
             Uri u = req.getUrl();
+            // Escudos: un marco de otro sitio pide sus reglas (CSS + scriptlets). Se responde aquí, sin salir a internet.
+            if (u != null && "escudos.invalid".equals(u.getHost())) return escudosRespuesta(u);
+            // Lo que pide la propia página de Animetrix (VAST) queda permitido toda la sesión.
+            if (u != null && u.getHost() != null && fromOwnPage(req) && !isOwnHost(u.getHost())) vastHosts.add(u.getHost().toLowerCase(Locale.ROOT));
             if (blockPlayer(req)) return AdBlocker.empty(u);
             if (onPlayer && !mediaOnPage && !fromOwnPage(req) && isVideoData(req)) {
                 mediaOnPage = true;   // el video está bajando: no se ofrece "¿No arranca el video?"
