@@ -1,0 +1,39 @@
+name: APK app de Android Studio
+
+# Compila la app hecha en Android Studio / AI Studio (rama app-studio) y deja el APK en "Artifacts".
+# No publica ningún release (así no se mezcla con las actualizaciones de la app actual).
+on:
+  push:
+    branches: [app-studio]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Llave de depuración (el proyecto la espera en debug.keystore)
+        run: |
+          keytool -genkeypair -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android \
+            -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+      - name: Compilar APK
+        run: ./gradlew assembleDebug --stacktrace
+      - name: Renombrar
+        run: |
+          mkdir -p out
+          cp app/build/outputs/apk/debug/*.apk out/Animetrix-studio.apk
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Animetrix-studio-apk
+          path: out/Animetrix-studio.apk
+          retention-days: 14

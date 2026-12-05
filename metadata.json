@@ -1,0 +1,6 @@
+{
+  "name": "Animetrix",
+  "description": "Aplicación móvil de Animetrix por Inkaflix Studio con bloqueador de anuncios integrado y navegación sin zoom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

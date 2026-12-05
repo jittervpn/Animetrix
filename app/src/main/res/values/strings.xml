@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Animetrix</string>
+    <string name="studio_name">Inkaflix Studio</string>
+    <string name="studio_footer">Desarrollado por Inkaflix Studio</string>
+    <string name="loading_animetrix">Cargando Animetrix…</string>
+    <string name="adblock_shield_cd">Escudo bloqueador de anuncios</string>
+    <string name="adblock_title">Escudo Inkaflix Activo</string>
+    <string name="adblock_subtitle">Bloqueando anuncios, popups, banners y redirecciones a terceros</string>
+    <string name="adblock_enabled_label">Bloqueador de anuncios y popups</string>
+    <string name="adblock_enabled_desc">Impide ventanas emergentes, scripts publicitarios y redirecciones externas</string>
+    <string name="adblock_blocked_count">Elementos bloqueados</string>
+    <string name="adblock_popups_blocked">Popups / Redirecciones bloqueadas</string>
+    <string name="adblock_recent_title">Actividad reciente bloqueada</string>
+    <string name="adblock_no_blocked">Sin amenazas interceptadas en esta sesión todavía.</string>
+    <string name="nav_back_cd">Atrás</string>
+    <string name="nav_forward_cd">Adelante</string>
+    <string name="nav_reload_cd">Recargar página</string>
+    <string name="nav_home_cd">Ir al inicio de Animetrix</string>
+    <string name="toggle_toolbar_cd">Ocultar o mostrar barra superior</string>
+    <string name="error_title">No se pudo conectar con Animetrix</string>
+    <string name="error_subtitle">Verifica tu conexión a internet o intenta recargar la página.</string>
+    <string name="retry_button">Reintentar</string>
+    <string name="blocked_toast">Redirección o anuncio bloqueado</string>
+    <string name="zoom_locked_badge">Zoom desactivado</string>
+    <string name="close_label">Cerrar</string>
+</resources>
