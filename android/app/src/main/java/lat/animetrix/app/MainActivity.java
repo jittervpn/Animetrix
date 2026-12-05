@@ -514,15 +514,6 @@ public class MainActivity extends ComponentActivity {
                 (view, message, sourceOrigin, isMainFrame, reply) -> {
                     if (message != null && "playing".equals(message.getData())) runOnUiThread(this::onVideoPlaying);
                 });
-            // Escudos: cada marco de otro sitio pide el CSS que oculta los anuncios conocidos de ese sitio.
-            androidx.webkit.WebViewCompat.addWebMessageListener(w, "axShield", all,
-                (view, message, sourceOrigin, isMainFrame, reply) -> {
-                    if (!onPlayer || !AdBlocker.STRICT.equals(blockMode) || message == null || message.getData() == null) return;
-                    String h = message.getData();
-                    if (h.isEmpty() || h.length() > 253 || isOwnHost(h)) return;
-                    String css = Escudos.css(h);
-                    if (!css.isEmpty()) try { reply.postMessage(css); } catch (Throwable ignored) {}
-                });
             androidx.webkit.WebViewCompat.addDocumentStartJavaScript(w,
                 // Cuenta como "arrancó" un video que avanzó más de 2 s y dura más de 90 s (o es en vivo),
                 // así un anuncio corto no se confunde con la película.
@@ -534,10 +525,10 @@ public class MainActivity extends ComponentActivity {
                 "try{var P=HTMLMediaElement.prototype,op=P.play;P.play=function(){var v=this;" +
                 "if(!v.__axW){v.__axW=1;v.addEventListener('timeupdate',function(){chk(v);});}return op.apply(this,arguments);};}catch(x){}" +
                 "})();", all);
-            androidx.webkit.WebViewCompat.addDocumentStartJavaScript(w,
-                "(function(){if(window.__axSh||!window.axShield)return;window.__axSh=1;var h=location.hostname;if(!h)return;" +
-                "axShield.onmessage=function(e){try{var s=document.createElement('style');s.textContent=e.data;" +
-                "(document.head||document.documentElement).appendChild(s);}catch(x){}};axShield.postMessage(h);})();", all);
+            // Escudos (como Brave): en cada marco, antes que sus scripts, se aplican los scriptlets de uBlock y
+            // el CSS que oculta anuncios de ese sitio (assets/escudos/scriptlets.js; pide sus reglas a la app).
+            String escudos = Escudos.libreria(this);
+            if (!escudos.isEmpty()) androidx.webkit.WebViewCompat.addDocumentStartJavaScript(w, escudos, all);
         } catch (Throwable ignored) { /* sin aviso: el bloqueador funciona igual que antes */ }
     }
 
@@ -611,6 +602,21 @@ public class MainActivity extends ComponentActivity {
         else block = AdBlockerEngine.INSTANCE.isKnownAdDomain(host) || Escudos.bloquea(u, false);
         if (block && blockedOnPage.incrementAndGet() <= 40) android.util.Log.i("Escudos", "bloqueado " + host);
         return block;
+    }
+
+    /**
+     * Reglas de los Escudos para el marco que las pide. Solo en el reproductor y con el bloqueo completo:
+     * fuera del reproductor (anuncios propios de Animetrix, Telegram…) se responde vacío.
+     */
+    private WebResourceResponse escudosRespuesta(Uri u) {
+        String host = u.getQueryParameter("h");
+        boolean activo = onPlayer && AdBlocker.STRICT.equals(blockMode) && host != null && !isOwnHost(host);
+        String json = activo ? Escudos.reglasJson(host, true) : "{}";
+        java.util.Map<String, String> h = new java.util.HashMap<>();
+        h.put("Access-Control-Allow-Origin", "*");
+        h.put("Cache-Control", "no-store");
+        return new WebResourceResponse("application/json", "utf-8", 200, "OK", h,
+            new java.io.ByteArrayInputStream(json.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
     }
 
     /** ¿Es la página de un marco (HTML)? Los reproductores son páginas: no se cortan por las listas generales. */
@@ -793,6 +799,8 @@ public class MainActivity extends ComponentActivity {
         @Override
         public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
             Uri u = req.getUrl();
+            // Escudos: un marco de otro sitio pide sus reglas (CSS + scriptlets). Se responde aquí, sin salir a internet.
+            if (u != null && "escudos.invalid".equals(u.getHost())) return escudosRespuesta(u);
             // Lo que pide la propia página de Animetrix (VAST) queda permitido toda la sesión.
             if (u != null && u.getHost() != null && fromOwnPage(req) && !isOwnHost(u.getHost())) vastHosts.add(u.getHost().toLowerCase(Locale.ROOT));
             if (blockPlayer(req)) return AdBlocker.empty(u);

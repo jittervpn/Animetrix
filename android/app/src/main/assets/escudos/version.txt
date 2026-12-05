@@ -1,1 +1,1 @@
-{"fecha": "2026-12-05", "listas": ["easylist", "easyprivacy", "ubo-badware", "ubo-filters"], "hosts": 96097, "malware": 1134, "excepciones": 34, "patrones": 11731, "sitios_cosmeticos": 8705}
+{"fecha": "2026-12-05", "listas": ["easylist", "easyprivacy", "ubo-badware", "ubo-filters"], "hosts": 96097, "malware": 1134, "excepciones": 34, "patrones": 11731, "sitios_cosmeticos": 8705, "sitios_scriptlets": 2969, "scriptlets": 4501}

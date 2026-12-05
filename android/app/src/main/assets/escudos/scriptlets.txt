@@ -1,0 +1,2969 @@
+0123movie.*	aopr, AaDetector
+0123movies.*	set, check_adblock, trueaopr, mm
+0l23movies.*	aopr, rid
+0rechner.de	set, doads, true
+0xxx.ws	acs, decodeURI, decodeURIComponentnowoif
+10tv.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+11alive.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+123anime.*	aopr, glxopenacs, setTimeout, popinowoif
+123animes.*	aopr, glxopenaopr, AaDetector
+123link.*	aopr, jQuery.adblockacs, $, test-blockacs, $, adiacs, $, undefinedaopr, ads_blockaopr, blockAdBlocknano-sibset, blurred, false
+123mkv.*	nowoif
+123movierulz.*	nowoif
+123movies.*	aopr, open
+123moviesc.*	aopr, mm
+123moviesd.com	aopr, mm
+123moviesfree.*	nowoif
+123movieshub.*	acs, JSON.parse, atob
+123moviess.*	acs, JSON.parse, atobaost, document.createElement, inlineScript
+12news.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+12newsnow.com	acs, document.getElementsByTagName, .pubads
+12thman.com	set, blockAdBlock, trueFunc
+1337x.unblocked.*	aopr, open
+1337x.unblockit.*	aopr, btoaaopr, open
+13newsnow.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+13wmaz.com	acs, document.getElementsByTagName, .pubads
+16honeys.com	set, ckaduMobilePop, noopFunc
+18-teen-porn.com	aopr, document.dispatchEvent
+1fichier.com	nowebrtcnano-stb, dlw, 40000nano-stb, ctt(), 1000, 0.001
+1ink.cc	nano-sib
+1pack1goal.com	set, blockAdBlock, trueFunc
+1shortlink.com	set, letShowAds, true
+1xxx-tube.com	aopr, Aloader.servenoeval
+20min.ch	aopr, _sp_._networkListenerData
+247sports.com	acs, document.createElement, admiralrmnt, script, '"data-adm-url"'
+2ddl.*	nowebrtc
+2kspecialist.net	acs, addEventListener, blocker
+3dprintersforum.co.uk	acs, $, gandalfads
+3dzip.org	no-fetch-if, doubleclick, length:10, {"type":"cors"}no-xhr-if, doubleclicknostif, google_jobrunnernostif, null, 4000
+3movs.com	popads-dummynoeval-if, ExoLoaderset, flashvars.adv_pause_html, ''
+444.coffee	noeval
+4download.net	acs, addEventListener, nextFunctionnano-sib
+4j.com	nostif, (), 2000
+4movierulz.*	aeld, , _0x
+4share.vn	nano-stbnowoif
+4shared.com	nosiif, .append, 1000
+4tests.com	set, adblock, false
+4tube.com	aopr, ExoLoaderaopw, ads_priv
+4tymode.win	aeld, load, nextFunction
+5278.cc	nostif, myaabpfun, 3000
+53.com	aopw, tmx_profiling_started
+5movierulz2.*	nowoif
+5movies.*	aopr, mm
+5newsonline.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+69games.xxx	nowoifset, puShown, true
+69teentube.com	aopr, document.dispatchEvent
+6hiidude.gold	acs, document.documentElement, break;case $.href-sanitizer, a[href^="https://cdns.6hiidude.gold/file.php?link=http"], ?link
+720pxmovies.blogspot.com	acs, Math, breakaopr, myFunction_adsnowoif
+7movierulz1.*	nowoif
+7moviesrulz.*	nowoif
+7starhd.*	nowoif
+8boobs.com	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+8tracks.com	set, App.views.adsView.adblock, false
+9908ww.com	set, page_params.holiday_promo, true
+9hentai.*	aeld, click, saveLastEvent
+9hentai.so	set-cookie, juicyads0, 1set-cookie, juicyads1, 1set-cookie, juicyads2, 1
+9news.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+9to5google.com	rmnt, script, fundingChoicesCalled
+9to5mac.com	rmnt, script, fundingChoicesCalled
+9to5toys.com	rmnt, script, fundingChoicesCalled
+9xbuddy.*	nowoif
+9xupload.*	nano-stb
+a-o.ninja	set, showAds, true
+aalah.me	aopw, adBlockDetected
+abc10.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+abc15.com	aost, decodeURI, /(?=^(?!.*\.js))/
+abc17news.com	rmnt, script, '"v4ac1eiZr0"'
+abema.tv	rmnt, script, NREUM
+ableitungsrechner.net	nostif, ag_adBlockerDetected
+abogadosrosarinos.com	acs, fetch, _0x, /^data:/aopw, ai_front
+absoluporn.*	acs, ExoLoader
+academiadelmotor.es	aopw, adBlockDetected
+acapellas4u.co.uk	nostif, bait, 1
+accuweather.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+acdriftingpro.com	nostif, nativenano-sib, countdown, *, 0.001
+acefile.co	aopw, popup_ads
+acienciasgalilei.com	aeld, load, adverts-top-container
+acmemarkets.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+activistpost.com	aopr, XMLHttpRequestaopr, String.fromCharCode
+acusports.com	set, blockAdBlock, trueFunc
+ad-itech.blogspot.com	aeld, load, onload
+adbull.*	ra, onclick
+addtobucketlist.com	nostif, google_jobrunner
+adelaidepawnbroker.com	set, page_params.holiday_promo, true
+adfloz.*	nowoifset, blurred, false
+adfoc.us	set, count, 0
+adn.com	aopr, MG2Loader
+adonisfansub.com	nobab
+adp.com	aopw, tmx_profiling_started
+adrissa.com.co	acs, WebSocket, event.data
+adsafelink.com	aopr, app_vars.force_disable_adblocknowoifset, blurred, false
+adshort.*	aopw, Fingerprint2nowoifset, blurred, false
+adshrink.it	aeld, load, nextFunctionaopr, open
+adsrt.*	nowoifacs, atob, decodeURIComponentaopw, Fingerprint2aopr, rmVideoPlayset, blurred, false
+adultdvdparadise.com	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+adyou.*	aeld, /^(?:click|mousedown)$/, bypassEventsInProxies
+aeonax.com	noeval-if, debugger
+afilmywap.*	popads-dummyaopr, glxopen
+agefi.fr	nostif, {r(), 0
+ah-me.com	acs, $, serveaopr, open
+aiailah.com	aopw, adBlockDetected
+aii.sh	nowoifnowebrtcset, blurred, false
+aiskillsnavigator.microsoft.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+ajc.com	aost, decodeURI, /(?=^(?!.*\.js))/
+al.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'aopr, _sp_._networkListenerData
+al4a.com	aopr, document.dispatchEvent
+alaskananooks.com	set, blockAdBlock, trueFunc
+alcasthq.com	aopr, performance
+aliancapes.*	nostif, nextFunction, 2000
+aliexpress.com	set, OfflineAudioContext, undefinedset, navigator.bluetooth, undefined
+aliexpress.ru	set, OfflineAudioContext, undefinedset, navigator.bluetooth, undefined
+aliexpress.us	set, OfflineAudioContext, undefinedset, navigator.bluetooth, undefined
+alimaniac.com	aopr, document.cookie
+alimaniacky.cz	acs, $, urlForPopup
+allcalidad.*	acs, doOnceaeld, , 0xaopw, smrtSBset, btoa, nullra, href, #clickfakeplayer
+allfeeds.*	nowoif
+allindiaroundup.com	nostif, Detected, 500
+allitebooks.*	nowebrtc
+allkpop.com	set, isal, true
+allmusic.com	no-fetch-if, adsbygoogle
+allnewindianporn.com	aopr, popitaeld, popstate, noPop
+allporncomic.com	aopw, ExoSupportaopr, exoJsPop101
+allusione.org	aopr, b2a
+almezoryae.com	acs, document.createElement, adblock
+almohtarif-tech.net	aeld, load, onload
+almursi.com	aopw, adBlockDetected
+alphaporno.com	aopr, ExoLoaderset, console.clear, noopFunc
+alphr.com	aopr, _sp_._networkListenerData
+alrincon.com	aopr, loadToolaopr, ExoLoader.serveaopr, openacs, onload, open
+altebwsneno.blogspot.com	aopw, adBlockDetected
+alternet.org	nostif, null
+ambonkita.com	aopw, adBlockDetected
+americansoda.co.uk	acs, WebSocket, event.data
+ameriprise.com	aopw, tmx_profiling_started
+anallievent.com	aopr, __eiPb
+analxxxvideo.com	aopr, popitaeld, popstate, noPop
+ancensored.com	aeld, /^(?:click|mousedown)$/, _0xaopr, AaDetector
+andiim3.com	acs, jQuery, AdBlock
+androgamer.org	acs, jQuery, ai_adb
+androidaba.*	aopw, adBlockDetected
+androidonepro.com	aopr, downloadJSAtOnload
+androidrepublic.org	acs, $, samInitDetection
+angelgals.com	acs, loadTool, poppingaopr, ExoLoader.addZoneaeld, getexoloader
+angrybirdsnest.com	set, adblock, false
+ani-stream.com	no-fetch-if, damoh.ani-stream.com
+anibatch.me	nostif, nextFunction, 2000
+animalextremesex.com	aopr, popitaeld, popstate, noPop
+anime-i.com	nostif, nextFunction, 2000
+anime-odcinki.pl	set, showAds, trueaopr, _pop
+anime3d.xyz	aopr, popitaeld, popstate, noPop
+animeblix.*	nowoif
+animeflv.*	acs, jQuery, 'pp12'
+animeheaven.*	no-xhr-if, method:HEAD
+animekb.*	nowebrtc
+animepahe.*	acs, String.fromCharCode, 'shift'aopr, openaopr, PopAds
+animesexclip.com	aopr, popitaeld, popstate, noPop
+animexxxsex.com	aopr, popitaeld, popstate, noPop
+anisubindo.*	aeld, load, nextFunction
+anitube.*	aopr, exoJsPop101set, adBlockDetected, noopFunc
+anon-v.com	acs, atob, decodeURIacs, onload
+anonymousemail.me	acs, document.getElementById, adblock
+anyporn.com	nowoifacs, ExoLoader
+anysex.club	aopr, popitaeld, popstate, noPop
+anysex.com	aopr, ExoLoaderaopr, document.dispatchEventaopr, console.clearaopr, decodeURIaopr, setExoCookie
+aofsoru.com	acs, addEventListener, displayMessage
+aol.com	acs, document.getElementsByTagName, .pubads
+aopathletics.org	set, blockAdBlock, trueFunc
+ap.com	aopw, tmx_profiling_started
+apetube.asia	aopr, popitaeld, popstate, noPop
+aplus.my.id	aopw, adBlockDetected
+apnews.com	acs, document.getElementsByTagName, .pubads
+appstore-discounts.com	acs, document.getElementById, undefined
+apritos.com	aopw, adBlockDetected
+aptisweb.com	acs, fetch, _0x, /^data:/aopw, ai_front
+aquariumgays.com	aopr, _cppacs, eval, replace
+aquipelis.*	aopw, smrtSBaopw, smrtSP
+ar-atech.blogspot.com	aopr, adBlockDetected
+arabic-robot.blogspot.com	acs, document.createElement, adblock
+arabseed.*	aeld, , _0x
+aranzulla.it	aopr, navigator.userAgent
+arcadeprehacks.com	acs, Math.random, zonefile
+arcadepunks.com	aopr, penci_adlbocknoeval
+area51.porn	aopr, document.dispatchEvent
+arenabg.com	aopr, AaDetector
+arenavision.*	nowoif
+argio-logic.net	acs, document.getElementById, alert
+arizonawildcats.com	set, blockAdBlock, trueFunc
+arrisalah-jakarta.com	aopw, adBlockDetected
+arstechnica.com	acs, document.createElement, admiral
+art19.com	json-prune, ad_pods.0.ads.0.segments.0.media ad_pods.1.ads.1.segments.1.media ad_pods.2.ads.2.segments.2.media ad_pods.3.ads.3.segments.3.media ad_pods.4.ads.4.segments.4.media ad_pods.5.ads.5.segments.5.media ad_pods.6.ads.6.segments.6.media ad_pods.7.ads.7.segments.7.media ad_pods.8.ads.8.segments.8.media
+artforum.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'
+artnews.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'
+artribune.com	aost, Object, mark
+ashemaletube.*	set, openPopunder, noopFuncrpnt, script, /vastURL:.*?'\,/, vastURL: ''\,rpnt, script, /url:.*?'\,/, url: ''\,
+asiananimaltube.org	nowoif
+asiansex.*	aopr, popitaeld, popstate, noPop
+asmwall.com	aopr, adblock
+aspireatlas.com	rmnt, script, String.fromCharCode
+asssex-hd.com	aopr, Aloader.servenoeval
+at.wetter.com	aopw, openLity
+atdhe.*	popads-dummy
+atlantic10.com	set, blockAdBlock, trueFunc
+atlantichockeyonline.com	set, blockAdBlock, trueFunc
+atomixhq.*	aopw, adcashMacrosnowoif, !/download\/|link/
+atomohd.*	nowoif, !atomttacs, setTimeout, admc
+atomtt.com	acs, setTimeout, admc
+attackofthefanboy.com	aost, decodeURI, /(?=^(?!.*\.js))/
+au-di-tions.com	aopr, __eiPb
+auburntigers.com	set, blockAdBlock, trueFunc
+audiofanzine.com	set, Math.pow, noopFunc
+audiotag.info	nostif, /offsetHeight|google|Global/
+audycje.tokfm.pl	set, adsOk, true
+ausfile.com	aopw, Fingerprint2aopw, SubmitDownload1nano-stb
+auto-data.net	acs, document.getElementById, adblock
+autobild.de	aopr, adSSetup
+autobytel.com	aopw, _sp_
+autoexpress.co.uk	aopr, _sp_._networkListenerData
+avcesar.com	nostif, adspot_top, 1500
+avene-hebergement.com	acs, fetch, _0x, /^data:/aopw, ai_front
+avengerinator.blogspot.com	aeld, load, nextFunction
+avoiderrors.com	nostif, css_class.show
+awkward.com	rmnt, script, '"v4ac1eiZr0"'
+awkwardmom.com	rmnt, script, '"v4ac1eiZr0"'
+ayobelajarbareng.com	nano-sib, , *, 0
+azmovies.to	acs, atob, _0x
+b3infoarena.in	aeld, load, 2000
+babesaround.com	aopr, AaDetector
+babesexy.com	aopr, ExoLoader.addZoneaeld, getexoloader
+babesinporn.com	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+babesxworld.com	aopr, loadToolaopr, openaopr, document.dispatchEvent
+babyjimaditya.com	aopw, adBlockDetected
+badgehungry.com	aopr, __eiPb
+badjojo.com	aopw, encodeURIComponent
+badtaste.it	aeld, , Adblock
+baeldung.com	rmnt, script, admiral
+bailiwickexpress.com	rmnt, script, '"v4ac1eiZr0"'
+bankofscotland.co.uk	aopw, tmx_profiling_started
+barchart.com	set, showPremLite, true
+barefeetonthedashboard.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+barfuck.com	aopr, document.dispatchEvent
+bargainbriana.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+barnsleychronicle.com	rmnt, script, '"v4ac1eiZr0"'
+batporno.com	aopr, decodeURI
+bayimg.com	aeld, /^(?:click|mousedown)$/, ppu
+baylorbears.com	set, blockAdBlock, trueFunc
+bbf.lt	nano-sib
+bbyhaber.com	aopw, adBlockDetected
+bceagles.com	set, blockAdBlock, trueFunc
+bcuathletics.com	set, blockAdBlock, trueFunc
+bde4.*	nofabnano-sib
+bdiptv.*	aopr, AaDetectornowoif
+bdsmporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+bdsmstreak.com	aopr, ExoLoader.serveaeld, , _blank
+bdsmx.tube	aopr, mz
+bdupload.*	nano-stb
+beautypackaging.com	acs, $, #pageWrapperaopw, adblockerpopup
+beautypageants.indiatimes.com	aeld, scroll, _0x
+beavertonvalleytimes.com	aost, decodeURI, /(?=^(?!.*\.js))/
+becomingpeculiar.com	rmnt, script, '"v4ac1eiZr0"'
+beegvideoz.com	aopr, popitaeld, popstate, noPop
+beeimg.com	nostif, document.cookie, 2500nostif, window.open
+befap.com	aopr, ExoLoaderaopw, tiPopAction
+beingmelody.com	aopr, __eiPb
+beinmatch.*	nowoif
+bellinghamherald.com	acs, document.getElementsByTagName, .pubads
+bendigobank.com.au	aopw, tmx_profiling_started
+beritabangka.com	aopw, adBlockDetected
+beritasulteng.com	aopw, adBlockDetected
+bestgames.com	nostif, /Adb|moneyDetect/
+besthugecocks.com	aopr, document.dispatchEvent
+bestialitysextaboo.com	acs, $, azar
+bestialporn.com	aopr, open
+betfair.com	aopw, tmx_profiling_started
+betfair.com.au	aopw, tmx_profiling_started
+betfair.es	aopw, tmx_profiling_started
+bethcakes.com	rmnt, script, '"v4ac1eiZr0"'
+betterbuttchallenge.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+bezpolitickekorektnosti.cz	aopr, sc_adv_out
+bgsufalcons.com	set, blockAdBlock, trueFunc
+bharian.com.my	aopr, SmartWallSDK
+bibme.org	aopr, SBMGlobal.run.pcCallbackaeld, load, (!o)
+bidouillesikea.com	aopr, adbackDebug
+big12sports.com	set, blockAdBlock, trueFunc
+bigcockfreetube.com	aopr, Aloader.servenoeval
+bigdickwishes.com	aopr, Aloader.servenoeval
+bigshare.io	rmnt, script, window.opennowoifrpnt, script, "art.on('video:play', setUpAds);", art.on('video:play');
+bigsouthnetwork.com	set, blockAdBlock, trueFunc
+bigsouthsports.com	set, blockAdBlock, trueFunc
+bigten.org	set, blockAdBlock, trueFunc
+bigtitsxxxsex.com	aopr, ALoadernowoifnoeval
+bike-urious.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+bikeradar.com	aopr, _sp_._networkListenerData
+bilan.ch	aopr, _sp_._networkListenerData
+bilasport.net	aopr, pwparams
+bild.de	aopr, SmartAdServerASMIrpnt, script, "adBlockWallEnabled":true, "adBlockWallEnabled":falsejson-prune, CLIENT_STORE_INITIAL_STATE.pageAggregation.advertisement.adBlockWallEnabledjson-prune, CLIENT_STORE_INITIAL_STATE.pageAggregation.advertisement.adsOntrusted-replace-argument, JSON.parse, 0, repl:/"adBlockWallEnabled":true/"adBlockWallEnabled":false/, condition, adBlockWallEnabled
+billboard.com	acs, document.getElementsByTagName, .pubads
+bintangplus.com	aopw, adBlockDetected
+biqle.*	acs, decodeURI, decodeURIComponentaopr, Date.prototype.toUTCString
+birdsandblooms.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubadsacs, btoa, BOOTLOADER_LOADED
+bisceglielive.it	nostif, #rbm_block_active, 1000
+bitcoinminingforex.blogspot.com	nofabnowoif
+bitlk.com	aopr, openset, blurred, false
+blick.ch	aopr, _sp_._networkListenerData
+blizzboygames.net	nowebrtc
+bloggingawaydebt.com	aopr, __eiPb
+blogher.com	rmnt, script, '"v4ac1eiZr0"'
+bluegraygal.com	rmnt, script, '"v4ac1eiZr0"'
+bluemediafiles.*	aopr, opennano-sib, i--set, Time_Start, 0
+blwideas.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+bmo.com	aopw, tmx_profiling_started
+bolighub.dk	acs, document.getElementsByTagName, gtm.js
+bolly4u.*	aopr, openaopr, XMLHttpRequest
+bollywoodshaadis.com	aopr, Debuggeraopw, adBlockDetected
+bombshellbling.com	acs, btoa, BOOTLOADER_LOADED
+bonstreams.net	nowebrtc
+boobgirlz.com	aopr, loadTool
+boost.ink	disable-newtab-links
+bordertelegraph.com	aopw, _sp_
+boston.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+bostoncommons.net	aopr, LieDetectornostif, adsBlocked
+bostonherald.com	nostif, n.trigger, 1set, CnnXt.Event.fire, noopFunc
+bournemouthecho.co.uk	aopw, _sp_
+boyfriendtv.com	aopw, backgroundBanneraeld, click, interstitialaopr, popunder
+boysfood.com	aopw, encodeURIComponent
+br.nacaodamusica.com	aopw, adBlockDetected
+bracontece.com.br	aopw, adBlockDetected
+bradleybraves.com	set, blockAdBlock, trueFunc
+brandstofprijzen.info	aeld, load, antiblock
+bravoerotica.com	aopr, ExoLoader.serve
+bravoerotica.net	set, flashvars.adv_pause_html, ''set, flashvars.adv_start_html, ''
+bravotube.asia	aopr, popitaeld, popstate, noPop
+briefeguru.de	rmnt, script, '"v4ac1eiZr0"'
+brigitte.de	set, foundation.adPlayer.bitmovin, {}
+bringmethenews.com	acs, document.createElement, admiral
+broncathleticfund.com	set, blockAdBlock, trueFunc
+browardpalmbeach.com	set, VMG.Components.Adblock, false
+brutalanimalsfuck.com	aopr, popitaeld, popstate, noPop
+bs.to	aeld, click, preventDefaultra, onclick
+bsierad.com	aopw, adBlockDetected
+btdb.*	aeld, , _0xaopr, console.clearaeld, , Dateaopr, open
+bubraves.com	set, blockAdBlock, trueFunc
+buffstreamz.com	acs, $, modalnowebrtc
+burningseries.*	aeld, click, preventDefaultra, onclick
+bustybloom.com	aopr, exoNoExternalUI38djdkjDDJsio96
+butlersports.com	set, blockAdBlock, trueFunc
+bztube.com	set, page_params.holiday_promo, true
+caesarjaco.co.id	acs, fetch, _0x, /^data:/aopw, ai_front
+calbears.com	set, blockAdBlock, trueFunc
+calculate.plus	nostif, checkStopBlock
+calgaryherald.com	acs, document.getElementsByTagName, .pubads
+calgarysun.com	acs, document.getElementsByTagName, .pubads
+call2friends.com	aopr, onload
+cambabe.*	acs, onloadacs, crakPopInParams
+camcam.cc	no-fetch-if, adsbygoogle
+camchickscaps.com	aopw, ai_adb_overlay
+cameronaggies.com	set, blockAdBlock, trueFunc
+camgirlbay.net	acs, onload
+camgirlfap.com	acs, document.createElement, onerror
+camgoddess.tv	aopr, console.logset, hasPoped, true
+caminspector.net	acs, crakPopInParamsacs, onload, onclickaopr, console.logset, hasPoped, true
+camporn.tube	acs, crakPopInParamsacs, onload, onclick
+camseek.tv	aopr, decodeURI
+camvideos.org	acs, crakPopInParamsacs, onload, onclick
+camwhoresbay.com	acs, readCookieDelit
+camwhorescloud.com	acs, crakPopInParamsacs, onload, onclickaost, Math.round, inlineScript
+camwhoreshd.com	acs, onload, onclicknowoifset, hasPoped, trueaopr, loadTool
+camwhorespy.com	acs, crakPopInParamsacs, onload, onclickaopr, console.lognowoif
+camwhoria.com	acs, crakPopInParamsaopr, console.log
+canadiantire.ca	aopw, tmx_profiling_started
+canadianunderwriter.ca	aopw, mockingbird
+canaltdt.es	aeld, load, showModal
+canberratimes.com.au	set, cxStartDetectionProcess, noopFunc
+capezio.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+capshd.*	nowoif
+car.com	aopw, _sp_
+carmagazine.co.uk	rmnt, script, '"v4ac1eiZr0"'
+cartoonporno.xxx	aopr, prPuShownnowoif
+casabasics.es	rmnt, script, String.fromCharCode
+casteloforte.com.br	acs, WebSocket, event.data
+casutalaurei.ro	aopr, __eiPb
+cattime.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+cbc.ca	aopw, xhr.prototype.realSend
+cbr.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+cbs19.tv	acs, document.getElementsByTagName, .pubads
+cbs8.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+cbsnews.com	rmnt, script, '"data-adm-url"'
+cbssports.com	rmnt, script, '"data-adm-url"'set, admiral, noopFunc
+cda-hd.cc	aopr, AaDetector
+cdiscount.com	aopr, __eiPb
+cdn77.org	set, xxSetting.adBlockerDetection, false
+ceesty.com	set, adsBlockerDetector, noopFuncset, globalThis, nullaopr, NREUM
+celeb.gate.cc	aeld, click, native code
+celebjihad.com	aopr, dataPopUnder
+celebmix.com	set, jQuery.adblock, false
+celebritymovieblog.com	acs, puShown, /doOpen|popundr/
+centerfabril.com.br	acs, WebSocket, event.data
+cesoirtv.com	aopw, _sp_
+chaptercheats.com	rmnt, script, '"v4ac1eiZr0"'
+chase.com	aopw, tmx_profiling_started
+chatta.it	nostif, Adv
+chattanoogacw.com	acs, document.getElementsByTagName, .pubads
+chawomenshockey.com	set, blockAdBlock, trueFunc
+chd4.com	aopw, checkAdBlocker
+cheatglobal.com	acs, addEventListener, nextFunction
+cheatsheet.com	acs, document.createElement, admiralrmnt, script, admiral
+chefkoch.de	aopr, _sp_._networkListenerData
+cherrynudes.com	acs, loadTool, popping
+chicoer.com	nostif, n.trigger, 1set, CnnXt.Event.fire, noopFunc
+chime.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+chip.de	json-prune, enabled, force_disabledset, window.__gv_org_tfa, undefined
+chyoa.com	aopr, __NAaopw, ExoLoader
+cibc.com	aopw, tmx_profiling_started
+ciberdvd.*	nowoifaopw, smrtSB
+cine.to	aeld, , 0x
+cinema.de	no-xhr-if, svonm
+cinemalibero.*	nowoifaopr, AaDetector
+cinemaxxl.de	set, adblock, false
+cinetux.*	aopw, smrtSBra, href, #clickfakeplayer
+citationmachine.net	aopr, SBMGlobal.run.pcCallbackaopr, SBMGlobal.run.gramCallbackaeld, load, (!o)
+citethisforme.com	aopr, SBMGlobal.run.gramCallback
+citi.com	aopw, tmx_profiling_started
+citibankonline.com	aopw, tmx_profiling_started
+cityam.com	aopr, paywallWrapper
+citynow.it	aopr, advads_passive_ads
+ciudadgamer.com	acs, atob, encodeURIComponent
+cizitensports.com	rmnt, script, randomUUID
+clasicotas.org	aopr, nombre_dominionowoif
+classicreload.com	nostif, show()
+cle0desktop.blogspot.com	nostif, nextFunction, 2000aeld, , pop
+cleveland.com	acs, document.getElementsByTagName, .pubadsaost, admiral, .js?
+clik.pw	aopr, open
+clix4btc.com	set, adblock, false
+clixwarez.blogspot.com	aopr, adBlockDetected
+closermag.fr	acs, document.head.appendChild, ='\x
+cloudapps.herokuapp.com	set, gadb, false
+cloudgallery.net	aopr, AaDetectoraopr, console.clear
+cloudvideo.tv	set, SubmitDownload1, noopFuncnowoifaopr, mm
+cloudvideotv.*	nowoifaopr, localStorage
+cmumavericks.com	set, blockAdBlock, trueFunc
+cnbc.com	set, cnbc.canShowAds, true
+coastcapitalsavings.com	aopw, tmx_profiling_started
+coatingsworld.com	acs, $, #pageWrapper
+cocogals.com	aopr, loadTool
+codeproject.com	aopw, _sp_aopr, retrievalService
+coindice.win	set, CaptchmeState.adb, undefinedaopr, adBlockDetected
+coinfaucet.io	acs, atob, tabundernowebrtc
+coinlyhub.com	aopr, openset, Fingerprint2, truenano-sib, secondsaopr, app_vars.force_disable_adblockset, blurred, false
+collater.al	aopr, adsanity_ad_block_vars
+collegefootballplayoff.com	set, blockAdBlock, trueFunc
+collegehdsex.com	aopr, document.dispatchEvent
+collider.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+columbiacougars.com	set, blockAdBlock, trueFunc
+comingsoon.net	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+commercialobserver.com	rmnt, script, '"v4ac1eiZr0"'
+comnuan.com	set, cmnnrunads, true
+competentedigitale.ro	rmnt, script, '"v4ac1eiZr0"'
+compucalitv.com	aeld, DOMContentLoaded, compupasteaopr, redirectURL
+comunidadgzone.es	nostif, nextFunction, 2000
+conferenceusa.com	set, blockAdBlock, trueFunc
+configspc.com	set, jsUnda, noopFunc
+connectonebank.com	aopw, tmx_profiling_started
+consoletarget.com	aopr, loadTool
+contractpharma.com	acs, $, #pageWrapper
+convert-case.softbaba.com	aopr, adblockDetector
+convertinmp4.com	nowebrtc
+converto.io	acs, atob, decodeURIComponent
+coolsoft.altervista.org	nostif, _0x
+coomer.st	set-local-storage-item, plausible_ignore, true
+corneey.com	set, globalThis, nullaopr, NREUM
+cornerstoneconfessions.com	aopr, __eiPb
+costco.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+couchtuner.*	acs, RegExp, 0x
+cpmlink.net	acs, decodeURI, decodeURIComponentnowebrtcaeld, , _blanknano-sib
+cpopchanelofficial.com	nostif, check, 1
+crafty.house	rmnt, script, '"v4ac1eiZr0"'
+crazygames.com	acs, document.getElementsByTagName, .pubads
+crazyshit.com	acs, jQuery, document.cookie
+creativebusybee.com	aopw, checkAds
+creditcardgenerator.com	nostif, adsBlocked
+crichd.*	aopr, AaDetector
+crimsonav.com	acs, atob, new Function(atob(
+crohasit.*	aopw, Fingerprint2
+crooksandliars.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubads
+cruisingearth.com	nostif, show
+crunchyroll.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falsejson-prune, value.media.ad_breaksnosiif, onAdVideoStart
+cryptonetos.ru	acs, onload, adblock
+csurams.com	set, blockAdBlock, trueFunc
+ctrl.blog	set, _ctrl_vt.blocked.ad_script, false
+cuatro.com	aopr, $REACTBASE_STATE.serverModules.push
+cuatrolatastv.blogspot.com	nobabacs, _poprefresh-defuser
+cubuffs.com	set, blockAdBlock, trueFunc
+cuevana3.*	aopr, S9ttaopr, decodeURIaopw, popUpUrl
+cumlouder.com	aopw, ExoLoader
+cuse.com	set, blockAdBlock, trueFunc
+cut-fly.com	nowoifset, blurred, false
+cutdl.xyz	aopr, app_vars.force_disable_adblockset, blurred, false
+cuts-url.com	aopr, app_vars.force_disable_adblockset, blurred, false
+cwseed.com	aopr, admrlWpJsonP
+cwtv.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubads
+cwtvembeds.com	nowoifset, flashvars.protect_block, ''set, flashvars.video_click_url, undefined
+cyberstumble.com	aopr, b2a
+cybertechng.com	set, blurred, falseset, go_popup, {}
+cyclingnews.com	aopr, _sp_._networkListenerData
+cyclones.com	set, blockAdBlock, trueFunc
+daddyfuckmovies.com	aopr, popitaeld, popstate, noPop
+daftporn.com	aopr, document.dispatchEvent
+daily-times.com	aopr, _sp_._networkListenerData
+dailybreeze.com	set, CnnXt.Event.fire, noopFunc
+dailybulletin.com	set, CnnXt.Event.fire, noopFunc
+dailycamera.com	nostif, n.trigger, 1set, CnnXt.Event.fire, noopFunc
+dailydemocrat.com	set, CnnXt.Event.fire, noopFunc
+dailyecho.co.uk	aopw, _sp_
+dailyfreebits.com	acs, $, html
+dailygeekshow.com	aopr, jQuery.hello
+dailylocal.com	set, CnnXt.Event.fire, noopFunc
+dailymaverick.co.za	nostif, t(), 0
+dailynews.com	set, CnnXt.Event.fire, noopFunc
+dailysport.*	acs, String.fromCharCode, atobaopr, AaDetectoraopr, open
+dailyuploads.net	acs, $, window.opennowoif
+dailyvoice.com	rmnt, script, '"v4ac1eiZr0"'
+dallasnews.com	nostif, initializeCourier, 3000
+dallasobserver.com	set, VMG.Components.Adblock, false
+dartmouthsports.com	set, blockAdBlock, trueFunc
+darumasushiantofagasta.cl	aost, Function, /bxslider|wow/
+daytonflyers.com	set, blockAdBlock, trueFunc
+dbupatriots.com	set, blockAdBlock, trueFunc
+dbupatriots.org	set, blockAdBlock, trueFunc
+dbusports.com	set, blockAdBlock, trueFunc
+ddlvalley.*	acs, decodeURI, getScriptFromCssaopw, Fingerprint2
+ddlvalley.me	nowebrtc
+deadline.com	acs, document.getElementsByTagName, .pubads
+dearcreatives.com	aopr, __eiPb
+decider.com	rmnt, script, '"v4ac1eiZr0"'
+deepbrid.com	acs, document.getElementById, undefinedset, adsenseadBlock, noopFunc
+deezer.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+delcotimes.com	set, CnnXt.Event.fire, noopFunc
+delta.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+deltabit.co	nano-sib
+democratandchronicle.com	aopr, _sp_._networkListenerData
+denofgeek.com	aopr, _sp_._networkListenerData
+denverpioneers.com	set, blockAdBlock, trueFunc
+depedlps.*	aeld, load, onloadaopr, encodeURIComponent
+desbloqueador.*	aeld, mousedown, triggerset, Ok, truenowoif, given
+descarga-animex.*	aopw, adBlockDetected
+desifuckonline.com	aopr, popitaeld, popstate, noPop
+desired.de	rpnt, script, /\"homad\"\,/trusted-replace-xhr-response, /"enabled":\s*true/, "enabled":false, svonm.com
+desiremovies.*	acs, document.createElement, consoleaeld, , _0x
+desiupload.*	acs, getCookieaeld, , history.go
+destructoid.com	aost, decodeURI, /(?=^(?!.*\.js))/
+destyy.com	set, globalThis, nullaopr, NREUM
+devdrive.cloud	acs, document.getElementById, undefined
+developerinsider.co	set, runAdBlocker, false
+devoloperxda.blogspot.com	aeld, load, onload
+dewimg.*	nowoifacs, addEventListener, -0x
+dfiles.*	acs, decodeURI, decodeURIComponent
+dfiles.eu	aopw, Fingerprint2
+diaridegirona.cat	set, pr_okvalida, true
+diariodeibiza.es	set, pr_okvalida, true
+diariodemallorca.es	set, pr_okvalida, true
+diariodenavarra.es	aeld, DOMContentLoaded, /adblock/inostif, /adblock/i
+diarioinformacion.com	set, pr_okvalida, true
+dicariguru.com	aopw, adBlockDetected
+dictionnaire-medical.net	nostif, nextFunction, 2000
+didyouknowfacts.com	rmnt, script, '"v4ac1eiZr0"'
+digit77.com	acs, addEventListener, Blocker
+diminimalis.com	aopw, adBlockDetected
+directpay.irs.gov	aopw, tmx_profiling_started
+dirtyporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+dirtyship.com	aopr, dataPopUnder
+dirtyyoungbitches.com	aopr, AaDetector
+discover.com	aopw, tmx_profiling_started
+disneyfashionista.com	aopr, __eiPb
+divinelifestyle.com	aopr, __eiPb
+divxtotal.*	acs, jQuery, btoa
+divxtotal1.*	acs, jQuery, btoa
+dlapk4all.com	aopr, glxopenaeld, , _0x
+dloady.com	acs, $, show
+dna.fr	aopr, __eiPb
+dnb.co.uk	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+dnb.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+dobrapogoda24.pl	nostif, , 1
+docer.*	set, ads_unblocked, true
+dogtime.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+dokumen.tips	nano-stb, , , 0.02
+dollargeneral.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+donk69.com	aopw, phtData
+donkparty.com	aopr, phantomPopundersnowoif
+donnaglamour.it	aopw, adBlockRunning
+doodle.com	aopr, _sp_._networkListenerData
+dorkly.com	acs, btoa, BOOTLOADER_LOADED
+dorsetecho.co.uk	aopw, _sp_
+doseofporn.com	acs, loadTool, popping
+doujindesu.*	aeld, load, 2000rmnt, script, WebAssemblyacs, String.fromCharCode, window[_0x
+douploads.*	acs, $, showra, checked, input#chkIsAdd
+downloadming.*	aopw, decodeURIComponent
+downloadpirate.com	aopw, Fingerprint2nowoif, _blank
+downloadsoft.net	acs, document.createElement, adblockset, better_ads_adblock, 1
+downsub.com	aopw, Fingerprint2
+dozarte.com	acs, document.getElementById, undefinedra, onclick
+dpreview.com	acs, document.getElementsByTagName, .pubads
+dpstream.*	set, load_pop_power, noopFuncra, href, #clickfakeplayer
+dr-farfar.com	aeld, , adsaopr, mdpDeBlockernowoif
+drakerelays.org	set, blockAdBlock, trueFunc
+dramakrsubindo.blogspot.com	aopr, open
+dramamate.*	nowebrtc
+dreamdth.com	aopw, wutimeBotPatternset, adBlockDetected, falseacs, $, show
+dreamfancy.org	nostif, nextFunction, 250nowoif
+drivefire.co	aopr, AaDetector
+drivelinks.me	acs, document.oncontextmenuacs, document.onmousedown
+driving.ca	acs, document.getElementsByTagName, .pubads
+dronedj.com	rmnt, script, fundingChoicesCalled
+drrtyr.mx	aeld,, adb
+dryscalpgone.com	acs, btoa, BOOTLOADER_LOADED
+dualshockers.com	rmnt, script, '"v4ac1eiZr0"'
+duden.de	trusted-prevent-fetch, googlesyndication.com/pagead/js/adsbygoogle.js, length:20000, {"headers":{"content-type":"text/javascript; charset=UTF-8"}}
+duellinksmeta.com	noeval
+dump.xxx	aopr, ExoLoader.servepopads-dummyaopr, open
+duplichecker.com	nostif, showPopup
+durtypass.com	nowoifaopr, _pop
+dustyoldthing.com	rmnt, script, '"v4ac1eiZr0"'
+dutchycorp.*	acs, eval, replacenano-sib, time.html, 1000set, blurred, falsermnt, script, /adblock.php
+dvdporngay.com	aopr, decodeURIComponent
+dz4link.com	aopw, Fingerprint2set, blurred, falsenowoif
+dz4soft.*	noevalaeld, load, 2000
+dz4up1.com	acs, document.getElementById, adblockinfo
+dziennikbaltycki.pl	aeld, , show
+dzienniklodzki.pl	aeld, , show
+dziennikpolski24.pl	aeld, , show
+dziennikzachodni.pl	aeld, , show
+e-glossa.it	nostif, Blocco, 2000
+e-monsite.com	set, CaptchmeState.adb, undefined
+earnload.*	aopr, app_vars.force_disable_adblockdisable-newtab-links
+eartheclipse.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+eastbaytimes.com	set, CnnXt.Event.fire, noopFunc
+easy-coin.*	acs, Math.random, banner
+easybib.com	aopr, SBMGlobal.run.gramCallbackaeld, load, (!i)
+ebay-kleinanzeigen.de	aopw, tmx_profiling_started
+ebay.*	aopw, tmx_profiling_started
+ebook3000.com	aopw, adcashMacros
+ebookdz.com	nostif, $
+ebookmed.*	aeld, load, 2000
+ecac.org	set, blockAdBlock, trueFunc
+ecacsports.com	set, blockAdBlock, trueFunc
+echodnia.eu	aeld, , show
+eclypsia.com	acs, btoa, BOOTLOADER_LOADED
+economictimes.indiatimes.com	set, objVc.interstitial_web,''nosiif, adb
+edmontonjournal.com	acs, document.getElementsByTagName, .pubads
+edmontonsun.com	acs, document.getElementsByTagName, .pubads
+eftps.gov	aopw, tmx_profiling_started
+efukt.com	aeld, click, preventDefaultnostif, _0x, 2000aopr, open
+eg4link.*	nano-sib
+einthusan.*	no-xhr-if, /^(?!.*(einthusan\.io|yahoo|rtnotif|ajax|quantcast|bugsnag))/
+eio.io	aopr, app_vars.force_disable_adblockset, blurred, falseaopr, adBlockDetectedno-fetch-if, google
+ekitan.com	set, executeImpressionTicketTracking, noopFuncset, initHomesTracking, noopFunc
+eldia.es	set, pr_okvalida, true
+electrek.co	rmnt, script, fundingChoicesCalled
+electriciansforums.net	nostif, adb
+elespanol.com	set, tieneAdblock, 0
+eletronicabr.com	nostif, test, 100
+elitegoltv.org	aopr, open
+elixx.*	aopr, AdservingModuleaopr, LieDetectoraopw, I833json-prune, urls, urls.0
+elizabeth-mitchell.org	aopw, adBlockDetected
+ellibrepensador.com	aopr, require
+elmundo.es	aopr, adUnits
+elpasotimes.com	aopr, _sp_.mms.startMsg
+eltern.de	aopr, _sp_.mms.startMsg
+empflix.com	aopw, popzonenowoifset, FlixPop.isPopGloballyEnabled, falseFuncaeld, , /exo
+emporda.info	set, pr_okvalida, true
+emueagles.com	set, blockAdBlock, trueFunc
+emugameday.com	set, blockAdBlock, trueFunc
+energiasolare100.it	trusted-replace-argument, String.prototype.includes, 0, undefined, condition, /^checkout$/
+engadget.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+enjoyfuck.com	aopr, Aloader.servenoeval
+entertainment-focus.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+eplsite.uk	aopr, AaDetectoraopr, open
+eporner.com	set-cookie, ADBp, yesset-cookie, ADBpcount, 1aopw, EPeventFirenostif, additional_src, 300
+eroprofile.com	acs, ExoLoader
+esgentside.com	aopr, _sp_._networkListenerData
+eslauthority.com	aopr, __eiPb
+eslfast.com	nostif, warning, 100
+espn.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+esportstales.com	acs, document.createElement, admiral
+essen-und-trinken.de	aopr, _sp_.mms.startMsg
+estrepublicain.fr	aopr, __eiPb
+etonline.com	aopr, _sp_._networkListenerDataset, canRunAds, true
+etownbluejays.com	set, blockAdBlock, trueFunc
+ettv.*	nowoifaopr, AaDetector
+eurogamer.de	aopr, _sp_.mms.startMsg
+eurogamer.es	aopr, _sp_.mms.startMsg
+eurogamer.it	aopr, _sp_.mms.startMsg
+eurogamer.net	aopw, yafaItaopr, _sp_.mms.startMsg
+eurogamer.pt	aopr, _sp_.mms.startMsg
+europixhd.*	aopr, AaDetectoraopr, LieDetectorpopads-dummynowoif
+eveningtimes.co.uk	aopw, _sp_
+eventbrite.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+evileaks.*	acs, $, prompt
+evo.co.uk	aopr, _sp_._networkListenerData
+ex-foary.com	aopr, app_vars.force_disable_adblockaopr, opennowebrtc
+exclusivomen.com	aopr, _sp_._networkListenerData
+exe.app	aopr, app_vars.force_disable_adblocknowoifset, blurred, falseaopr, adBlockDetectedno-fetch-if, google
+exe.io	aopr, app_vars.force_disable_adblocknowoifaopr, parcelRequire
+exeo.app	set, blurred, false
+exey.io	acs, encodeURIComponent, XMLHttpRequestset, blurred, falseacs, disableItToContinue
+expansion.com	aopr, adUnits
+expressbydgoski.pl	aeld, , show
+expressilustrowany.pl	aeld, , show
+extreme-down.*	acs, $, friendlyduckacs, Math, decodeURIComponent
+extremereportbot.com	nostif, /_0x|debug/nosiif, /_0x|debug/
+extremotvplay.com	aopr, open
+eztv.*	nowebrtc
+fairforexbrokers.com	aopw, adBlockDetected
+faithhub.net	rmnt, script, '"v4ac1eiZr0"'
+fake-it.ws	set, adsLoadable, true
+familyhandyman.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubadsaopw, _sp_acs, btoa, BOOTLOADER_LOADED
+fanatik.com.tr	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+fangraphs.com	acs, $, Math.randomset, ezstandalone.enabled, true
+fantasticporn.net	aopr, popitaeld, popstate, noPop
+fapality.com	aopr, document.dispatchEventaopr, open
+fapdig.com	acs, document.createElement, 'script'
+faperplace.com	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+faresgame.com	aopr, adBlockDetected
+farmeramania.de	acs, $, show
+farodevigo.es	set, pr_okvalida, true
+fatgirlskinny.net	aeld, load, isBlanketFound
+faucetcrypto.com	no-fetch-if, googlesyndicationnosiif, user=null, 1000
+faucetdump.com	acs, $, ads
+fautsy.com	nano-sib, seconds
+faz.net	acs, $, _sp_._networkListenerData
+fc-lc.com	acs, document.addEventListener, nextFunction
+fc.lc	acs, document.addEventListener, nextFunctionaopr, adBlockDetectedaopr, app_vars.force_disable_adblocknoevalset, blurred, falsenowoif, /^/, 1
+fduknights.com	set, blockAdBlock, trueFunc
+fedex.com	set-local-storage-item, fdx_enable_new_detail_page, true
+feet9.com	acs, __ADX_URL_U
+fellowsfilm.com	acs, document.querySelector, XF
+femalefirst.co.uk	aopr, ppload
+fembed.*	aopr, __Yaopw, adcashMacrosaopr, mmnowoif
+femdomtb.com	nostif, innerText, 2000aopr, open
+femestella.com	rmnt, script, '"v4ac1eiZr0"'
+femina.ch	aopr, _sp_.mms.startMsg
+fernsehserien.de	aopr, googlefc
+festyy.com	set, globalThis, nullaopr, NREUM
+fetishburg.com	aopr, document.dispatchEvent
+fetishshrine.com	aopr, decodeURI
+ffmovies.*	acs, String.fromCharCode, break;nowoif
+fgcuathletics.com	set, blockAdBlock, trueFunc
+fidelity.com	aopw, tmx_profiling_started
+fightinghawks.com	set, blockAdBlock, trueFunc
+fightingillini.com	set, blockAdBlock, trueFunc
+file.magiclen.org	nano-stb, , ,0.02
+file4go.*	acs, document.getElementById, ad_blockset, time, 0
+filedown.*	nowoif
+filehorse.com	set, isAdBlockActive, false
+fileone.tv	nowoif
+files.cx	aopr, AaDetector
+files.im	acs, decodeURI, decodeURIComponentnano-stb, tick
+filesamba.*	aopr, _wm
+filescdn.com	nowoif
+filesharing.io	aopw, showMsgAb
+films5k.com	aopr, __Y
+filson.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+financialpost.com	acs, document.getElementsByTagName, .pubads
+finofilipino.org	set, caca, noopFunc
+firefaucet.win	nofabset, firefaucet, true
+firstasianpussy.com	aopr, popitaeld, popstate, noPop
+firstcoastnews.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+fisglobal.com	aopw, tmx_profiling_started
+fitforfun.de	set, window.__gv_org_tfa, undefined
+fitting-it-all-in.com	aopr, __eiPb
+fivemturk.com	aopr, adBlockDetected
+flashgirlgames.com	set, ads, true
+flashingjungle.com	aeld, /^(click|mousedown|mousemove|touchstart|touchend|touchmove)/, system.popunderaopr, document.dispatchEvent
+flashplayer.fullstacks.net	set, gadb, false
+floridagators.com	set, blockAdBlock, trueFunc
+fluentu.com	aopr, __eiPb
+fluvore.com	nowebrtc
+flyfrontier.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+focus.de	aopr, _sp_.mms.startMsgset, window.__gv_org_tfa, undefinedjson-prune, enabled, force_disabled
+footballstream.tv	acs, decodeURI, decodeURIComponent
+footwearnews.com	rmnt, script, '"v4ac1eiZr0"'
+fooxybabes.com	aopr, loadTool
+foreverconscious.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+foreversparkly.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+formula1.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+forqueen.cz	acs, WebSocket, event.data
+forum.release-apk.com	rpnt, script, /if \([a-z0-9]{10} === [a-z0-9]{10}/, if(true
+forums.hfboards.com	acs, document.createElement, admiral
+fotbolltransfers.com	aopr, adBlockDetected
+fotografareindigitale.com	acs, jQuery, ai_adb
+foumovies.*	aopw, decodeURIComponent
+fox11online.com	aost, admiral, .js?
+fox2now.com	aost, decodeURI, /(?=^(?!.*\.js))/
+fox43.com	acs, document.getElementsByTagName, .pubads
+fox61.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+foxbusiness.com	aeld, /load|error/, \,G=null)\,clearTimeout(K)\,!nostif, \,G=null)\,clearTimeout(K)\,!set-cookie-reload, admbenefits, 1
+foxnews.com	aeld, /load|error/, \,G=null)\,clearTimeout(K)\,!nostif, \,G=null)\,clearTimeout(K)\,!set-constant, admrlWpJsonP, emptyObjset-cookie-reload, admbenefits, 1
+foxseotools.com	nowoif, !?safelink_redirect=set, blurred, false
+foxsports.com.au	set, cxStartDetectionProcess, noopFunc
+fr.streamon-sport.ru	acs, document.createElement, onerror
+freeadultvideos.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+freebitcoin.win	aopr, adBlockDetectedset, CaptchmeState.adb, undefined
+freecardano.com	nowebrtc
+freeconvert.com	rmnt, script, '"v4ac1eiZr0"'
+freecoursesite.com	acs, eval, replacenostif, show
+freecoursesonline.*	aeld, load, nextFunction
+freecourseweb.com	nostif, brave_load_popup
+freegamescasual.com	nostif, adblock_popup, 500
+freegogpcgames.com	nowoifno-xhr-if, googlesyndicationnostif, show
+freemomstube.com	aopr, Aloader.servenoeval
+freenem.com	nowebrtc
+freeomovie.info	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+freep.com	acs, document.createElement, admiralset, adsEnabled, true
+freepdf-books.com	nano-sib, myTimer, 1500
+freepornstream.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+freepornvideo.sex	aopr, ExoLoader.serve
+freerealvideo.com	aopr, popitaeld, popstate, noPop
+freeserverhostingweb.club	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+freesoftpdfdownload.blogspot.com	acs, decodeURI, decodeURIComponentaeld, load, 2000
+freeviewmovies.com	aopw, encodeURIComponentset, isAdBlockActive, false
+freiepresse.de	set, UhasAB, false
+fresnobee.com	acs, document.createElement, admiral
+friars.com	set, blockAdBlock, trueFunc
+friscofighters.com	set, blockAdBlock, trueFunc
+frkn64modding.com	no-xhr-if, ad_
+frogsandsnailsandpuppydogtail.com	rmnt, script, '"v4ac1eiZr0"'
+frprn.com	nosiif, readyState
+fsm-media.com	rmnt, script, '"v4ac1eiZr0"'
+fstore.biz	acs, document.getElementById, undefinedset, blurred, falsenano-sib
+ft.com	aopr, _sp_._networkListenerData
+ftlauderdalebeachcam.com	nostif, innerHTML
+ftlauderdalewebcam.com	nostif, innerHTML
+ftopx.com	aopr, exoJsPop101aopr, ExoLoader.addZoneaopr, loadTool
+fuck-beeg.com	aopr, popitaeld, popstate, noPop
+fuck-xnxx.com	aopr, popitaeld, popstate, noPop
+fuckdy.com	aopr, Popunder
+fuckfuq.com	aopr, popitaeld, popstate, noPop
+fuckmonstercock.com	aopr, Aloader.servenoeval
+fuckundies.com	aopr, popitaeld, popstate, noPopacs, puShown, /doOpen|popundr/
+fullhdxxx.com	aeld, popstateaopr, ExoLoaderset, adv, trueaopr, btoanowoif
+fullvoyeur.com	aopw, adBlockDetected
+fullxxxmovies.me	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+fullxxxmovies.net	aopr, open
+fullywatchonline.com	acs, atob, decodeURIComponent
+funtasticlife.com	rmnt, script, '"v4ac1eiZr0"'
+funzen.net	nostif, mdpDeBlockernowoif
+fupa.net	set, jQuery.adblock, 1
+fuqer.com	aopr, ExoLoader.serveaopr, openpopads-dummy
+fuskator.com	aopr, ea.addnoeval
+fussball.news	aopr, adBlockDetected
+futbin.com	acs, document.getElementsByTagName, .pubads
+fwmadebycarli.com	rmnt, script, '"v4ac1eiZr0"'
+fxporn69.*	aeld, click, exopopset, adblock, noopFuncnostif, nextFunction, 2000
+gala.de	aopr, _sp_._networkListenerData
+gala.fr	aopr, _sp_._networkListenerDatanostif, checkPub, 6000acs, btoa, BOOTLOADER_LOADED
+gamcore.com	nowoifset, puShown, true
+game-kentang.blogspot.com	nano-sib
+gamearter.com	nano-sib,/SplashScreen|BannerAd/nano-stb,/SplashScreen|BannerAd/
+gamecocksonline.com	set, blockAdBlock, trueFunc
+gamecopyworld.*	acs, document.createElement, Tool
+gamefront.com	acs, $, AdBlocknano-stb, , 10000
+gamekult.com	aopr, SmartWallSDKnostif, displayCookieWallBanner
+gamelopte.com	nano-sib, yuidea-, *
+gamepur.com	aost, decodeURI, /(?=^(?!.*\.js))/
+gamer.com.tw	aopr, AntiAd.check
+gamerant.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+gamerjournalist.com	aost, decodeURI, /(?=^(?!.*\.js))/
+gamershit.altervista.org	nobab
+games.wkb.jp	set, gWkbAdVert, trueset, noblock, true
+games2rule.com	ra, target
+games4king.com	ra, target
+gameskinny.com	aost, decodeURI, /(?=^(?!.*\.js))/
+gamestorrents.*	aopr, LieDetector
+gametop.com	aost, document.getElementById, onLoadEvent
+gamezhero.com	set, ads, true
+ganool.*	aeld, /^(?:click|mousedown)$/, _0xnowebrtc
+gaypornhdfree.*	aeld, DOMContentLoaded, adsBlocked
+gaypornmasters.com	aost, String.prototype.charCodeAt, ai_
+gaypornwave.com	aost, String.prototype.charCodeAt, ai_aopr, ExoLoaderaopr, _pop
+gazetakrakowska.pl	aeld, , show
+gazetalubuska.pl	aeld, , show
+gazetawroclawska.pl	aeld, , show
+gazzetta.it	aeld, adblockActivated
+gbadamud.blogspot.com	acs, addEventListener, blocker
+gbatemp.net	acs, document.createElement, admiralset, admiral, noopFunc
+gculopes.com	set, blockAdBlock, trueFunc
+gdl.freegogpcgames.xyz	nano-sib, secondsLeft
+gdriveplayer.*	aopr, AaDetectornowoif, !gdrivedownload
+gdtot.*	acs, document.createElement, 'script'aopr, open
+ge-map-overlays.appspot.com	no-xhr-if, googlesyndicationnostif, adsbygoogle
+gearingcommander.com	nostif, /innerHTML|AdBlock/no-xhr-if, ads
+geizhals.de	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+gemfellowship.org	rmnt, script, TextDecoder
+generacionretro.net	aeld, load, 2000
+generalpornmovies.com	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+generate.plus	nostif, checkStopBlock
+gentlemansgazette.com	acs, btoa, BOOTLOADER_LOADED
+gentside.com	nostif, checkPub, 6000
+geo.de	set, foundation.adPlayer.bitmovin, {}
+geo.fr	nostif, checkPub, 6000aopw, $getWin
+georgiadogs.com	set, blockAdBlock, trueFunc
+germancarforum.com	rmnt, script, adsbygoogle
+gestyy.com	set, adsBlockerDetector, noopFuncset, globalThis, nullaopr, NREUM
+getdatgadget.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+getfreesmsnumber.com	acs, document.getElementById, undefined
+getintopc.com	nostif, /ai_adb|_0x/
+gfinityesports.com	rmnt, script, '"v4ac1eiZr0"'
+gfsvideos.com	aopr, document.dispatchEventnowoif
+giga.de	rpnt, script, /\"homad\"\,/aost, XMLHttpRequest.prototype.open, svonm.com
+gigaho.com	aopr, onload
+gioialive.it	nostif, rbm_block_active, 1000
+girlsgogames.co.uk	aopr, googletag
+girlshd.xxx	aopr, document.dispatchEvent
+giveawayoftheday.com	nosiif, _checkBait
+givemesport.com	rmnt, script, '"v4ac1eiZr0"'
+gk24.pl	aeld, , show
+gladiatorgarageworks.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+globaldjmix.com	aeld, /DOMContentLoaded|load/, y.readyState
+globalnews.ca	set, GNCA_Ad_Support, true
+globalrph.com	nostif, disableDeveloper
+globalssh.net	acs, addEventListener, nextFunction
+gloswielkopolski.pl	aeld, , show
+gmx.*	aeld, timeupdate
+gnomio.com	no-xhr-if, /doubleclick|googlesyndication/
+gnula.*	nowoifaeld, click, , elements, .post.movies
+go.bucketforms.com	acs, $, adblocker
+goafricaonline.com	aopr, goafricaSplashScreenAd
+goarmywestpoint.com	set, blockAdBlock, trueFunc
+gobadgers.ca	set, blockAdBlock, trueFunc
+gobearcats.com	set, blockAdBlock, trueFunc
+gobigtitsporn.com	aopr, Aloader.servenoeval
+gobison.com	set, blockAdBlock, trueFunc
+goblackbears.com	set, blockAdBlock, trueFunc
+goblueraiders.com	set, blockAdBlock, trueFunc
+gobobcats.com	set, blockAdBlock, trueFunc
+gocards.com	set, blockAdBlock, trueFunc
+gocreighton.com	set, blockAdBlock, trueFunc
+gocurrycracker.com	aopr, encodeURIComponent
+godeacs.com	set, blockAdBlock, trueFunc
+godmods.com	aopw, mdp_deblocker
+godrakebulldog.com	set, blockAdBlock, trueFunc
+godrakebulldogs.com	set, blockAdBlock, trueFunc
+godrakebulldogs.net	set, blockAdBlock, trueFunc
+godtube.com	aopr, googletag
+goducks.com	set, blockAdBlock, trueFunc
+goeags.com	set, blockAdBlock, trueFunc
+goetbutigers.com	set, blockAdBlock, trueFunc
+goexplorers.com	set, blockAdBlock, trueFunc
+gofetishsex.com	aopr, Aloader.servenoeval
+gofrogs.com	set, blockAdBlock, trueFunc
+gogoanime.*	acs, atob, decodeURIComponentnowoifset, console.clear, undefinedset, check_adblock, trueacs, document.createElement, l.parentNode.insertBefore(s
+gogoanimes.*	aopr, LieDetectornowoif
+gogoanimetv.*	aopr, AaDetectornosiif, _0xnowoif
+gogriffs.com	set, blockAdBlock, trueFunc
+gogriz.com	set, blockAdBlock, trueFunc
+goheels.com	set, blockAdBlock, trueFunc
+gohuskies.com	set, blockAdBlock, trueFunc
+goislander.com	set, blockAdBlock, trueFunc
+goislanders.com	set, blockAdBlock, trueFunc
+gojacks.com	set, blockAdBlock, trueFunc
+gol24.pl	aeld, , show
+golancers.ca	set, blockAdBlock, trueFunc
+goldderby.com	acs, document.getElementsByTagName, .pubadsaopw, _sp_
+golderotica.com	aopr, popitaeld, popstate, noPop
+golem.de	acs, showAdsnostif, adBlockerDetectednostif, showno-xhr-if, damoh
+golfchannel.com	set, adBlockEnabled, false
+golfdigest.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubads
+golightsgo.com	set, blockAdBlock, trueFunc
+golobos.com	set, blockAdBlock, trueFunc
+goltelevision.com	set, adblock, false
+gomacsports.com	set, blockAdBlock, trueFunc
+gomarquette.com	set, blockAdBlock, trueFunc
+gomcpanthers.com	set, blockAdBlock, trueFunc
+gometrostate.com	set, blockAdBlock, trueFunc
+gomovies.*	nowoifset, check_adblock, trueaopr, mm
+gomoviesc.*	nowoif
+gomoviesfree.*	aopr, glxopen
+gonzoporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+goodnewsnetwork.org	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+googlvideo.com	aopr, mmnowoif
+gopack.com	set, blockAdBlock, trueFunc
+gophersports.com	set, blockAdBlock, trueFunc
+goprincetontigers.com	set, blockAdBlock, trueFunc
+gopsusports.com	set, blockAdBlock, trueFunc
+goracers.com	set, blockAdBlock, trueFunc
+gosexpod.com	aeld, click, my_inter_listenaopr, document.dispatchEventrmnt, script, myreadCookie
+goshockers.com	set, blockAdBlock, trueFunc
+gostanford.com	set, blockAdBlock, trueFunc
+gostream.*	set, check_adblock, true
+goterriers.com	set, blockAdBlock, trueFunc
+gotgayporn.com	aopr, decodeURI
+gothunderbirds.ca	set, blockAdBlock, trueFunc
+gotigersgo.com	set, blockAdBlock, trueFunc
+goto.com.np	aopr, opennano-sib, timeLeft
+gotporn.com	aeld, , openaopr, ExoLoader
+gottanut.com	aopr, document.dispatchEvent
+gousfbulls.com	set, blockAdBlock, trueFunc
+goutsa.com	set, blockAdBlock, trueFunc
+govandals.com	set, blockAdBlock, trueFunc
+gowyo.com	set, blockAdBlock, trueFunc
+goxavier.com	set, blockAdBlock, trueFunc
+gozags.com	set, blockAdBlock, trueFunc
+gozips.com	set, blockAdBlock, trueFunc
+gp24.pl	aeld, , show
+gra.pl	aeld, , show
+grabify.link	acs, document.createElement, admiral
+grabpussy.com	aopr, AaDetector
+grannysex.name	aopr, document.dispatchEvent
+grantorrent.*	aopr, getUrlParameteracs, onload, btoaaopr, LieDetectornano-stbaopw, Fingerprint2acs, decodeURI, decodeURIComponent
+grantorrent1.*	aopr, getUrlParameteraopw, Fingerprint2acs, decodeURI, decodeURIComponent
+grantorrents.*	nano-stb
+greenarrowtv.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+grid.id	acs, Math, '\x
+griffinathletics.com	set, blockAdBlock, trueFunc
+grubstreet.com	aopr, stop
+gs24.pl	aeld, , show
+gseagles.com	set, blockAdBlock, trueFunc
+gsmturkey.net	aeld, load, nextFunction
+gsurl.*	aeld, mousedown, preventDefault
+gtaall.com	nowebrtcaopr, Notification
+guardian-series.co.uk	aopw, _sp_
+gudangfirmwere.com	acs, addEventListener, AdBlocker
+guhoyas.com	set, blockAdBlock, trueFunc
+guidetnt.com	set, isAdBlockActive, false
+guitarnick.com	acs, document.getElementById, banner
+gulf-up.com	aopr, AaDetector
+gulflive.com	acs, document.getElementsByTagName, .pubadsrmnt, script, '"v4ac1eiZr0"'
+gutekueche.at	set, gkAdsWerbung, true
+gwusports.com	set, blockAdBlock, trueFunc
+haaretz.co.il	aeld, load, hblockedacs, $, AdBlockUtilset, showAds, true
+haaretz.com	aeld, load, hblockedacs, $, AdBlockUtilset, showAds, trueno-fetch-if, googlesyndication
+hackedonlinegames.com	nostif, _0x
+hackingwithreact.com	set, areAdsDisplayed, true
+hackstore.me	acs, spr
+hagalil.com	aopw, adBlockDetected
+hailstate.com	set, blockAdBlock, trueFunc
+hamptonpirates.com	set, blockAdBlock, trueFunc
+hancinema.net	acs, document.createElement, admiral
+handelsblatt.com	no-xhr-if, request=adb
+hanimesubth.com	aeld, load, nextFunction
+happi.com	acs, $, #pageWrapper
+harborfreight.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+hard-tubesex.com	aopr, Aloader.servenoeval
+hardcoreluv.com	acs, document.querySelectorAll, popMagic
+hausbau-forum.de	no-xhr-if, adsbygoogleset, detectAdblock, noopFuncrmnt, script, Adblock
+hawaiiathletics.com	set, blockAdBlock, trueFunc
+hawtcelebs.com	aopw, close_screen
+haxmaps.com	acs, ab1, ab2
+hbculifestyle.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+hbrfrance.fr	nostif, checkPub, 6000
+hd-analporn.com	aopr, Aloader.servenoeval
+hd-tch.com	acs, addEventListener, nextFunction
+hdbraze.com	acs, Math.floor, hilltop
+hdeuropix.*	aopr, AaDetectoraopr, LieDetectorpopads-dummy
+hdfriday.*	aopr, open
+hdfull.*	acs, document.createElement, l.parentNode.insertBefore(saeld, mousedown, !!{});nano-stb
+hdmotori.it	nostif, CANG, 3000
+hdporn.net	aopr, exoOptsaopr, doOpen
+hdpornt.com	aopr, ExoLoaderaopw, __NA
+hdtube.porn	acs, document.write, iframeaopr, ExoLoader
+hdvid.*	aopw, atOptionsaost, String.fromCharCode, stackDepth:3aopw, Fingerprint2aopw, smrtSBnowebrtc
+hdvintagetube.com	aopr, popitaeld, popstate, noPop
+headlinepolitics.com	aopw, _sp_
+healbot.dpm15.net	aopw, adBlockDetected
+healthsafe-id.com	aopw, tmx_profiling_started
+heatworld.com	aopr, _sp_._networkListenerData
+hegreartnudes.com	acs, loadTool, popping
+helloflo.com	rmnt, script, '"v4ac1eiZr0"'
+hemmings.com	acs, document.createElement, admiral
+hentai-vl.blogspot.com	aeld, load, 2000
+hentaigo.com	aopr, loadToolaopr, r3H4
+hentaipornpics.net	acs, $, zendplaceaeld, mouseover, event.triggered
+hentaipulse.com	acs, ExoLoader
+hentaisd.*	aopr, LieDetector
+hentaisexfilms.com	aopr, popitaeld, popstate, noPop
+hentaisexuality.com	aopr, popitaeld, popstate, noPop
+heraldscotland.com	aopw, _sp_
+heresyoursavings.com	aopr, __eiPb
+hexupload.net	aopw, Fingerprint2acs, document.createElement, rAb
+heysigmund.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+hideout.*	acs, stop, adblock
+hl-live.de	nostif, nextFunction
+hmc-id.blogspot.com	nostif, AdBlock
+hodgepodgehippie.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+hokiesports.com	set, blockAdBlock, trueFunc
+holavid.com	aopw, decodeURIComponent
+hollywoodreporter.com	acs, document.getElementsByTagName, .pubads
+home-made-videos.com	aopr, document.dispatchEventset, dclm_ajax_var.disclaimer_redirect_url, ''
+home-xxx-videos.com	aopr, document.dispatchEvent
+homebooster.de	acs, document.getElementById, blocker_div
+homedepot.com	aopw, tmx_profiling_started
+homeglowdesign.com	rmnt, script, '"v4ac1eiZr0"'
+homeschoolgiveaways.com	acs, btoa, BOOTLOADER_LOADED
+homestratosphere.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+honeygirlsworld.com	rmnt, script, '"v4ac1eiZr0"'
+hopwtr.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+hostingunlock.com	acs, $, show
+hot-teens-movies.mobi	aopr, popitaeld, popstate, noPop
+hotbabes.tv	aopr, loadToolaopr, _wm
+hotbabeswanted.com	aopr, ExoLoader.addZone
+hotbeautyhealth.com	acs, btoa, BOOTLOADER_LOADED
+hotcars.com	rmnt, script, '"v4ac1eiZr0"'
+hotcopper.com.au	acs, $, blockAds
+hotdreamsxxx.com	aopw, phtData
+hotgameplus.com	aopw, downloadJSAtOnload
+hotjapaneseshows.com	aopr, popitaeld, popstate, noPop
+hotovs.com	set, page_params.holiday_promo, true
+hotpornfile.org	aopw, getIfcaeld, getexoloadernostif, _0xset, adblockcheck, falsenowoif, !bergblock, 10
+hotpress.info	nostif, nextFunction, 2000
+hotscope.tv	nowoif
+hotstunners.com	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+hotxxxjapanese.com	aopr, popitaeld, popstate, noPop
+hotxxxpussy.com	aopr, popitaeld, popstate, noPop
+houstonpress.com	set, VMG.Components.Adblock, false
+howtogeek.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+hqtv.biz	set, google_tag_data, noopFunc
+htmlgames.com	no-fetch-if, openx
+https-xhamster.com	acs, fetch, _0x, /^data:/aopw, ai_front
+hubison.com	set, blockAdBlock, trueFunc
+hubzter.com	aopr, adsanity_ad_block_vars
+huffingtonpost.co.uk	aopw, _sp_
+huffingtonpost.com	aopw, _sp_
+huim.com	aopr, isAdEnabled
+hulkshare.com	nosiif, adblockerModal, 1000
+huskers.com	set, blockAdBlock, trueFunc
+hwreload.it	acs, $, show
+hydrax.*	aeld, , _0x
+hyperdebrid.*	acs, decodeURI, atob
+ibanking-services.com	aopw, tmx_profiling_started
+ibcomputing.com	nostif, Adblocker, 10000
+icdrama.*	set, adblock, 1
+icgaels.com	set, blockAdBlock, trueFunc
+icutlink.com	aopr, openset, blurred, falsenano-sib, timeset, sec, 0
+icy-veins.com	aopr, adbackDebug
+idedroidsafelink.*	aeld, load, onload
+idlelivelink.*	nano-sib
+iframejav.*	nowoifaopr, __Y
+igg-games.com	acs, addEventListener, document.createElementaopw, btoara, srcdoc, iframe
+igram.*	nano-sib
+igualdad.iaa.csic.es	acs, String.prototype.toLowerCase, Contract
+ihow.info	nostif, getComputedStyle, 250
+ihub.live	aopr, encodeURIComponent
+iir.ai	acs, Math, XMLHttpRequestaeld, load, .appendChildaopr, app_vars.force_disable_adblockaopr, openaopw, Fingerprint2set, blurred, false
+iiv.pl	nano-sib
+ijr.com	acs, document.createElement, admiral
+ikaza.net	aopr, showAds
+illicoporno.com	set, is_adblocked, false
+imagehaha.com	aeld, , checkTargetnowoif
+imagenpic.com	aeld, , checkTarget
+imageshimage.com	aeld, , checkTarget
+imagetwist.com	acs, document.getElementsByTagName, "script"aeld, , checkTarget
+imageweb.ws	nowoif
+imgadult.com	aopr, ExoLoaderaopr, loadToolaopw, cticodesaopw, imgadbpopsacs, document.getElementById, document.writenano-stb, redirect, 4000
+imgclick.net	aopw, Fingerprint2noeval
+imgcloud.pw	popads-dummy
+imgdawgknuttz.com	aopw, atOptionsacs, document.createElement, l.parentNode.insertBefore(saost, atob, inlineScriptaopr, Pub2a
+imgdew.*	aopr, CustomEventaopr, exoJsPop101aopr, ExoLoader.addZoneaopw, Fingerprint2nowoif
+imgmaze.*	aopr, exoJsPop101aopr, ExoLoader.addZoneaopr, popjs.initaopw, Fingerprint2nowoif
+imgoutlet.*	aopr, CustomEventaopr, exoJsPop101aopw, Fingerprint2nowoif
+imgprime.com	aopr, document.createElementra, href|target, a[href="https://imgprime.com/view.php"][target="_blank"], complete
+imgrock.*	nowoifaopr, CustomEventaopr, popjs.initaopw, Fingerprint2nano-stb, /.?/, 4000popads-dummypopads.net
+imgsen.*	aopr, CustomEvent
+imgshots.com	popads.net
+imgsto.*	aopr, CustomEvent
+imgtaxi.com	aopr, ExoLoaderaopr, loadToolaopw, cticodesaopw, imgadbpopsacs, document.getElementById, document.writenano-stb, redirect, 4000
+imgtorrnt.in	aopr, ExoLoader.serveaopr, document.dispatchEventaeld, , _0x
+imgtown.*	aopr, CustomEventaopr, exoJsPop101aopr, ExoLoader.addZoneaopr, popjs.initaopw, Fingerprint2nowoifacs, addEventListener, -0x
+imgview.*	aopr, CustomEventaopr, exoJsPop101aopr, ExoLoader.addZoneaopw, Fingerprint2nowoif
+imgviu.*	nowoifacs, addEventListener, -0x
+imgwallet.com	acs, jQuery, TestAdBlockaopr, ExoLoaderaopr, loadToolaopw, cticodesaopw, imgadbpopsacs, document.getElementById, document.writenano-stb, redirect, 4000
+imx.to	aopr, ExoLoader.serve
+indesignskills.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+indi-share.com	nano-stb, secondsnano-sib, clearInterval
+indianpornvideo.online	aopr, popitaeld, popstate, noPop
+indiewire.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"data-adm-url"'aopw, _sp_
+informazionefiscale.it	acs, document.createElement, admiral
+informer.com	aopr, adblock_added
+ingbank.pl	aopw, tmx_profiling_started
+inhabitat.com	aopr, registerSlideshowAd
+inkapelis.*	acs, setTimeout, aadblockaopr, AaDetectoraopw, smrtSBaopw, smrtSPaopw, Fingerprint2acs, decodeURI, decodeURIComponent
+inkworldmagazine.com	acs, $, #pageWrapper
+inquirer.net	acs, document.createElement, admiral
+insidekstatesports.com	set, blockAdBlock, trueFunc
+insidekstatesports.info	set, blockAdBlock, trueFunc
+insidekstatesports.net	set, blockAdBlock, trueFunc
+insidekstatesports.org	set, blockAdBlock, trueFunc
+insidemarketing.it	aopr, adblock
+insider-gaming.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+insidermonkey.com	acs, Math, '0x
+insurancejournal.com	rmnt, script, '"v4ac1eiZr0"'
+insuredhome.org	set, page_params.holiday_promo, true
+interfans.org	acs, $, AdBlocknobab
+interracial.com	nowoif
+interssh.com	aeld, load, 2000
+interviewgig.com	aeld, load, onload
+intuit.com	aopw, tmx_profiling_started
+investmentwatchblog.com	acs, Math, '0xaopw, ABD
+iowaconference.com	set, blockAdBlock, trueFunc
+iphoneincanada.ca	acs, document.createElement, __apNoHold
+iporntv.net	acs, document.createElement, pop
+iptvbin.com	aost, String.prototype.charCodeAt, ai_
+iptvspor.com	aopr, adBlockDetected
+irresistiblepets.net	aopr, __eiPb
+ispunlock.*	aopr, pace
+italianoxxx.com	aopr, document.dispatchEvent
+itechfever.com	nobab
+itpro.co.uk	aopr, _sp_._networkListenerData
+iuhoosiers.com	set, blockAdBlock, trueFunc
+iwcp.co.uk	aopw, _sp_
+izzylaif.com	acs, jQuery, undefined
+j.gs	aopw, Fingerprint2
+jacquieetmichel.net	set, is_adblocked, falsermnt, script, popUnderUrlra, data-popunder-url
+jacquieetmichelelite.com	acs, $, show
+jaiefra.com	aopr, adBlockDetected
+japanesefuck.com	aopr, ExoLoader.serve
+japanesexxxporn.com	aopr, popitaeld, popstate, noPop
+japanfuck.*	aopr, popitaeld, popstate, noPop
+japanporn.*	aopr, popitaeld, popstate, noPop
+japansex.me	aopr, popitaeld, popstate, noPop
+japansporno.com	aopr, popitaeld, popstate, noPop
+japanxxx.asia	aopr, popitaeld, popstate, noPop
+japgay.com	set, AlobaidiDetectAdBlock, true
+jasminemaria.com	rmnt, script, '"v4ac1eiZr0"'
+javaguides.net	aeld, load, onload
+javcl.com	nostif, 0xnosiif, 0x
+javnew.net	acs, document.querySelectorAll, adConfig
+javtiful.com	rmnt, script, /adb/iacs, document.addEventListener, adsBlockedacs, String.fromCharCode, 'shift'acs, addEventListener, -0xaopr, decodeURI
+javwide.*	aopr, AaDetector
+jdsports.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+jellynote.com	nostif, byepopup, 5000
+jennylist.xyz	aopr, loadTool
+jeshoots.com	set, google_jobrunner, true
+jizzbunker.com	rpnt, script, /\$.*embed.*.appendTo.*;/, , condition, appendToaopw, spotaopr, XMLHttpRequestaopr, Notification
+jkanime.*	nowoif
+jnovels.com	aopw, KillAdBlock
+join2babes.com	aopr, AaDetector
+joinusonline.net	acs, WebSocket, event.data
+jollibee.com.vn	acs, WebSocket, event.data
+jotapov.com	acs, jQuery, adblocker
+joyn.at	no-fetch-if, zomap.de
+joyn.ch	no-fetch-if, zomap.de
+joyn.de	no-fetch-if, zomap.de
+jsugamecocksports.com	set, blockAdBlock, trueFunc
+juba-get.com	aopr, detectAdBlock
+juegoviejo.com	nano-stb
+julieseatsandtreats.com	aopr, __eiPb
+jumboporn.xyz	aopr, loadTool
+jumpmanclubbrasil.com.br	acs, addEventListener, nextFunction
+juneauharborwebcam.com	nostif, innerHTML
+justjared.com	aopr, __eiPb
+k-stateathletics.com	set, blockAdBlock, trueFunc
+k-statefootball.net	set, blockAdBlock, trueFunc
+k-statefootball.org	set, blockAdBlock, trueFunc
+k-statesports.com	set, blockAdBlock, trueFunc
+k-statesports.net	set, blockAdBlock, trueFunc
+k-statesports.org	set, blockAdBlock, trueFunc
+k-statewomenshoops.com	set, blockAdBlock, trueFunc
+k-statewomenshoops.net	set, blockAdBlock, trueFunc
+k-statewomenshoops.org	set, blockAdBlock, trueFunc
+k511.me	acs, document.getElementById, undefined
+karanapk.com	set, google_jobrunner, true
+kare11.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+katiescucina.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+kcentv.com	acs, document.getElementsByTagName, .pubads
+keepvid.*	nowoif
+keezmovies.surf	aopr, popitaeld, popstate, noPop
+kemono.cr	set-local-storage-item, plausible_ignore, true
+kens5.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+kentstatesports.com	set, blockAdBlock, trueFunc
+keralatelecom.info	nostif, adb
+ketoconnect.net	acs, btoa, BOOTLOADER_LOADED
+ketubanjiwa.com	nostif, blockUI, 2000
+keysbrasil.blogspot.com	nostif, nextFunction, 2000
+keywestharborwebcam.com	nostif, innerHTML
+kfrfansub.com	set, adblockEnabled, false
+kgw.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+khou.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+kicaunews.com	aopw, adBlockDetected
+kicker.de	json-prune, enabled, force_disabled
+kiiitv.com	acs, document.getElementsByTagName, .pubads
+king-pes.*	aeld, load, onload
+king5.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+kingofdown.com	aeld, load, onload
+kinkyporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+kino-zeit.de	acs, getCookie
+kino.de	rpnt, script, /\"homad\"\,/
+kinoger.*	aopr, __Ynowoif
+kinoger.re	aeld, click, _blank
+kinoger.ru	aopr, my_pop
+kinoger.to	nowebrtc
+kinox.*	aopr, decodeURI
+kinoz.*	nowebrtcaopr, AaDetectoraopr, decodeURI
+kion546.com	rmnt, script, '"v4ac1eiZr0"'
+kiss-anime.*	nowebrtc
+kissmaturestube.com	aopr, Aloader.servenoeval
+kisstvshow.*	acs, $, #divDownload
+kitapsan.com.tr	acs, WebSocket, event.data
+kittycatcam.com	nostif, innerHTML
+kjanime.net	nostif, CekAab, 0
+kkrt.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+klartext-ne.de	acs, document.addEventListener, google_ad_client
+knowyourmeme.com	acs, document.createElement, admiral
+knowyourphrase.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+kolyoom.com	nobabset, adsbygoogle, null
+komikcast.*	aeld, load, onloadaopr, open
+komonews.com	acs, document.getElementsByTagName, .pubads
+kompas.com	acs, setTimeout, iframeTestTimeMS
+kompasiana.com	aopr, initAdserver
+konten.co.id	nostif, overlay, 2000
+kordramass.com	acs, document.onclick, popunder
+kpopjjang.com	aopr, decodeURIComponentaopr, Base64
+krem.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubads
+ksdk.com	aost, decodeURI, /(?=^(?!.*\.js))/
+kshowsubindo.org	acs, document.onclick, popunder
+kstateathletics.com	set, blockAdBlock, trueFunc
+kstatefootball.net	set, blockAdBlock, trueFunc
+kstatefootball.org	set, blockAdBlock, trueFunc
+kstatesports.com	set, blockAdBlock, trueFunc
+kstatewomenshoops.com	set, blockAdBlock, trueFunc
+kstatewomenshoops.net	set, blockAdBlock, trueFunc
+kstatewomenshoops.org	set, blockAdBlock, trueFunc
+kstreaming.*	aopw, Fingerprint2nowebrtc
+ksuathletics.com	set, blockAdBlock, trueFunc
+ksuowls.com	set, blockAdBlock, trueFunc
+ksusports.com	set, blockAdBlock, trueFunc
+ktmx.pro	aeld, load, 2000
+ktvb.com	acs, document.getElementsByTagName, .pubads
+kueez.com	aopw, tmx_profiling_started
+kurazone.net	aopr, AaDetector
+kurierlubelski.pl	aeld, , show
+kutubistan.blogspot.com	acs, addEventListener, blocker
+kvue.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+l23movies.*	acs, JSON.parse, atob
+labelandnarrowweb.com	acs, $, #pageWrapper
+lacuevadeguns.com	aost, onload, inlineScript
+ladepeche.fr	aopr, localStorage
+laksa19.github.io	aost, console.log, /blob|injectedScript/set, ASSetCookieAds, nullnostif, 0x
+lampungway.com	aopw, adBlockDetected
+lancashiretelegraph.co.uk	aopw, _sp_
+lanjutkeun.*	aeld, load, 2000
+laopinioncoruna.es	set, pr_okvalida, true
+laopiniondemalaga.es	set, pr_okvalida, true
+laopiniondemurcia.es	set, pr_okvalida, true
+laopiniondezamora.es	set, pr_okvalida, true
+lapresse.ca	set, noBlocker, trueaopw, _sp_
+laprovincia.es	set, pr_okvalida, true
+latribunadelpaisvasco.com	aopw, adBlockDetectednoeval
+lavoixdux.com	set, is_adblocked, false
+lavozdegalicia.es	aeld, load, adb
+lebensmittelpraxis.de	nostif, nextFunction, 2000
+lecourrier-du-soir.com	nosiif, iframe
+lecturisiarome.ro	aopr, __eiPb
+ledauphine.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+leechall.*	nano-sib
+leechall.com	acs, document.createElement, l.parentNode.insertBefore(s
+leechpremium.link	set, blurred, falseno-fetch-if, adsbygoogle
+legendas.dev	refresh-defuser
+legia.net	nostif, timeoutChecker
+legionpeliculas.org	nano-sib, , ,0.02set, t, 0
+legionprogramas.org	aopw, smrtSBaopw, smrtSPnano-sib, , ,0.02set, t, 0
+lehighsports.com	set, blockAdBlock, trueFunc
+lehighvalleylive.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'
+lehighvalleylivecom	aost, decodeURI, /(?=^(?!.*\.js))/
+lejdd.fr	aopr, SmartWallSDK
+lemonsqueezyhome.com	aopr, __eiPb
+lenkino.*	nostif, innerText, 2000
+lenscrafters.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+leprogres.fr	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+lesbianfantasyxxx.com	aopr, Aloader.servenoeval
+lesoir.be	nostif, adb
+letmejerk.com	aopr, ExoLoaderaeld, , _0x
+letmejerk3.com	aopr, ExoLoaderaeld, , _0x
+letmewatchthis.*	nowebrtc
+letras.mus.br	nostif, r(), 0
+letribunaldunet.fr	nostif, adb, 0
+letsworkremotely.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+lettyskitchen.com	rmnt, script, '"v4ac1eiZr0"'
+levante-emv.com	set, pr_okvalida, true
+lfpress.com	acs, document.getElementsByTagName, .pubads
+lg-firmwares.com	nano-sib
+lgbtqnation.com	aost, decodeURI, /(?=^(?!.*\.js))/
+libramemoria.com	aopr, __eiPb
+life360.com	aopw, tmx_profiling_started
+lifeinleggings.com	rmnt, script, '"v4ac1eiZr0"'
+ligainsider.de	acs, $, MutationObserveraopr, LIDetectorrmnt, script, ProbeError
+limetorrents.*	aopr, LieDetectoraeld, , _0xaeld, load, onloadacs, Object.assign, popunderacs, Math, XMLHttpRequestnowoif
+lin-ks.*	nano-sib
+linclik.com	set, blurred, false
+line-stickers.com	aopw, adBlockDetected
+line25.com	aopr, decodeURI
+lingeriefuckvideo.com	aopr, popitaeld, popstate, noPop
+link-to.net	aeld, load, nextFunctionnano-sib
+link.3dmili.com	set, blurred, false
+link.tl	aopr, _0xbeb9nano-sib, , 1800
+link.turkdown.com	set, blurred, false
+linkconfig.com	nano-sib
+linkfinal.com	set, blurred, false
+linkjust.com	set, blurred, false
+linkrex.net	aopr, openaopw, __htapopset, blurred, false
+links-url.*	aeld, load, onload
+linkshorts.*	aopr, openset, blurred, false
+linkshub.*	nowoif
+linkspaid.com	set, jQuery.adblock, falsenostif, (), 1000
+linx.cc	set, blurred, false
+lippycorn.com	acs, document.createElement, __esModule
+lirik3satu.blogspot.com	aeld, load, 2000
+live-tv-channels.org	aopr, adBlockDetectednostif, adBlocked
+liveandletsfly.com	rmnt, script, '"v4ac1eiZr0"'
+liveanimalporn.zooo.club	aopr, popitaeld, popstate, noPop
+livesport.ws	aopr, MessageChannel
+liveuamap.com	set, noAdBlock, true
+livewithkellyandmark.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+livingathome.de	aopr, _sp_._networkListenerData
+livingstondaily.com	aopr, _sp_
+lizs-early-learning-spot.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+lizzieinlace.com	rmnt, script, '"v4ac1eiZr0"'
+lkc21.net	aopr, AaDetectornowoif
+lne.es	nostif, ipod
+lnk.news	aopr, popAdsClickCountnano-sib, , , 0nostif, redirectPage
+lnk2.cc	aeld, , '\'nano-stb
+localmemphis.com	acs, document.getElementsByTagName, .pubads
+localnews8.com	rmnt, script, '"v4ac1eiZr0"'
+lolhentai.net	nowoifaopr, loadTool
+lonestarconference.org	set, blockAdBlock, trueFunc
+lonestarlive.com	rmnt, script, '"v4ac1eiZr0"'
+longbeachstate.com	set, blockAdBlock, trueFunc
+longfiles.com	aopw, adcashMacros
+longhall.consulting	rmnt, script, /document\.currentScript\.remove|0x0/
+lookmovie.*	aopr, adBlockDetectedaopr, mm
+lopers.com	set, blockAdBlock, trueFunc
+loptelink.com	set, blurred, false
+lordpremium.*	aeld, load, nextFunction
+losporn.org	aopr, ExoLoader.servenowoif
+lovegrowswild.com	aopr, __eiPb
+loveroms.*	acs, decodeURI, decodeURIComponent
+lowellsun.com	nostif, , 1
+loyolaramblers.com	set, blockAdBlock, trueFunc
+lrtrojans.com	set, blockAdBlock, trueFunc
+lsusports.net	set, blockAdBlock, trueFunc
+ludigames.com	nostif, ads
+lundracing.com	trusted-replace-argument, String.prototype.includes, 0, undefined, condition, /^checkout$/
+lurdchinexgist.blogspot.com	aeld, load, 2000
+luscious.net	aopr, console.clearnowoifno-fetch-if, url:!luscious.netset, Object.prototype.adblock_detected, false
+lusthero.com	nostif, (), 50
+lustylist.com	aopr, document.dispatchEvent
+luxuretv.com	acs, $, ltvModalset, luxuretv.config, ''aopr, popns
+luzernerzeitung.ch	nostif, adblock, 5
+lycoathletics.com	set, blockAdBlock, trueFunc
+lycomingathletics.com	set, blockAdBlock, trueFunc
+lyricsongation.com	nobab
+m.kuku.lu	acs, setTimeout, bait.css
+m.timesofindia.com	nostif, adb
+m.viptube.com	aopw, mobilePop
+m.youtube.com	set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune, playerResponse.adPlacements playerResponse.playerAds playerResponse.adSlots adPlacements playerAds adSlots importantjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAdjson-edit-fetch-response, ..itemSectionRenderer.contents.*[?.adSlotRenderer], propsToMatch, /get_watch
+m4maths.com	aopr, alert
+m4ufree.*	nostif, debuggernowebrtcaopr, mm
+m5g.it	aopw, adBlockDetected
+ma-x.org	aeld, load, adb
+mac2sell.net	no-fetch-if, method:HEAD
+macombdaily.com	set, CnnXt.Event.fire, noopFunc
+macrotrends.net	acs, RegExp, '0xaopw, ABD
+macrumors.com	aopr, adthrive
+macserial.com	aopw, Fingerprint2
+macwelt.de	aost, decodeURI, /(?=^(?!.*\.js))/aeld, load, autoRecov
+mad4wheels.com	nostif, adsbygoogleaopw, adblock
+madchensex.com	aopr, ExoLoader
+madeeveryday.com	rmnt, script, '"v4ac1eiZr0"'
+madewell.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falsecookie-remover, dns_cookie
+magesypro.pro	acs, document.createElement, admiral
+magicseaweed.com	aopr, __eiPb
+mahobeachcam.com	nostif, innerHTML
+maidenhead-advertiser.co.uk	rmnt, script, '"v4ac1eiZr0"'
+mail.yahoo.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+mainbabes.com	aopr, ExoLoader.addZoneaopr, loadTool
+majalahpendidikan.com	aopr, adBlockDetected
+makeuseof.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+mallorcazeitung.es	set, pr_okvalida, true
+mamadu.pl	nostif, , 1
+mangacanblog.com	aeld, load, nextFunction
+mangafreak.me	nowoifacs, setTimeout, document.querySelector
+mangahere.onl	aopr, AdservingModuleaopr, loadRunative
+mangalist.org	nosiif, 0x
+mangamanga.*	aeld, keydown
+mangasail.*	set, adblock, 1
+mangoporn.co	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+mangoporn.net	acs, puShown, /doOpen|popundr/aopr, document.dispatchEventaopw, pURLnowoif
+mangovideo.*	acs, document.createElement, 'script'set, flashvars.popunder_url, ''
+maniac.de	aopr, td_ad_background_click_link
+manpeace.org	aopr, document.write
+maraudersports.com	set, blockAdBlock, trueFunc
+marca.com	aopr, adUnits
+mardomreport.net	rmnt, script, '"v4ac1eiZr0"'
+marie-claire.es	set, ads, true
+marketbeat.com	aeld, mouseleave, NativeDisplayAdID
+marketmovers.it	aeld, load, 2000
+marmiton.org	aopw, _sp_
+mascac.org	set, blockAdBlock, trueFunc
+masslive.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/aopr, _sp_._networkListenerData
+masteranime.tv	set, check_adblock, true
+masterplayer.xyz	aeld, click, popundr
+mauiinvitational.com	set, blockAdBlock, trueFunc
+mavanimes.co	aopr, AaDetector
+mavplay.*	aopr, jwplayer.utils.Timeraopr, __Yaopw, adcashMacrosaopr, mmnowoif
+maxcheaters.com	nostif, adblock
+maxisciences.com	aopr, _sp_._networkListenerData
+mazdausa.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+mazpic.*	nowoifacs, addEventListener, -0x
+mbna.ca	aopw, tmx_profiling_started
+mcfucker.com	aopw, t4PP
+me-encantas.com	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+measuringflower.com	aopr, __eiPb
+mebelinovdom.com	acs, WebSocket, event.data
+mediafire.com	aeld, load, PopSettings
+mediapason.it	set, jQuery.adblock, false
+medihelp.life	aopw, ai_adb_overlay
+mega-debrid.eu	set, Advertisement, 1
+mega-dvdrip.*	aeld, DOMContentLoaded, shortener
+mega-hentai2.blogspot.com	aopr, adBlockDetected
+mega-mkv.com	aeld, DOMContentLoaded, adlinkflyaeld, DOMContentLoaded, shortener
+mega-p2p.net	aopr, open
+mega1080p.*	aeld, DOMContentLoaded, btoa
+mega4up.*	ra, onclick, [onclick^="window.open"]nowoif
+megafile.io	nosiif, (), 5000
+megagames.com	acs, jQuery, fuckAdBlock
+megalink.*	aopr, app_vars.force_disable_adblockset, blurred, falseaeld, click, popunder
+megalinks.info	aeld, DOMContentLoaded, adlinkfly
+megapastes.com	aeld, DOMContentLoaded, adlinkfly
+megapornfreehd.com	aopr, V4ss
+megatube.xxx	aopr, BetterJsPop
+megavideo.*	nowoif
+mejortorrent.*	nowebrtc
+mejortorrento.*	nowebrtc
+mejortorrents.*	nowebrtc
+mejortorrents1.*	nowebrtc
+mejortorrentt.*	nowebrtc
+mel.fm	nofab
+melangery.com	rmnt, script, '"v4ac1eiZr0"'
+mensjournal.com	json-edit, ..props.children.*[?.key=="admiral-script"]
+mercerbears.com	set, blockAdBlock, trueFunc
+merkur.de	set, Object.prototype._getSalesHouseConfigurations, noopFunc
+mesquitaonline.com	nostif, blocker
+met.bz	noevalaopr, AaDetector
+metabomb.net	aopr, _sp_._networkListenerData
+mexa.*	acs, document.getElementById, adblockinfonowoif
+mexicogob.com	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+mgoblue.com	set, blockAdBlock, trueFunc
+miamiairportcam.com	nostif, innerHTML
+miaminewtimes.com	set, VMG.Components.Adblock, false
+michaels.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+microify.com	aopw, Fingerprint2
+midwestconference.org	set, blockAdBlock, trueFunc
+milesplit.live	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+milestomemories.com	rmnt, script, '"v4ac1eiZr0"'
+milfxxxpussy.com	aopr, popitaeld, popstate, noPop
+milfzr.com	nowoifacs, String.prototype.charCodeAt, tabunder
+milliyet.com.tr	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+miltonfriedmancores.org	aopw, adBlockDetected
+mimaletadepeliculas.*	aeld, load, advertising
+mimaletamusical.blogspot.com	nowebrtcaeld, load, 2000
+minecraftraffle.com	acs, awm, location
+miniurl.*	aopr, app_vars.force_disable_adblockset, blurred, false
+minutolivre.com	aopw, adBlockDetected
+mirrorace.*	aopr, AaDetectoraeld, click, _0xpopads-dummy
+mitele.es	aopr, $REACTBASE_STATE.serverModules.push
+mitly.us	aopr, adBlockDetectedaopr, openaopw, adcashMacrosaopw, atOptionsset, blurred, false
+mixloads.com	aopr, AaDetectoraeld, load, 2000
+mjsbigblog.com	aopr, __eiPbacs, Date, ='\xacs, document.head.appendChild, ='\x
+mkv-pastes.com	aeld, DOMContentLoaded, adlinkfly
+mkvcage.*	nowebrtc
+mlbstream.tv	acs, decodeURI, decodeURIComponent
+mlive.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'aopr, _sp_._networkListenerData
+mlwbd.*	noeval-if, adsra, type, input[value^="http"]
+mmacore.tv	rmnt, script, /adb/i
+mobdi3ips.com	aeld, load, onload
+mobilelegends.shop	nano-sib
+modelisme.com	set, closeBlockerModal, false
+modernmom.com	rmnt, script, '"v4ac1eiZr0"'
+modporntube.com	aopr, Aloader.servenoeval
+modsbase.com	nowebrtc
+mom4real.com	acs, btoa, BOOTLOADER_LOADED
+mommybunch.com	aopr, __eiPb
+momondo.com	nowoif
+momsextube.pro	aopr, popitaeld, popstate, noPop
+momtastic.com	rmnt, script, '"v4ac1eiZr0"'
+money.it	acs, document.createElement, admiral
+moneyhouse.ch	nostif, bait
+mongri.net	aopw, adBlockDetected
+monkeyanimalporn.com	aopr, popitaeld, popstate, noPop
+monsterenergy.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+montereyherald.com	set, CnnXt.Event.fire, noopFunc
+moonquill.com	aopw, document.getElementsByClassName
+moretvtime.*	acs, adBlockDetected
+morganhillwebcam.com	nostif, innerHTML
+morrisvillemustangs.com	set, blockAdBlock, trueFunc
+mostlymorgan.com	rmnt, script, '"v4ac1eiZr0"'
+motherandbaby.co.uk	aopr, _sp_._networkListenerData
+motherwellmag.com	rmnt, script, '"v4ac1eiZr0"'
+motofakty.pl	aeld, , show
+motohigh.pl	nostif, , 1
+motor1.com	acs, document.getElementsByTagName, .pubads
+motorbiscuit.com	acs, document.createElement, admiral
+motorcyclenews.com	aopr, _sp_._networkListenerData
+motorradonline.de	nofab
+mountaineast.org	set, blockAdBlock, trueFunc
+movie4me.*	aopr, Math.floor
+movie4u.live	aopr, AaDetector
+moviefone.com	aopw, _sp_
+moviejones.de	acs, document.getElementById, overlayBtn
+movieon21.*	nowoif
+moviepilot.de	nano-stb, _0x, *no-xhr-if, doubleclickrmnt, script, Promise
+movieruls.*	nowoif
+movierulz.*	nowoif
+movierulz2free.*	nowoif
+movierulzfree.*	nowoif
+movierulzlink.*	aopr, String.fromCharCode
+movierulzs.*	nowoif
+movierulzwatch.*	nowoif
+movierulzz.*	nowoif
+movies123.*	nowoifaopr, AaDetector
+moviescounter.*	aopr, LieDetectoraeld, , _0x
+moviesrulz.*	nowoif
+moviesrulzfree.*	nowoif
+moviesxxx.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+movieweb.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+moviexxx.mobi	aopr, popitaeld, popstate, noPop
+moviflex.*	acs, Math, XMLHttpRequestnowoif
+movisubmalay.*	aopr, glxopenaopr, exoJsPop101
+movs4u.*	aeld, , _0x
+movstube.net	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+mp3clan.*	aopw, Fingerprint2
+mp3cut.net	aopw, ab_detected
+mp3fiber.com	aeld, /^(?:click|mousedown)$/, _0xaeld, load, nextFunctionset, _pop, noopFunc
+mp3fy.com	nostif, nextFunction, 2000
+mp3guild.*	aopw, Fingerprint2
+mp4upload.com	aopw, adcashMacrosaopr, Adcash
+mpg.football	set, ads, true
+mpo-mag.com	acs, $, #pageWrapper
+mrdeepfakes.com	aopw, ReactAdsacs, document.getElementsByTagName, scriptaopw, phtData
+mrpiracy.*	acs, document.getElementById, deletedaopr, LieDetectornowoif
+msm-wroclaw.pl	noeval-if, _0x
+msumavericks.com	set, blockAdBlock, trueFunc
+msuspartans.com	set, blockAdBlock, trueFunc
+mtlblog.com	aopw, Ha
+mtlurb.com	nostif, purple_box
+mtsproducoes.*	aopw, block_detected
+muddybootsanddiamonds.com	rmnt, script, '"v4ac1eiZr0"'
+mujeresdesnudas.club	acs, $, azaraopr, open
+muleriderathletics.com	set, blockAdBlock, trueFunc
+multporn.net	aopr, document.dispatchEvent
+music.youtube.com	set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune, playerResponse.adPlacements playerResponse.playerAds playerResponse.adSlots adPlacements playerAds adSlots importantjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAd
+musicfeeds.com.au	rmnt, script, '"v4ac1eiZr0"'
+mustardseedmoney.com	aopr, __eiPb
+muthead.com	aopr, _sp_._networkListenerData
+mutigers.com	set, blockAdBlock, trueFunc
+muyinteresante.es	no-fetch-if, googlesyndication, method:HEAD
+mwed.jp	acs, document.createElement, keen-tracking
+my100bank.com	aopw, tmx_profiling_started
+mycoolmoviez.*	nowebrtc
+myegy.*	aopw, decodeURI
+myfoxzone.com	acs, document.getElementsByTagName, .pubads
+myfreeblack.com	aopw, mfbDetect
+myfunkytravel.com	aopr, __eiPb
+myjest.com	nosiif, _$, 12345
+mylivewallpapers.com	no-fetch-if, ads
+mylust.com	aopr, document.dispatchEventaopr, console.clear
+mymotherlode.com	aopw, _sp_
+mynaturalfamily.com	acs, btoa, BOOTLOADER_LOADED
+myneobuxportal.com	set, jQuery.adblock, false
+mypapercraft.net	nofab
+mypornstarbook.net	aopr, ExoLoader.serve
+myreadingmanga.info	aopr, exoNoExternalUI38djdkjDDJsio96
+mysexybabes.com	aopr, ExoLoader.addZoneaopr, loadTool
+mysostech.com	aopw, ai_adb_overlay
+myvidmate.*	acs, atob, decodeURIComponent
+mywatchseries.*	nowebrtc
+mz-web.de	acs, document.createElement, document.head.appendChild
+n-tv.de	set-constant, Object.prototype.adReinsertion.homad.enabled, false
+nadidetarifler.com	set, koddostu_com_adblock_yok, null
+nakedbabes.club	aopr, loadToolacs, loadTool, poppingaopr, ExoLoader.addZone
+nakedgirlsroom.com	aopr, ExoLoader.addZone
+namemc.com	acs, setTimeout, runInIframeaopw, deployads
+namethatporn.com	popads-dummy
+naniplay.com	nowoif
+napolipiu.com	aopr, tie
+narcity.com	aopw, Ha
+naszemiasto.pl	aeld, , show
+nationalgeographic.fr	nostif, checkPub, 6000no-xhr-if, /\/VisitorAPI\.js|\/AppMeasurement\.js/
+nationalpost.com	acs, document.getElementsByTagName, .pubads
+nationalreview.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+naturalbd.com	aopr, encodeURIComponent
+nauathletics.com	set, blockAdBlock, trueFunc
+naughtymachinima.com	acs, __htapopaopr, loadToolnowoif
+navyfederal.org	aopw, tmx_profiling_started
+navysports.com	set, blockAdBlock, trueFunc
+nba.com	set, __NEXT_DATA__.props.clientConfigSettings.videoAds, undefined
+nbastream.tv	acs, decodeURI, decodeURIComponent
+nbcnews.com	acs, document.createElement, admiral
+nbcsports.com	acs, document.getElementsByTagName, .pubads
+ncbi.nlm.nih.gov	set, ncbi.sg, {}set, ncbi.sg.ping, noopFunc
+negumo.com	set, fabActive, false
+neonmag.fr	aopr, _sp_._networkListenerData
+neopets.com	acs, document.createElement, admiral
+neoteo.com	set, jQuery.adblock, false
+netaffiliation.com	acs, $, hide
+netflixporno.net	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+nevadawolfpack.com	set, blockAdBlock, trueFunc
+newhome.de	acs, document.getElementById, blocker_div
+newmovierulz.*	aopr, String.fromCharCode
+newpelis.*	aeld, , 0xset, btoa, nullnowoifaeld, load, urlaopw, smrtSBaopw, smrtSP
+news-herald.com	aopr, Connext
+news-leader.com	aopr, _sp_._networkListenerData
+news-und-nachrichten.de	set, adblock, false
+news.com.au	acs, document.getElementsByTagName, .pubadsset, admiral, noopFunc
+news18.com	aeld, scroll, getElementByIdaeld, scroll, Mgidaopr, getAdsScripts
+news8000.com	aost, decodeURI, /(?=^(?!.*\.js))/
+newscentermaine.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+newser.com	aeld, load, Object
+newsextv.com	acs, ExoLoader
+newsmax.com	set, fake_ad, true
+newsobserver.com	set, Adv_ab, false
+newsonthegotoday.com	aopr, STREAM_CONFIGSra, target, .clickbutton
+newswest9.com	acs, document.getElementsByTagName, .pubads
+newyorker.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+newyorkupstate.com	aopr, _sp_._networkListenerData
+nextorrent.*	acs, jQuery, popunderra, onclick
+ngelag.com	aopr, FuckAdBlock
+ngin-mobility.com	aopr, _sp_._networkListenerData
+ngsingleissues.nationalgeographic.com	acs, atob, new Function(atob(
+nibelungen-kurier.de	set, nlf.custom.userCapabilities, false
+nicovideo.jp	no-fetch-if, stellano-xhr-if, stella
+nightdreambabe.com	aopr, AaDetector
+nilopolisonline.com.br	nostif, blocker
+nitroflare.com	acs, $, window.openacs, pop3, window.open
+niu-pack.com	set, blockAdBlock, trueFunc
+niuhuskies.com	set, blockAdBlock, trueFunc
+nj.com	acs, document.getElementsByTagName, .pubadsrmnt, script, '"v4ac1eiZr0"'aopr, _sp_._networkListenerData
+njwildlifecam.com	nostif, innerHTML
+nkunorse.com	set, blockAdBlock, trueFunc
+nofilmschool.com	acs, document.createElement, admiral
+nohat.cc	aopr, ignore_adblockaopr, $.prototype.offsetno-fetch-if, adsbygoogle
+nola.com	aopr, _sp_._networkListenerData
+nonktube.com	nowoifaopr, decodeURI
+nonsensediamond.*	aopr, decodeURI
+nordot.app	rmnt, script, '"v4ac1eiZr0"'
+northwalespioneer.co.uk	aopr, _sp_.mms.startMsg
+norton.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+notebookcheck-ru.com	acs, document.getElementById, send
+notebookcheck.*	aopw, ab_cl
+nothingbutnewcastle.com	rmnt, script, '"v4ac1eiZr0"'
+noticias.gospelmais.com.br	set, blockAdBlock, true
+noticiascripto.site	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+notiziemusica.it	aopw, adBlockDetected
+novablogitalia.*	aeld, load, nextFunction
+novelasesp.*	aeld, load, 2000
+novoglam.com	aopr, AaDetector
+novohot.com	aopr, AaDetector
+novojoy.com	aopr, AaDetector
+novoporn.com	aopr, AaDetector
+novostrong.com	aopr, AaDetector
+nowiny24.pl	aeld, , show
+nowosci.com.pl	aeld, , show
+nowtv.com.tr	set, adblockDetector, trueFunc
+noxx.to	aopr, AaDetectorrmnt, script, window[_0x
+nrj-play.fr	set, adBlockDetector.isEnabled, falseFunc
+nsfw247.to	nostif, mdpDeBlocker
+nsjonline.com	rmnt, script, '"v4ac1eiZr0"'
+nto.pl	aeld, , show
+nudebabes.sexy	aopr, exoNoExternalUI38djdkjDDJsio96aopr, ExoLoader.addZone
+nudecelebforum.com	aopr, __adsnoevalnostif, document.querySelectorAll, 1000
+nudegista.com	set, page_params.holiday_promo, true
+nudistube.com	aopr, document.dispatchEvent
+nueagles.com	set, blockAdBlock, trueFunc
+nuevos-mu.ucoz.com	aeld, load, 2000
+nuhuskies.com	set, blockAdBlock, trueFunc
+nulakers.ca	set, blockAdBlock, trueFunc
+nulledteam.com	acs, $, userAgent
+nusports.com	set, blockAdBlock, trueFunc
+nutraceuticalsworld.com	acs, $, #pageWrapper
+nwusports.com	set, blockAdBlock, trueFunc
+nydailynews.com	acs, document.getElementsByTagName, .pubads
+nyharborwebcam.com	nostif, innerHTML
+nypost.com	acs, document.createElement, admiralrmnt, script, '"data-adm-url"'aopw, _sp_
+nysainfo.pl	aopr, mdpDeBlocker
+nzbstars.com	acs, document.getElementById, adblocker
+nzpocketguide.com	aopr, adsanity_ad_block_vars
+oakvillenews.org	rmnt, script, '"v4ac1eiZr0"'
+observer.com	rmnt, script, '"v4ac1eiZr0"'
+oceanbreezenyc.org	set, blockAdBlock, trueFunc
+oceanof-games.com	aopr, open
+oceanoffgames.com	nowebrtc
+ocregister.com	set, CnnXt.Event.fire, noopFunc
+odkrywamyzakryte.com	nofab
+odtmag.com	acs, $, #pageWrapper
+officegamespot.com	acs, Math.round, zonefile
+official.coomer.com.co	set-local-storage-item, plausible_ignore, true
+ohmymag.*	aopr, _sp_._networkListenerData
+ohmymag.com	nostif, checkPub, 6000
+ohorse.com	aopw, check
+ojogos.com.br	set, sp_ad, true
+ojworld.it	acs, WebSocket, event.data
+okanime.*	acs, $, getElementByIdnowebrtcnowoif
+oke.io	aopr, openaopw, Fingerprint2set, blurred, false
+okhatrimaza.*	popads-dummyaopr, glxopen
+okstate.com	set, blockAdBlock, trueFunc
+okulsoru.com	acs, addEventListener, google_ad_client
+olemisssports.com	set, blockAdBlock, trueFunc
+oload.*	aopr, AaDetectoraopr, openaopr, _popaopr, decodeURI
+omavs.com	set, blockAdBlock, trueFunc
+omg.blog	acs, document.createElement, admiral
+oncehelp.com	aeld, click, triggeraopr, openset, blurred, false
+ondigitalocean.app	aeld, mousemove, loadSecret
+oneessentialcommunity.com	acs, btoa, BOOTLOADER_LOADED
+onehealthcareid.com	aopw, tmx_profiling_started
+onemanhua.com	aeld, /.?/, popMagicnostif, checkSiteNormalLoad
+onetimethrough.com	aopr, __eiPb
+onhockey.tv	nowebrtc
+onifile.com	nano-sib
+onle.co	nano-sib
+onlinefetishporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+onlinemschool.com	aopr, oms.ads_detect
+onlinesudoku.games	set, ads, true
+onlinetutorium.com	acs, addEventListener, google_ad_client
+onlinevideoconverter.*	nowoif
+onlinexxx.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+onmovies.*	aopw, Fingerprint2
+onvid.*	aopw, Fingerprint2aopw, smrtSBnowebrtc
+onworks.net	set, adBlockDetected, null
+openloadmovies.*	aopr, AaDetector
+openspeedtest.com	nostif, google_jobrunner
+opjav.com	nowoif
+oportaln10.com.br	aopw, adBlockDetected
+optifine.net	nostif, Math.round, 1000
+optumbank.com	aopw, tmx_profiling_started
+orangespotlight.com	aopr, adBlockDetected
+oranhightech.com	aopw, cancelAdBlocker
+order-order.com	acs, document.createElement, admiral
+oregonlive.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubadsaost, admiral, .js?aost, decodeURI, /(?=^(?!.*\.js))/aopr, _sp_._networkListenerData
+orgasmlist.com	aopr, document.dispatchEvent
+orgyxxxhub.com	aopr, ExoLoaderaopr, Aloaderaopr, advobjnoeval-if, replace
+originalindianporn.com	aopr, popitaeld, popstate, noPop
+orirom.com	acs, eval, AdBlock
+orovillemr.com	set, CnnXt.Event.fire, noopFunc
+orsm.net	aopr, open
+osubeavers.com	set, blockAdBlock, trueFunc
+oswegolakers.com	set, blockAdBlock, trueFunc
+osxinfo.net	acs, $, btoa
+otakuindo.*	aopr, Date.prototype.toUTCStringnobab
+otakukan.com	aeld, load, appendChild
+ottawacitizen.com	acs, document.getElementsByTagName, .pubads
+ottawasun.com	acs, document.getElementsByTagName, .pubads
+ouo.*	aopr, AaDetectornowebrtcnano-sib, stop()
+outletpic.*	nowoifacs, addEventListener, -0x
+ovagames.com	acs, JSON, _0x
+ovcdigitalnetwork.com	set, blockAdBlock, trueFunc
+ovcsports.com	set, blockAdBlock, trueFunc
+ovid.*	aopw, Fingerprint2aopw, smrtSBnowebrtc
+owlsports.com	set, blockAdBlock, trueFunc
+oxfordmail.co.uk	aopw, _sp_
+oyungibi.com	set, jQuery.adblock, false
+pacersports.com	set, blockAdBlock, trueFunc
+paddypower.com	aopw, tmx_profiling_started
+pageflutter.com	acs, btoa, BOOTLOADER_LOADED
+pagesix.com	rmnt, script, '"data-adm-url"'rmnt, script, '"v4ac1eiZr0"'
+paginadanoticia.com.br	aopr, pareAdblock
+pahe.*	nowoifaeld, , _0x
+pakkotoisto.com	acs, $, undefined
+palapanews.com	aopw, adBlockDetected
+palermotoday.it	nostif, bADBlock
+pandafreegames.*	nostif, adFilled, 2500
+pandajogosgratis.com.br	nostif, (), 2500
+pandamovie.*	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+pandamovies.me	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+pandamovies.pw	acs, document.createElement, 'script'acs, puShown, /doOpen|popundr/aopr, ExoLoader.servenowoif
+pandora.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+panlasangpinoymeatrecipes.com	aopr, __eiPb
+papalah.com	aopw, adBlockDetected
+paradiseislandcam.com	nostif, innerHTML
+parasportontario.ca	set, closeBlockerModal, false
+parzibyte.me	acs, jQuery, ai_adb
+pasadenastarnews.com	set, CnnXt.Event.fire, noopFunc
+pastepvp.org	aopw, smrtSB
+patriotathleticfund.com	set, blockAdBlock, trueFunc
+payment.nba.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+payskip.org	aeld, DOMContentLoaded, &nbspaopw, atOptionsset, blurred, falsera, onclick
+pbabes.com	aopr, AaDetector
+pcgamez-download.com	aost, Math, inlineScript
+pctfenix.*	acs, I833aopr, AaDetectoraopr, TIDaopw, adcashMacrosnowoif, !/download\/|link/
+pctnew.*	acs, I833aopr, AaDetectoraopr, TIDaopw, adcashMacrosnowoif, !/download\/|link/
+pcwelt.de	acs, document.createElement, admiralaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, admiralaopr, proxyLocationaeld, load, autoRecov
+pcworld.com	acs, document.getElementsByTagName, .pubadsset, admiral, noopFunc
+pe.com	set, CnnXt.Event.fire, noopFunc
+pedroinnecco.com	aopw, adBlockDetected
+peekvids.com	aopr, openset, pop_target, null
+peetube.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+pekalongan-cits.blogspot.com	aeld, load, nextFunction
+peliculas-dvdrip.*	aeld, DOMContentLoaded, shorteneraopr, AdservingModule
+peliculas24.*	acs, bluraopw, smrtSB
+peliculasmx.net	nowebrtcaopw, segs_pop
+pelis28.*	nowoifra, href, #clickfakeplayer
+pelisgratis.*	aopw, smrtSB
+pelispedia.*	acs, allclick_Publicnano-stbra, href, a#clickfakeplayerra, href, #opfkra, href, .fake_player > [href][target]
+pelispedia24.*	nowoifra, href, a#clickfakeplayer
+pelisplus.*	aopr, AaDetectoraopw, adcashMacrosaopw, smrtSPaopw, smrtSBnowoifra, href, #opfk
+pelisplus2.*	acs, document.getElementsByTagName, onclick
+pelisplushd.*	aopw, adcashMacrosnowoif
+pelix.*	aeld, , 0xset, btoa, nullnowoifaeld, load, urlaopw, smrtSBaopw, smrtSPaopr, AaDetectoraopw, adcashMacros
+penis-bilder.com	aopr, popundernobab
+pennlive.com	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"data-adm-url"'rmnt, script, '"v4ac1eiZr0"'aopr, _sp_._networkListenerDataaeld, load, PrivateMode
+pentest.blog	rmnt, script, (self);acs, atob, new
+perfectgirls.*	acs, ExoLoaderaopw, ads_privnoeval
+perfektdamen.*	acs, ExoLoaderaopw, ads_privnoeval
+pezporn.com	acs, document.querySelectorAll, popMagic
+pharmaceutical-technology.com	acs, jQuery, click
+pharmaguideline.com	aeld, load, 2000
+philippinenmagazin.de	aopw, adBlockDetected
+phoenixnewtimes.com	set, VMG.Components.Adblock, false
+phonenumber-lookup.info	aopr, pa
+phoneswiki.com	set, jQuery.adblock, false
+photos-public-domain.com	aopr, blockAdBlock
+photovoltaikforum.com	acs, $, offsetHeight
+pianetamountainbike.it	set, LoadThisScript, true
+pianokafe.com	aopw, adBlockDetected
+pic-upload.de	aopw, Fingerprint2
+picbaron.com	aeld, , _0xaopr, loadToolaopr, opennoeval
+pichaloca.com	aopr, ExoLoader
+pickcrackpasswords.blogspot.com	set, awm, true
+picrok.*	nowoifacs, addEventListener, -0x
+picturelol.com	aopr, ExoLoadernowoif
+pig-fuck.com	aopr, popitaeld, popstate, noPop
+pingit.*	aopr, AaDetectoraopr, openaopr, rmVideoPlayaopr, _popaopw, Fingerprint2set, blurred, false
+pinkonthecheek.com	rmnt, script, '"v4ac1eiZr0"'
+pinoyrecipe.net	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+pipocamoderna.com.br	aopw, adBlockDetected
+pirate.*	aeld, /^(?:click|mousedown)$/, _0x
+piratebay.*	aeld, /^(?:click|mousedown)$/, _0xaopr, AaDetector
+piratebayz.*	aopr, LieDetector
+pirateblue.com	set, blockAdBlock, trueFunc
+pirateblue.net	set, blockAdBlock, trueFunc
+pirateblue.org	set, blockAdBlock, trueFunc
+pirateproxy.*	aopw, Fingerprint2nowebrtcacs, String.fromCharCode, decodeURIComponentaeld, /^(?:click|mousedown)$/, _0xacs, Object.defineProperty, document.body.appendChild
+pittband.com	set, blockAdBlock, trueFunc
+pittsburghpanthers.com	set, blockAdBlock, trueFunc
+pivigames.blog	acs, enlace
+plagiarismchecker.co	nostif, showPopup
+plagiarismdetector.net	nostif, showPopup
+plainasianporn.com	aopr, popitaeld, popstate, noPop
+planetaminecraft.com	set, ab, false
+planetsuzy.org	set, __ads, trueacs, jQuery, ready
+platinmods.*	nano-sib
+platinmods.com	aopr, adBlockDetected
+playboy.de	aopw, _sp_
+player.buffed.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.gamesaktuell.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.gamezone.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.glomex.com	set, Object.prototype._getSalesHouseConfigurations, noopFuncno-fetch-if, player-feedback
+player.pcgames.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.pcgameshardware.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.rtl2.de	set, getHomadConfig, noopFunc
+player.videogameszone.de	rpnt, script, /'globalConfig':.*?"\,\s};var exportz/s, };var exportz
+player.xxxbestsites.com	aopr, BetterJsPop
+playpaste.com	acs, document.addEventListener, Popupset, $.ajax, trueFunc
+playretrogames.com	nano-stb, ez, *, 0.02
+playrust.io	aeld, , Date
+playstationlifestyle.net	acs, document.createElement, admiral
+playvids.com	aopr, openset, pop_target, null
+pleasuregirl.net	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+plugincim.com	aopr, adBlockDetected
+plus.rtl.de	json-prune, adReinsertion
+plyjam.*	set, attr, {}set, scriptSrc, ''
+pnd.*	aopr, AaDetectoraopw, Fingerprint2
+pockettactics.com	acs, Math.floor, iframeTestTimeMS
+pogo.com	set, pogo.intermission.staticAdIntermissionPeriod, 0
+polskatimes.pl	aeld, , show
+pomorska.pl	aeld, , show
+pompanobeachcam.com	nostif, innerHTML
+popcornstream.*	nostif, bluraeld, , btoa
+popularmechanics.com	nostif, addEventListener, 0
+poranny.pl	aeld, , show
+porconocer.com	acs, document.getElementById, onscroll
+porcore.com	nowoifset, puShown, true
+porn.com	nowoifset, String.prototype.charAt, trueFunc
+pornbimbo.com	nostif, (), 2000
+pornclassic.tube	acs, adverset, prerollMain, undefined
+porncomics.me	aopr, open
+porndex.com	aeld, click
+porndig.com	set, Object.prototype.AdOverlay, noopFuncset, tkn_popunder, null
+porndoe.com	aopr, openaeld, click, pop_undernostif, location.href, 500
+pornerbros.com	aopr, ExoLoaderaopw, ads_privset, adsEnabled, trueaopr, document.dispatchEvent
+pornexpanse.com	aopr, Aloader.servenoeval
+pornfactors.com	acs, jQuery, popunder
+pornfay.*	nowoif
+pornflip.com	aopr, openset, pop_target, null
+pornflixhd.com	aopw, adBlockDetected
+porngames.tv	nowoifset, puShown, true
+porngem.com	set, console.clear, noopFunc
+porngo.com	aopr, AaDetectornowoif
+pornhat.*	aopr, document.dispatchEvent
+pornhat.asia	aopr, popitaeld, popstate, noPop
+pornhd.com	aopr, hasAdBlockaopr, ExoLoader.servepopads-dummynowoifaeld, , pop
+pornhdin.com	aopr, ExoLoader.serveaopr, open
+pornhost.com	aopr, raConfaopw, encodeURIComponent
+pornid.*	aopr, decodeURI
+pornjapanesesex.com	aopr, popitaeld, popstate, noPop
+pornkino.cc	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+pornluck.com	set, page_params.holiday_promo, true
+porno-tour.*	aopr, document.dispatchEventnostif, innerText, 2000
+pornodoido.com	aopr, ExoLoader
+pornoeggs.com	aopr, open
+pornokeep.com	aopr, Aloader.servenoeval
+pornoman.pl	aopr, decodeURIaopr, _0x311a
+pornomico.com	aeld, getexoloaderaopr, addElementToBodypopads-dummyaopr, decodeURI
+pornonline.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+pornoreino.com	aopr, ExoLoaderaopr, open
+pornrabbit.com	nowoif
+pornsocket.com	set, _site_ads_ns, true
+porntb.com	aopr, document.dispatchEvent
+porntopic.com	aopr, loadTool
+porntube18.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+pornult.com	acs, Math.random, Exoloadernowoifnostif, offsetWidthaopr, exoJsPop101aopr, btoa
+pornve.com	set, frg, 1nowoif
+pornvideospass.com	aopw, Aloaderaopw, bindall
+pornvideotop.com	aopr, opennostif, location.href
+pornwatch.ws	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+pornwatchers.com	aopr, ExoLoaderaopr, document.dispatchEvent
+pornxs.com	acs, ExoLoaderaopr, _abb
+pornyfap.com	aopr, document.dispatchEvent
+porsche.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+portbermudawebcam.com	nostif, innerHTML
+portcanaveralwebcam.com	nostif, innerHTML
+portevergladeswebcam.com	nostif, innerHTML
+portlandtribune.com	aost, decodeURI, /(?=^(?!.*\.js))/
+portmiamiwebcam.com	nostif, innerHTML
+portnassauwebcam.com	nostif, innerHTML
+portnywebcam.com	nostif, innerHTML
+portstmaartenwebcam.com	nostif, innerHTML
+portstthomaswebcam.com	nostif, innerHTML
+porttampawebcam.com	nostif, innerHTML
+powerthesaurus.org	aopw, ad_abblock_ad
+powforums.com	set, adsBlocked, falsenowoif
+practicequiz.com	aopw, adBlockDetected
+prad.de	nostif, stop-scrolling
+praxis-jugendarbeit.de	nostif, nextFunction, 2000
+predic.ro	rmnt, script, '"v4ac1eiZr0"'
+premid.app	nosiif, innerHTMLnano-sib, clearInterval
+premiumstream.live	ra, href, .link
+prepared-housewives.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+prescottenews.com	set, closeBlockerModal, false
+presentation-ppt.com	aeld, load, nextFunction
+presstelegram.com	set, CnnXt.Event.fire, noopFunc
+primagames.com	aost, decodeURI, /(?=^(?!.*\.js))/
+principiaathletics.com	set, blockAdBlock, trueFunc
+printablecrush.com	acs, btoa, BOOTLOADER_LOADED
+printedelectronicsnow.com	acs, $, #pageWrapper
+privateindianmovies.com	aopr, document.dispatchEvent
+problogbooster.com	aopw, hidekeep
+produktion.de	set, adblock, false
+produsat.com	set, adBlockDetected, true
+progameguides.com	aost, decodeURI, /(?=^(?!.*\.js))/
+programasvirtualespc.net	aopw, smrtSB
+programme-tv.net	aopr, _sp_._networkListenerData
+programme.tv	aopr, _sp_._networkListenerData
+programmiedovetrovarli.it	aost, encodeURIComponent, inlineScript
+projectfreetv.*	aeld, , _0x
+projetomotog.blogspot.com	aeld, load, 2000
+pronpic.org	aopr, document.createEventaopw, ShowAdbblocknostif, style
+proplanta.de	nostif, /$|adBlock/
+prostoporno.*	aopr, ExoLoader.serve
+protopage.com	aopr, pageParams.dispAds
+proxydocker.com	nostif, (), 1000
+proxytpb.*	aeld, /^(?:click|mousedown)$/, _0x
+psarips.*	aopw, Fingerprint2
+psychologyjunkie.com	acs, btoa, BOOTLOADER_LOADED
+puckermom.com	rmnt, script, '"v4ac1eiZr0"'
+puhutv.com	aopw, adblockCheck
+purduesports.com	set, blockAdBlock, trueFunc
+pussyspace.*	aopr, open
+pussyspace.com	aost, navigator.userAgent, pushiserveaeld, load, creativeLoaded-norafif, exoframeaeld, /^load[A-Za-z]{12\,}/aost, document.createElement, rollexzonenostif, tick, 1000set, registerLazyExo, noopFunc
+pussyspace.net	aost, navigator.userAgent, pushiserveaeld, load, creativeLoaded-norafif, exoframeaeld, /^load[A-Za-z]{12\,}/aost, document.createElement, rollexzonenostif, tick, 1000set, registerLazyExo, noopFunc
+pussyspot.net	acs, document.querySelectorAll, popMagicaopr, decodeURI
+pussystate.com	aopr, AaDetector
+pussytorrents.org	aopr, loadTool
+pussytubeebony.com	aopr, Aloader.servenoeval
+putlocker.*	aopw, openaopw, adcashMacros
+putlocker9.*	aopw, Fingerprint2
+putlockerc.*	nowoif
+putlockertv.*	nowoif
+puzzlefry.com	aopw, killAdBlock
+pwinsider.com	acs, document.createElement, admiralrmnt, script, admiral
+qlinks.eu	set, blurred, false
+qobuz.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+qoshe.com	nostif, adBlock
+qpython.club	aeld, DOMContentLoaded, AdBlock
+qtoptens.com	rmnt, script, '"v4ac1eiZr0"'
+qualityrental.com	acs, WebSocket, event.data
+queerty.com	aost, decodeURI, /(?=^(?!.*\.js))/
+quelleestladifference.fr	aeld, load, onload
+quicken.com	aopw, tmx_profiling_started
+quinnipiacbobcats.com	set, blockAdBlock, trueFunc
+rabbitsfun.com	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+radiotimes.com	aopr, _sp_._networkListenerData
+radiotormentamx.com	aeld, load, onload
+rainanime.*	aopr, loadRunative
+rakuten.tv	no-xhr-if, /youboranqs01|spotx|springserve/
+ranker.com	aost, HTMLElement.prototype.insertBefore, /[A-Z] .+chunks\/\d{4}\./
+rapidkil.com.au	aost, XMLHttpRequest, /wp-content
+ratemyteachers.com	acs, document.getElementById, 'block'
+rawstory.com	aopr, setNptTechAdblockerCookie
+rd.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubads
+realbooru.com	aopr, ExoLoader.serve
+realgfporn.com	aopr, ExoLoaderaopw, __htapoppopads-dummyaopr, ExoLoader.serveaeld, click, exopopaeld, /^(?:load|click)$/, popMagicacs, document.createElement, 'script'
+realgm.com	rmnt, script, '"v4ac1eiZr0"'aopw, _sp_
+realjapansex.com	aopr, popitaeld, popstate, noPop
+receive-sms-online.info	aopr, ga.length
+record-bee.com	set, CnnXt.Event.fire, noopFunc
+red17.co.uk	trusted-replace-argument, String.prototype.includes, 0, undefined, condition, /^checkout$/
+redbluffdailynews.com	set, CnnXt.Event.fire, noopFunc
+redcarpet-fashionawards.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+redensarten-index.de	set, is_banner, truenostif, adb
+redlandsdailyfacts.com	set, CnnXt.Event.fire, noopFunc
+redpornblog.com	aopr, AaDetector
+redporno.cz	aopr, ExoLoader.serve
+redsexhub.com	aopr, popitaeld, popstate, noPop
+redstormsports.com	set, blockAdBlock, trueFunc
+redtube.*	acs, Object.defineProperty, trafficjunkynowoifset, page_params.holiday_promo, true
+regio7.cat	set, pr_okvalida, true
+remaxhd.*	aopr, decodeURInowoif
+remodelista.com	set, adsAreBlocked, false
+rentbyowner.com	nowoif, !refine?search
+repelis.net	aopr, popTimes
+reporterherald.com	set, CnnXt.Event.fire, noopFunc
+republicain-lorrain.fr	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+retroporn.world	aopr, popitaeld, popstate, noPop
+retrosexfilms.com	aopr, popitaeld, popstate, noPop
+reuters.com	aost, admiral, .js?
+revealname.com	set, $.fx.off, true
+reverso.net	acs, $, adblock
+reviewjournal.com	set, CnnXt.Event.fire, noopFunc
+rgl.vn	set, blurred, false
+richmondspiders.com	set, blockAdBlock, trueFunc
+ridvanmau.com	aopw, adBlockDetected
+ringsidenews.com	aopr, googletag
+rivals.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+rmacsports.org	set, blockAdBlock, trueFunc
+rmcmv.*	nosiif, visibility
+rmdown.com	aopw, open
+roadrunnersathletics.com	set, blockAdBlock, trueFunc
+robbreport.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, '"v4ac1eiZr0"'
+robloxscripts.com	nostif, ai_adb
+rockpapershotgun.com	aopw, yafaItaopr, _sp_.mms.startMsg
+rojadirecta.*	aopw, closeMyAdaopw, smrtSP
+rojadirectatv.*	aopw, smrtSP
+rojadirectatvlive.*	nowoif
+rollingstone.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+rollrivers.com	set, blockAdBlock, trueFunc
+rolltide.com	set, blockAdBlock, trueFunc
+romfirmware.com	acs, eval, AdBlock
+root-top.com	aopr, adblockblock
+rossoporn.com	aopr, AaDetector
+royalbank.com	aopw, tmx_profiling_started
+royalmailchat.co.uk	rmnt, script, '"v4ac1eiZr0"'
+rtl.de	set-constant, Object.prototype.adReinsertion.homad.enabled, false
+rue89lyon.fr	aopr, isShowingAd
+rule34.xxx	aopr, newcontent
+rule34hentai.net	aopr, open
+rysafe.blogspot.com	nostif, nextFunction, 250
+s.sseluxx.com	nano-sib
+s0ft4pc.com	no-fetch-if, doubleclick, length:10,  {"type":"cors"}no-xhr-if, doubleclick, length:10
+safehomefarm.com	aopw, adBlockDetected
+salamanca24horas.com	aopr, ReviveBannerInterstitial
+salisburyjournal.co.uk	aopw, _sp_
+samash.com	acs, document.getElementById, for-variations
+samchui.com	rmnt, script, '"v4ac1eiZr0"'
+samfordsports.com	set, blockAdBlock, trueFunc
+samsclub.com	aopw, tmx_profiling_started
+sandiegouniontribune.com	aopr, googlefc
+sandrarose.com	rmnt, script, '"v4ac1eiZr0"'
+sandrives.*	nostif, nextFunction, 250
+sankaku.app	no-xhr-if, googlesyndication
+sankakucomplex.com	set, Object.prototype.hideAds, true
+santacruzsentinel.com	set, CnnXt.Event.fire, noopFunc
+saratogian.com	set, CnnXt.Event.fire, noopFunc
+sarugbymag.co.za	aopr, showAds
+sataniabatch.blogspot.com	nofab
+satcesc.com	nostif, css_class
+savealoonie.com	aopr, mdp_deblocker
+savemedia.*	nowoif
+savespendsplurge.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+savesubs.com	nowoif
+savevideo.me	acs, $, banner
+savevideo.tube	aopr, AaDetectornowoif
+savingadvice.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+savvytime.com	acs, document.createElement, admiral
+sbisec.co.jp	aopw, tmx_profiling_started
+sbsun.com	set, CnnXt.Event.fire, noopFunc
+scamalot.com	acs, $, #DontBloxMyAdZ
+scarletknights.com	set, blockAdBlock, trueFunc
+scat.gold	nostif, showacs, document.createElement, onerror
+schoener-wohnen.de	aopr, _sp_._networkListenerDataset, foundation.adPlayer.bitmovin, {}
+schrauben-normen.de	aeld, load, nextFunction
+schwaebische.de	set, disasterpingu, false
+sciencedirect.com	aopw, tmx_profiling_started
+scopateitaliane.it	aopr, document.dispatchEvent
+scrapywar.com	acs, eval, replace
+screenrant.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+scrubson.blogspot.com	aopr, adcashMacros
+scubidu.eu	aost, String.prototype.charCodeAt, ai_
+search.rakuten.co.jp	aeld, mouseup, sendClickEvent
+searchenginereports.net	nostif, showPopup
+seattletimes.com	nostif, apstagLOADED
+secretsdujeu.com	acs, document.getElementById, adsrefresh
+seehd.*	acs, String.fromCharCode, 'shift'
+seeitworks.com	acs, document.getElementById, adblock
+seireshd.com	acs, btoa, href
+seirsanduk.*	popads.net
+semawur.com	aopr, opennano-sib, , *, 0
+sembunyi.in	aopr, popjs
+semuanyabola.com	acs, decodeURIComponent, ai_
+senimovie.co	acs, document.onclick, popunder
+senmanga.com	aopr, AaDetector
+senpa.io	nobab
+sensualgirls.org	aopr, document.dispatchEvent
+sentinelandenterprise.com	set, CnnXt.Event.fire, noopFunc
+serengo.net	nostif, checkPub, 6000
+serieslandia.com	aopr, scriptwz_url
+seselah.com	aopw, adBlockDetected
+sex-free-movies.com	aopr, popitaeld, popstate, noPop
+sexanimesex.com	aopr, popitaeld, popstate, noPop
+sexbox.online	aopr, document.dispatchEvent
+sexmomvideos.com	aopr, popitaeld, popstate, noPop
+sexo5k.com	rmnt, script, ExoLoader
+sexteenxxxtube.com	aopr, popitaeld, popstate, noPop
+sextingforum.net	aopw, stagedPopUnder
+sexvid.*	acs, document.write, iframeaopr, ExoLoaderaopr, pu
+sexxxanimal.com	aopr, popitaeld, popstate, noPop
+sexybabes.club	aopr, ExoLoader.addZoneacs, loadTool, popping
+sexybabesart.com	aopr, ExoLoader.addZone
+sexybabesz.com	aopr, ExoLoader.addZoneaopr, loadTool
+sexykittenporn.com	aopr, loadToolaopr, ExoLoaderra, href, [href*="ccbill"]
+sexynakeds.com	aopr, AaDetector
+sexytrunk.com	aopr, document.dispatchEvent
+sfajacks.com	set, blockAdBlock, trueFunc
+sfastwish.com	aopr, __Y
+sfile.mobi	nano-sib
+sfirmware.com	nano-sib
+sgvtribune.com	set, CnnXt.Event.fire, noopFunc
+sh.st	set, globalThis, null
+shameless.com	aopr, ExoLoader.addZoneaopr, exoNoExternalUI38djdkjDDJsio96aopr, jwplayer.utils.Timer
+sharemods.com	nano-stb, tick, 1000, 0.001
+sheamateur.com	aopr, __htapop
+sheknows.com	rmnt, script, '"v4ac1eiZr0"'
+shemalepower.xyz	nobabnowoif
+sherdog.com	acs, document.getElementsByTagName, .pubadsrmnt, script, '"v4ac1eiZr0"'
+sheshaft.com	aopr, decodeURI
+shooshtime.com	nowoif
+shop123.com.tw	aopw, daCheckManager
+short-fly.com	set, blurred, false
+short-url.link	aeld, click, read_cookienano-sib
+shortearn.*	aopr, AaDetectoraopr, openset, blurred, false
+shorten.*	aopr, AaDetectoraopr, app_vars.force_disable_adblockaopr, parcelRequirenowoif
+shortgoo.blogspot.com	set, showAds, truenano-sib
+showdownforrelief.com	set, blockAdBlock, trueFunc
+shrib.com	nostif, adb, 6000
+shrink-service.it	aopr, open
+shrinkearn.com	aopr, open
+shrt10.com	aopr, openaopw, adcashMacrosset, blurred, false
+shrtfly.*	aopr, openaopr, tabUnder
+shupirates.com	set, blockAdBlock, trueFunc
+shush.se	set, check, true
+shutupandgo.travel	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+siamfishing.com	acs, is_noadblock, window.location
+sidearmsocial.com	set, blockAdBlock, trueFunc
+sidereel.com	acs, document.getElementsByTagName, .pubadsrmnt, script, '"v4ac1eiZr0"'
+siliconera.com	acs, document.createElement, admiralaost, decodeURI, /(?=^(?!.*\.js))/
+silive.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/aopr, _sp_._networkListenerData
+silkengirl.*	aopr, ExoLoader.addZoneaopr, loadToolaopr, exoNoExternalUI38djdkjDDJsio96
+silverpetticoatreview.com	aopr, __eiPb
+simpleflying.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+simplii.com	aopw, tmx_profiling_started
+simplyvoyage.com	aopr, _sp_._networkListenerData
+simsdom.com	nowoifnano-sib, clearInterval, *
+singingdalong.*	aeld, load, 2000
+siriusfiles.com	nano-stb
+situsberita2terbaru.blogspot.com	acs, document.getElementById, adpbtest
+siusalukis.com	set, blockAdBlock, trueFunc
+sixsistersstuff.com	aopr, Int32Array
+skidrowcrack.com	nowebrtc
+skidrowreloaded.com	acs, openno-fetch-if, /^/rmnt, script, adserverDomainaeld, click, showNotice
+skinnyms.com	acs, btoa, BOOTLOADER_LOADED
+skintagsgone.com	acs, btoa, BOOTLOADER_LOADED
+skpb.live	acs, atob, decodeURIComponent
+skyid.sky.com	aopw, tmx_profiling_started
+slate.com	aeld, , /adbl/inostif, /adbl/iaeld, error, , elements, [src]
+sleazyneasy.com	aopr, decodeURIset, flashvars.adv_pre_vast, ''set, flashvars.adv_pre_vast_alt, ''set, x_width, 1
+sloughexpress.co.uk	rmnt, script, '"v4ac1eiZr0"'
+smallseotools.com	aeld, mouseout, clientWidthnostif, adrecover
+smcgaels.com	set, blockAdBlock, trueFunc
+smiechawatv.pl	nowoif
+smoner.com	aopr, app_vars.force_disable_adblockset, blurred, false
+sms-receive.net	acs, $, adblock
+smumustangs.com	set, blockAdBlock, trueFunc
+smutr.com	popads-dummyset, flashvars.adv_pre_vast, ''set, flashvars.popunder_url, undefined
+snhupenmen.com	set, blockAdBlock, trueFunc
+sobatkeren.*	nowoif
+socks24.org	aeld, load, onload
+soconsports.com	set, blockAdBlock, trueFunc
+sofi.com	aopw, tmx_profiling_started
+soft112.com	nano-sib
+softdroid4u.blogspot.com	acs, addEventListener, blocker
+softfully.com	no-fetch-if, ads
+software-on.com	aopr, decodeURIComponentnowebrtcnowoif
+softwarecrackguru.com	aopw, downloadJSAtOnload
+softwaredescargas.com	aeld, DOMContentLoaded, scriptwz_urlaopr, scriptwz_url
+softwaresblue.com	acs, $, setTimeout
+solarmovie.*	aopr, AaDetectornowoif
+solarmovie.id	aopr, AaDetector
+songs.*	aopr, AaDetector
+soonersports.com	set, blockAdBlock, trueFunc
+sosyalbilgiler.net	aopr, adBlockDetected
+sotemnovinhas.com	nofab
+sound-park.*	acs, $, openacs, document.createElement, script
+soundcloud.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+soundpark-club.*	acs, $, openacs, document.createElement, script
+soundpark.*	acs, $, openacs, document.createElement, script
+soy502.com	acs, document.getElementById, length
+soyoungteens.com	aopr, document.dispatchEvent
+sp-today.com	set, isAdBlockActive, false
+spacenews.com	rmnt, script, '"v4ac1eiZr0"'
+spaste.com	nofab
+spaziogames.it	acs, $, .test
+spectrum.ieee.org	aopr, splashpage.init
+spectrum.net	aopw, tmx_profiling_started
+speedporn.*	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+speedtest.net	aopr, _sp_
+spiegel.de	rmnt, script, homad
+spiele.bild.de	nano-stb, , 10000
+spieletipps.de	rpnt, script, /\"homad\"\,/
+spinbot.com	aopr, angular
+spokesman.com	aopr, Connext
+sporcle.com	acs, document.createElement, admiralaost, decodeURI, /(?=^(?!.*\.js))/
+sport.de	rpnt, script, useAdBlockDefend: true, useAdBlockDefend: false
+sport.elwatannews.com	aost, Array.prototype.indexOf, isWin
+sport1.de	aeld, load, hard_block
+sportchek.ca	aopw, tmx_profiling_started
+sportico.com	acs, document.getElementsByTagName, .pubads
+sporting77.*	nowoif
+sportlemon.*	aopr, decodeURI
+sportlemons.*	aopr, decodeURI
+sportlemonx.*	aopr, decodeURI
+sportlife.es	set, blockAdBlock, noopFunc
+sportlive.*	ra, onclick
+sportowy24.pl	aeld, , show
+sportsgamblingpodcast.com	rmnt, script, '"v4ac1eiZr0"'
+sportsplays.com	nostif, abDetected
+sportstream.live	aopr, checkABlockP
+spotify.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+spotofteadesigns.com	rmnt, script, '"v4ac1eiZr0"'
+spring.org.uk	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+springfieldspringfield.co.uk	nostif, ads, 750
+spycock.com	aopr, document.dispatchEventaopw, Fingerprint2nowoif
+srt.am	nowebrtcaopr, RunAdsnano-stb
+ssnewstelegram.com	rmnt, script, '"v4ac1eiZr0"'
+ssrmovies.*	nowoif
+stablerarena.com	set, blockAdBlock, trueFunc
+stacysrandomthoughts.com	rmnt, script, '"v4ac1eiZr0"'
+starmusiq.*	nowebrtcset, isAdBlockActive, false
+startseite.to	nowebrtc
+stayglam.com	acs, btoa, BOOTLOADER_LOADED
+stealthoptional.com	acs, document.createElement, admiral
+stern.de	aopr, _sp_._networkListenerDataset, foundation.adPlayer.bitmovin, {}
+stevivor.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+stiletv.it	set, StileApp.somecontrols.adBlockDetected, noopFunc
+stoutbluedevils.com	set, blockAdBlock, trueFunc
+strand-co.com	acs, document.createElement, .onerror
+stream.nbcsports.com	set, adBlockEnabled, false
+stream2watch.*	acs, atobaopr, AdservingModule
+streamcdn.*	aopr, AaDetectoraopr, open
+streameast.*	aeld, /^/, 0xnosiif, visibility, 1000nowebrtcnostif, sadblacs, Object.defineProperty, break;case
+streamextreme.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+streamhoe.*	aopr, openaopr, _pop
+streamingworld.*	acs, atob, decodeURIComponentaopr, AaDetectoraopw, Fingerprint2
+streamm4u.*	nowebrtcaopr, AaDetector
+streamwish.*	set, xRds, trueset, cRAds, false
+strefaagro.pl	aeld, , show
+strefabiznesu.pl	aeld, , show
+strikeout.*	nowoif, |acs, setTimeout, admcacs, String.fromCharCode, 'shift'
+stronakobiet.pl	aeld, , show
+suanoticia.online	nano-sib
+subdivx.com	cookie-remover, ref_cookie
+subsvip.com	nano-stb, , 10000, 0
+subtorrents.*	aopr, capapubliaopr, getUrlParameternowebrtcnoevalpopads-dummyset, btoa, null
+subtorrents1.*	aopr, capapubliaopr, getUrlParameternowebrtcnoevalpopads-dummyset, btoa, null
+subway.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+sueddeutsche.de	aopr, _sp_._networkListenerDataaopw, SZAdBlockDetectionset, _sp_.config, undefined
+suedkurier.de	set, _ti_update_user, noopFunc
+sunbtc.space	set, adBlock, false
+sunporno.com	aopr, ExoLoader.addZoneaopr, exoNoExternalUI38djdkjDDJsio96
+superdeporte.es	set, pr_okvalida, true
+superherohype.com	acs, document.getElementsByTagName, .pubadsrmnt, script, '"v4ac1eiZr0"'
+supervideo.*	aopr, AaDetector
+supforums.com	set, adsBlocked, falseaopr, htaUrl
+suzylu.co.uk	set, adsbygoogle, trueFuncset, player.ads.cuePoints, undefined
+svapo.it	aopw, adBlockDetected
+svipvids.com	aopw, KillAdBlock
+sxmislandcam.com	nostif, innerHTML
+synoniemboek.com	aopw, adBlockDetected
+syracuse.com	acs, document.getElementsByTagName, .pubadsaopr, _sp_._networkListenerData
+syracusecrunch.com	set, blockAdBlock, trueFunc
+syracusefan.com	acs, $, initDetection
+szaszmotorshop.hu	acs, WebSocket, event.data
+t-mobile.com	aopw, tmx_profiling_started
+t-online.de	rpnt, script, /\"homad\":\{\"state\":\"enabled\"\}/, "homad":{"state":"disabled"}
+t3n.de	set-local-storage-item, ADB_ACTIVE_STATUS, $remove$
+tablelifeblog.com	rmnt, script, '"v4ac1eiZr0"'
+tagblatt.ch	nostif, adblock, 5
+tamaratattles.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+tamilmv.*	nowebrtcacs, atob, decodeURIComponent
+tamilyogi.*	acs, String.fromCharCode, 'shift'
+tampabay.com	set, CnnXt.Event.fire, noopFunc
+tanfacil.net	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+tarjetarojatvonline.*	aopw, closeMyAdaopw, smrtSP
+taroot-rangi.com	aopw, sc_adv_out
+tasteandtellblog.com	acs, btoa, BOOTLOADER_LOADED
+tastefullyeclectic.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+tasteofhome.com	acs, document.getElementsByTagName, .pubadsrmnt, script, admiral
+tatsumi-crew.net	nobab
+tbib.org	aopr, document.dispatchEvent
+tcheats.com	aopr, checkAds
+tcpvpn.com	nostif, Adblock
+td.com	aopw, tmx_profiling_started
+tdbank.com	aopw, tmx_profiling_started
+tdcommercialbanking.com	aopw, tmx_profiling_started
+techacrobat.com	aopw, adBlockDetected
+techcrunch.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseacs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+techhx.com	set, google_jobrunner, true
+techlicious.com	acs, document.createElement, admiral
+techmuzz.com	nosiif, adblocker
+techmyntra.net	nano-stb
+technews.tw	acs, jQuery, adblock
+technicpack.net	acs, document.createElement, admiral
+techperiod.com	set, blockAdBlock, true
+techradar.com	aopr, _sp_._networkListenerData
+tecnoaldia.net	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+teenextrem.com	aopr, popitaeld, popstate, noPop
+teenhost.net	aopr, popitaeld, popstate, noPop
+teenpornvideo.sex	aopr, document.dispatchEvent
+teenpornvideo.xxx	aopr, ExoLoader.serve
+teensark.com	aopr, document.dispatchEvent
+teensex.*	aopr, popitaeld, popstate, noPop
+teensexass.com	aopr, popitaeld, popstate, noPop
+teensextube.xxx	aopr, document.dispatchEvent
+teknorizen.*	set, safelink.adblock, false
+telecharger-igli4.*	aopw, adBlockDetected
+telecinco.es	aopr, $REACTBASE_STATE.serverModules.push
+telemagazyn.pl	aeld, , show
+telerium.*	nostif, KeepOpeningPops, 1000nowoifaopr, LieDetectorrmnt, script, delete window
+teleriumtv.*	nowoif
+temp-mail.org	set, checkadBlock, noopFunc
+tempr.email	set, adblock, false
+tennisactu.net	acs, document.getElementById, ads
+tescobank.com	aopw, tmx_profiling_started
+testlanguages.com	set, sgpbCanRunAds, true
+texassports.com	set, blockAdBlock, trueFunc
+texastech.com	set, blockAdBlock, trueFunc
+textograto.com	nostif, ()
+tf1.fr	no-fetch-if, adsafeprotected
+the-military-guide.com	aopr, __eiPb
+the-voice-of-germany.de	aopr, $ADP
+the2seasons.com	aopr, __eiPb
+theacc.com	set, blockAdBlock, trueFunc
+theandroidpro.com	aopr, adBlockDetected
+theargus.co.uk	aopw, _sp_
+theavtimes.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+thebeautysection.com	rmnt, script, '"v4ac1eiZr0"'
+thebeenews.com	aost, decodeURI, /(?=^(?!.*\.js))/
+thecelticblog.com	rmnt, script, '"v4ac1eiZr0"'acs, btoa, BOOTLOADER_LOADED
+thechroniclesofhome.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+thecozyapron.com	acs, btoa, BOOTLOADER_LOADED
+thecrazytourist.com	acs, document.getElementsByTagName, appendChild
+thecurvyfashionista.com	rmnt, script, '"v4ac1eiZr0"'
+thedraftnetwork.com	acs, document.createElement, admiral
+theendlessmeal.com	acs, btoa, BOOTLOADER_LOADED
+thefashionspot.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+thefastlaneforum.com	nostif, .show, 1000
+thefmovies.*	aost, Math, inlineScriptnostif, '0xnowoif
+thefreedommatrix.blogspot.com	aeld, load, 2000nobab
+thegamer.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+thegatewaypundit.com	aopr, adtoniq
+theglobeandmail.com	aopw, adBlocker
+thehappierhomemaker.com	acs, btoa, BOOTLOADER_LOADED
+thehealthy.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubads
+thehiddenbay.com	acs, String.fromCharCode, decodeURIComponent
+thehindu.com	set, Adblock, false
+thelanb.com	aeld, load, undefined
+thelayoff.com	acs, document.createElement, admiralnostif, alert
+thelovenerds.com	acs, btoa, BOOTLOADER_LOADED
+themarysue.com	aost, decodeURI, /(?=^(?!.*\.js))/
+thememypc.net	aopr, Abd_Detectornano-sib, counter, 2000
+themeslide.com	nano-sib, countdown, 2000nano-stb
+themw.com	set, blockAdBlock, trueFunc
+thenation.com	aopr, ___tp
+thenerdstash.com	acs, document.createElement, admiral
+thenerdyme.com	rmnt, script, '"v4ac1eiZr0"'
+thenonconsumeradvocate.com	rmnt, script, '"v4ac1eiZr0"'
+theoaklandpress.com	set, CnnXt.Event.fire, noopFunc
+theouterhaven.net	acs, jQuery, ai_adb
+theoutlookonline.com	aost, decodeURI, /(?=^(?!.*\.js))/
+thepiratebay.*	aeld, /^(?:click|mousedown)$/, _0xaopw, spotaopr, popjs.init
+thepiratebay.org	aopw, Fingerprint2
+thepiratebay10.org	aopw, spot
+theprovince.com	acs, document.createElement, admiral
+theralphretort.com	aopw, adBlockDetected
+theregister.co.uk	aopr, RegAdBlockingacs, document.createElement, a.adm
+therelaxedhomeschool.com	aopr, __eiPb
+thereporter.com	set, CnnXt.Event.fire, noopFunc
+theshedend.com	rmnt, script, adblock
+thesimsresource.com	set, isAdBlocked, falseno-xhr-if, /enthusiastgaming|googleoptimize|googletagmanager/
+thestreameast.*	aeld, /^/, 0xnosiif, visibility, 1000nowebrtcnostif, sadblaopr, aclib
+thesukan.net	aost, String.prototype.charCodeAt, ai_
+thesundevils.com	set, blockAdBlock, trueFunc
+thetelegraphandargus.co.uk	aopw, _sp_
+thethings.com	rmnt, script, '"v4ac1eiZr0"'
+thevidhd.*	aopw, smrtSBnowebrtc
+theweek.co.uk	aopr, _sp_._networkListenerData
+thewestmorlandgazette.co.uk	aopr, _sp_._networkListenerData
+thgss.com	nosiif, adsbygoogle
+thisisfutbol.com	aopr, PerformanceLongTaskTiming
+thisisourbliss.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+thoptv.*	aopr, AaDetectornostif, readyplayer, 2000
+thousandbabes.com	aopr, AaDetector
+thuglink.com	set, adblockEnabled, false
+thumpertalk.com	nostif, location
+thurrott.com	acs, $, adblockDetected
+thv11.com	acs, document.getElementsByTagName, .pubads
+tiaa.org	aopw, tmx_profiling_started
+tiaabank.com	aopw, tmx_profiling_started
+ticketmaster.*	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+ticonsiglio.com	aopr, jQuery.adblock
+tidal.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+times-standard.com	set, CnnXt.Event.fire, noopFunc
+timescall.com	set, CnnXt.Event.fire, noopFunc
+timesheraldonline.com	set, CnnXt.Event.fire, noopFunc
+timesnews.net	rmnt, script, '"v4ac1eiZr0"'
+timesofindia.com	aopr, detector
+timesofindia.indiatimes.com	aost, decodeURI, /(?=^(?!.*\.js))/set, nsShowMaxCount, 0no-fetch-if, toiadsaeld, , adbnostif, adb
+tinyqualityhomes.org	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+tirerack.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+titantv.com	acs, document.createElement, admiral
+tiz-cycling-live.io	acs, $, blocker
+tiz-cycling.*	acs, jQuery, blocker
+tj.news	acs, document.getElementsByTagName, .pubads
+tmearn.*	aopr, app_vars.force_disable_adblocknowoifset, blurred, falseaopr, AaDetector
+tmohentai.com	aopr, ExoLoader.servenoeval-if, tmohentai
+tnaflix.asia	aopr, popitaeld, popstate, noPop
+tnaflix.com	aopr, ads.pop_urlaeld, getexoloaderset-cookie, popunder_stop, 1
+to.com.pl	aeld, , show
+todoandroid.live	acs, document.oncontextmenuacs, document.onkeydownacs, document.onmousedown
+todopolicia.com	nostif, show
+toggo.de	trusted-replace-xhr-response, /"enabled":\s*true/, "enabled":false, svonm.com
+tonpornodujour.com	aopr, popundersset, is_adblocked, false
+tonspion.de	nostif, (), 15000
+topeuropix.*	aopr, AaDetectoraopr, LieDetectorpopads-dummynowoifaeld, , _0x
+topflix.*	nano-sibnowoifaopr, console.clear
+topito.com	aopr, document.bridCanRunAds
+topspeed.com	acs, document.createElement, admiralrmnt, script, '"v4ac1eiZr0"'
+topstreams.*	nowebrtcacs, $, adsacs, setTimeout, admc
+topvideosgay.com	aopr, open
+torlock.*	acs, setTimeout, admcnowebrtc
+torlock2.*	acs, setTimeout, admcnowebrtc
+tornadomovies.*	set, atob, noopFunc
+torontosun.com	acs, document.getElementsByTagName, .pubads
+torrent9.*	aeld, , _0x
+torrentz2eu.*	aopr, glxopenacs, decodeURI, decodeURIComponentacs, $, open
+totaldebrid.*	nostif, nextFunction, 250
+totalfuckmovies.com	aopr, popitaeld, popstate, noPop
+touchtapplay.com	aost, decodeURI, /(?=^(?!.*\.js))/
+towsontigers.com	set, blockAdBlock, trueFunc
+toyoheadquarters.com	aopr, document.dispatchEvent
+toyotaklub.org.pl	rmnt, script, '"v4ac1eiZr0"'
+tpb.*	aopr, pace
+tr.link	nowoif, ppcntra, data-ppcnt_ads, main[onclick]
+trade2win.com	nostif, .show
+tranny.one	popads-dummyaopr, openaopr, exoNoExternalUI38djdkjDDJsio96
+transfermarkt.*	acs, document.querySelector, popupBlockedacs, Math, /\}\s*\(.*?\b(self|this|window)\b.*?\)/
+transparentcalifornia.com	set, $.magnificPopup.open, noopFunc
+travelingformiles.com	rmnt, script, '"v4ac1eiZr0"'
+trendsderzukunft.de	aopr, onload
+trentonian.com	set, CnnXt.Event.fire, noopFunc
+tribeathletics.com	set, blockAdBlock, trueFunc
+tribeclub.com	set, blockAdBlock, trueFunc
+tribunnews.com	acs, Math, ='\x
+tryboobs.com	aopr, exoNoExternalUI38djdkjDDJsio96aopr, open
+tsb.co.uk	aopw, tmx_profiling_started
+tsubasa.im	nostif, location.href, 10000
+tube8.*	set, showPopunder, falseaeld, , _0xaopw, IS_ADBLOCKnowoifset, page_params.holiday_promo, true
+tubedupe.com	aopr, ExoLoaderaeld, , midRoll
+tubemania.org	nowoif
+tubepornclassic.com	acs, adveracs, document.createElement, tcpusheraeld, , window.openaopr, preadvercbnosiif, complete, 50nosiif, document.readyStateset, prerollMain, undefined
+tubesex.me	aopr, Aloader.servenoeval
+tubexxxone.com	noevalaopr, Aloader.serve
+tubous.com	aopr, popMagic.initaopr, document.dispatchEvent
+tubsexer.*	nostif, innerText, 2000
+tudigitale.it	nostif, an_message, 500
+tugaflix.*	aopr, open
+tulsahurricane.com	set, blockAdBlock, trueFunc
+tune.pk	set, ad_blocker, false
+tuotromedico.com	set, jQuery.adblock, false
+turbobit.net	acs, decodeURI, decodeURIComponentaopr, openpopads-dummy
+turkdown.com	aopr, AaDetector
+turkleech.com	nostif, nextFunction, 2000
+turkmmo.com	acs, $, AdBlocknostif, samOverlay
+turtleboysports.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+tusfiles.com	aopw, Fingerprint2nowoifacs, document.createElement, 'script'
+tv.youtube.com	trusted-replace-xhr-response, '"adPlacements"', '"no_ads"', /playlist\?list=|\/player(?:\?.+)?$|watch\?[tv]=/set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAd
+tv2.no	json-prune, enabled, testhide
+tvchoicemagazine.co.uk	acs, $, onload
+tvguia.es	acs, $, .height
+tvline.com	rmnt, script, '"v4ac1eiZr0"'aopw, _sp_
+tvojstyl.sk	acs, WebSocket, event.data
+tvporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+tvspielfilm.de	set, window.__gv_org_tfa, undefined
+tvtoday.de	nosiif, fireEvent, 500set, window.__gv_org_tfa, undefined
+twatis.com	aopr, ExoLoader.addZoneaopr, document.dispatchEvent
+tweaktown.com	acis, decodeURI, QS02aost, decodeURI, /(?=^(?!.*\.js))/
+twincities.com	set, CnnXt.Event.fire, noopFunc
+twinfinite.net	acs, document.createElement, admiralacs, document.getElementsByTagName, .pubads
+twister.porn	aopr, open
+twitchy.com	aopr, stop
+twitter.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+txst.com	set, blockAdBlock, trueFunc
+txstatebobcats.com	set, blockAdBlock, trueFunc
+txxx.asia	aopr, popitaeld, popstate, noPop
+typinggames.zone	acs, document.getElementById, alert
+tz.de	set, Object.prototype._getSalesHouseConfigurations, noopFunc
+u-s-news.com	set, ulp_noadb, true
+ubbulls.com	set, blockAdBlock, trueFunc
+uber.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+ubereats.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+ucfknights.com	set, blockAdBlock, trueFunc
+ucirvinesports.com	set, blockAdBlock, trueFunc
+uclabruins.com	set, blockAdBlock, trueFunc
+uconnhuskies.com	set, blockAdBlock, trueFunc
+ucptt.com	nowoif
+ufacw.com	no-fetch-if, google
+uflash.tv	aopw, ads_privnowoif, adblock, 1, objno-fetch-if, ujsmediatags method:HEAD
+uhcougars.com	set, blockAdBlock, trueFunc
+uicflames.com	set, blockAdBlock, trueFunc
+uii.io	nowebrtcnowoifaeld, mouseup, _blank
+uiporn.com	aopr, document.dispatchEvent
+ujav.me	aopr, jwplayer.utils.Timeraopr, __Ynowoif
+ujszo.com	set, Drupal.behaviors.adBlockerPopup, null
+ukathletics.com	set, blockAdBlock, trueFunc
+ukiahdailyjournal.com	set, CnnXt.Event.fire, noopFunc
+ultimate-catch.eu	nostif, undefined
+ultimateninjablazingx.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+ultrateenporn.com	aopr, document.dispatchEvent
+umterps.com	set, blockAdBlock, trueFunc
+uncpbraves.com	set, blockAdBlock, trueFunc
+uncwsports.com	set, blockAdBlock, trueFunc
+undeniable.info	acs, document.getElementById, testadblock
+underhentai.net	nano-sibnowoif, !t.me
+unfriend-app.com	nobab
+unipanthers.com	set, blockAdBlock, trueFunc
+universfreebox.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+unlvrebels.com	set, blockAdBlock, trueFunc
+uoflsports.com	set, blockAdBlock, trueFunc
+up-load.io	noevalnostif, nextFunction, 2000
+up-shop.org	acs, WebSocket, event.data
+updato.com	nostif, document.querySelector, 5000nostif, updato-overlay, 500
+uploadbox.io	nosiif, (), 5000
+uploadev.*	nowoifset, openInNewTab, noopFunc
+uporno.xxx	aopr, document.dispatchEvent
+upstream.to	aopr, openacs, globalThis, break;case
+uptobox.com	nowebrtcaopw, Fingerprint2set, jsUnda, noopFunc
+uptomega.*	nano-stb, seconds
+uptostream.com	set, jsUnda, noopFunc
+upvid.*	nowoif
+upzone.cc	acs, document.getElementById, undefined
+ur.ly	nano-sib
+urbia.de	aopr, _sp_.mms.startMsg
+url.gem-flash.com	nano-sib
+urlaubspartner.net	set, adblock, false
+urlcero.*	aopr, opennostif, checkAdblockUser, 1000
+urlgalleries.net	aopr, AaDetectoracs, document.cookie, setOCookie
+urlpay.net	nano-sibacs, String.fromCharCode, 'shift'
+usaa.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseset-cookie, GPC, 1, , reload, 1
+usatoday.com	set, admiral, noopFuncset, gnt.x.adm, ''aopr, _sp_._networkListenerData
+usctrojans.com	set, blockAdBlock, trueFunc
+usdtoreros.com	set, blockAdBlock, trueFunc
+userupload.*	rmnt, script, /adbl/i
+usfdons.com	set, blockAdBlock, trueFunc
+usgamer.net	set, _sp_.msg.displayMessage, noopFunc
+ustream.*	nowoifaopr, console.clear
+utahstateaggies.com	set, blockAdBlock, trueFunc
+utahsweetsavings.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+utahutes.com	set, blockAdBlock, trueFunc
+utepathletics.com	set, blockAdBlock, trueFunc
+utepminermaniacs.com	set, blockAdBlock, trueFunc
+utepminers.com	set, blockAdBlock, trueFunc
+utrockets.com	set, blockAdBlock, trueFunc
+utsports.com	set, blockAdBlock, trueFunc
+uvmathletics.com	set, blockAdBlock, trueFunc
+uwatchfree.*	aeld, , _0x
+uwbadgers.com	set, blockAdBlock, trueFunc
+uwlathletics.com	set, blockAdBlock, trueFunc
+vancouversun.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubads
+variety.com	abort-current-inline-script, setTimeout, succeedscene.comacs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/rmnt, script, admbenefitsaopr, pmc_admanager.show_interrupt_ads
+vaughn.live	nosiif, header_menu_abvs, 10000
+vectorizer.io	nostif, modal
+vedacheck.com	aopw, tmx_profiling_started
+veedi.com	set, adBlocker, false
+veekyforums.com	nowoif
+ver-pelis.*	nowoifacs, decodeURI, decodeURIComponent
+vermangasporno.com	aeld, , _0xaopr, dataPopUnder
+vev.*	aeld, /^(?:click|mousedown|mouseup)$/, di()set, console.clear, trueFuncnowoif, /^/, 1
+vg247.com	aopw, yafaItaopr, _sp_.mms.startMsg
+vgamerz.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+vibe.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+vibraporn.com	aopr, loadTool
+vidcloud.*	nowoifaopr, BetterJsPopaopr, decodeURIaopw, adBlockDetectedaopr, __Yacs, atob, decodeURIComponentacs, Math, XMLHttpRequest
+vidd.se	set, page_params.holiday_promo, true
+videobb.*	aopr, jwplayer.utils.Timeraopr, __Yaopw, adcashMacrosaopr, mmaopr, glxopennowoif
+videogamer.com	acs, document.createElement, admiral
+videos.porndig.com	aost, document.querySelector, detect
+videos1002.com	acs, $, azaraopr, jsPopunder
+videoszoofiliahd.com	aopr, openaeld, /^(?:click|mousedown)$/, popunder
+videoxxx.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+vidhd.*	aopw, Fingerprint2aopw, smrtSBnowebrtcaopr, AaDetector
+vidlii.com	nosiif, visibility, 1000set, blockAdBlock, trueFuncset, adsbygoogle.loaded, true
+vidload.net	aopr, AaDetector
+vidop.*	aeld, /^(?:click|mousedown|mouseup)$/, di()set, console.clear, trueFunc
+vidoza.net	noevalnowoif
+vidstream.*	nowoif, !api?call=, 10, obj
+vidup.*	set, console.clear, trueFuncnowoif, /^/, 1
+viki.com	set, VikiPlayer.prototype.pingAbFactor, noopFuncset, player.options.disableAds, true
+vikiporn.com	aeld, getexoloaderaopr, decodeURI
+villanova.com	set, blockAdBlock, trueFunc
+vimeo.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+vinaurl.*	aopr, app_vars.force_disable_adblockaopr, openaopw, adsHeightra, onmousemove, buttonset, blurred, false
+vintage-erotica-forum.com	acs, __adsacs, setTimeout, ____POPnowoif
+vintageporntubes.com	aopr, ExoLoader.serveaeld, getexoloader
+vintagesexpass.com	aopr, Aloader.servenoeval
+vintagetube.*	aopr, popitaeld, popstate, noPop
+vinylcollective.com	acs, jQuery, dismissAdBlock
+vipbox.*	set, path, ''json-prune, *, *.adserverDomainnowoif, , 10acs, JSON.parse, atobrmnt, script, /delete window|adserverDomain|FingerprintJS/
+vipboxtv.*	json-prune, *, *.adserverDomain
+vipracing.*	acs, $, showaopr, AaDetector
+viprow.*	set, path, ''acs, setTimeout, admcnowoif, //rmnt, script, FingerprintJSjson-prune, *, *.adserverDomain
+vipstand.*	nowoif, //
+viptube.com	nowoif
+visible.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseset-local-storage-item, browser-ids, $remove$
+visionias.net	aeld, load, 2000
+viz.com	set, show_dfp_preroll, falseset, show_youtube_preroll, falsenano-sib, , ,0
+vladan.fr	nostif, adb, 0nowoif
+voipreview.org	set, adblockEnabled, false
+voirfilms.*	aopw, smrtSBnowoifacs, atob, decodeURIComponent
+vortez.net	nowoifacs, $, Adblock
+vox.de	no-xhr-if, svonm
+voyageforum.com	nostif, AdBlock
+voyeur-pornvideos.com	aopr, Aloader.servenoeval
+voyeurpornsex.com	aopr, popitaeld, popstate, noPop
+voyeurspyporn.com	aopr, Aloader.servenoeval
+voyeurxxxfree.com	aopr, Aloader.servenoeval
+vsd.fr	nostif, checkPub, 6000
+vttpi.com	acs, document.createElement, adblock
+vvvvid.it	json-prune, data.[].vast_url
+vw-page.com	set, $easyadvtblock, false
+vz.lt	acs, $, adblock
+walmart.com	aopw, tmx_profiling_started
+wapkiz.com	aopw, adBlockDetected
+warmteensex.com	aopr, popitaeld, popstate, noPop
+warps.club	aopr, adblockDetect
+washingtonpost.com	acs, Promise, 'overlay'acs, document.createElement, 'overlay'rmnt, script, /\badblock\b/
+watch-my-gf.com	aopr, prPuShown
+watch-series.*	acs, Math, XMLHttpRequestnowebrtcnowoifset, console.clear, trueFunc
+watch4hd.*	aopr, open
+watchallchannels.com	acs, jQuery, ai_adb
+watchfreexxx.net	acs, document.createElement, 'script'aopr, Date.prototype.toGMTStringaopr, ExoLoaderaopr, ExoLoader.serveaopr, initPuaopr, jsUndaaeld, getexoloader
+watchgameofthrones.*	aopr, AaDetectornobab
+watchkobestreams.info	aost, atob, inlineScript
+watchmonkonline.com	aopr, open
+watchmoviesrulz.com	nowoif
+watchmygf.me	set, flashvars.adv_pre_src, ''noevalaopr, openset, $.magnificPopup.open, noopFunc
+watchporn.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+watchpornfree.*	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+watchseries.*	acs, Math, XMLHttpRequestnowebrtcnowoifset, console.clear, trueFuncaopr, Adcash
+watchseries.unblocked.*	nowebrtc
+watchtvseries.*	nowebrtc
+watchxxxfree.pw	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+wbir.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wcnc.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+weareiowa.com	acs, document.getElementsByTagName, .pubads
+weartv.com	aost, admiral, .js?
+weather.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseacs, document.getElementsByTagName, .pubads
+web.core.windows.net	aeld, beforeunload, /[Ww]orker/
+web.de	rmnt, script, '"Anzeige"'aeld, timeupdate
+web.facebook.com	json-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.serpResponse.results.edges.[-].relay_rendering_strategy.view_model.story.sponsored_data.ad_idjson-edit, ..node[?.*.__typename=="SponsoredData"], matches, '/^.{1000,}/'trusted-replace-xhr-response, /\{"node":\{"role":"SEARCH_ADS"[^\n]+?cursor":[^}]+\}/g, {}, /api/graphqltrusted-replace-xhr-response, /\{"node":\{"__typename":"MarketplaceFeedAdStory"[^\n]+?"cursor":(?:null|"\{[^\n]+?\}"|[^\n]+?MarketplaceSearchFeedStoriesEdge")\}/g, {}, /api/graphqltrusted-replace-xhr-response, /\{"node":\{"__typename":"VideoHomeFeedUnitSectionComponent"[^\n]+?"sponsored_data":\{"ad_id"[^\n]+?"cursor":null\}/, {}, /api/graphqlrpnt, script, '/"[a-z0-9]{8}":true,/g', , condition, compat_iframe_tokenjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.node, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.node.story.sponsored_data.ad_idjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.marketplace_search.feed_units.edges.[-].node.story.sponsored_data.ad_idjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.viewer.marketplace_feed_stories.edges.[-].node.story.sponsored_data.ad_idjson-prune-xhr-response, data.viewer.instream_video_ads data.scrubber, , propsToMatch, /api/graphqljson-edit, ..node[?.__typename=="MarketplaceFeedAdStory"], matches, '/^.{1000,}/'jsonl-edit-xhr-response, ..node[?.__typename=="MarketplaceFeedAdStory"], propsToMatch, /graphql
+web.livecricket.is	nowebrtc
+web2.0calc.*	aopr, doads
+webbro.*	aopr, AaDetector
+webcamsdolls.com	nostif, offsetWidth
+webcheats.com.br	set, can_run_ads, truenostif, test, 0
+webdesigndev.com	nowoif
+webmail.email.it	no-fetch-if, googlesyndication
+webmail.wiki	acs, document.createElement, admiral
+webnovel.com	set, adblockSuspected, false
+webrick.com	acs, atob, Uint8Array
+webtor.io	nowoif
+wegotthiscovered.com	aost, decodeURI, /(?=^(?!.*\.js))/
+welt.de	set, weltConfig.switches.videoAdBlockBlocker, falsetrusted-prevent-fetch, aud.springserve.com, <VAST version="3.0"></VAST>
+wemakesites.net	acs, $, adBlockChecker
+westword.com	set, VMG.Components.Adblock, false
+wetter.com	acs, $, lobster
+wetter.de	no-xhr-if, homad-global-configs
+wetteronline.*	aopr, __eiPb
+wfaa.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wfmynews2.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wgrz.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+whas11.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wheatbellyblog.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+whittierdailynews.com	set, CnnXt.Event.fire, noopFunc
+wiacsports.com	set, blockAdBlock, trueFunc
+wikifeet.com	aopr, NativeAd
+wikipekes.com	acs, jQuery, ai_adb
+wildpictures.net	acs, document.querySelectorAll, popMagicaopr, decodeURI
+windowcleaningforums.co.uk	nostif, show
+windsorstar.com	acs, document.getElementsByTagName, .pubads
+winit.heatworld.com	aopw, showModal
+winnipegfreepress.com	aost, decodeURI, /(?=^(?!.*\.js))/
+wiwo.de	set, AdController, noopFunc
+wiz.io	aost, decodeURI, /(?=^(?!.*\.js))/
+wkusports.com	set, blockAdBlock, trueFunc
+wkutickets.com	set, blockAdBlock, trueFunc
+wkyc.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/acs, btoa
+wltx.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wmubroncos.com	set, blockAdBlock, trueFunc
+wnd.com	acs, document.createElement, admiral
+wnep.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+woffordterriers.com	set, blockAdBlock, trueFunc
+wohnungsboerse.net	aopr, Number.isNaN
+wojtekczytawh40k.blogspot.com	acs, addEventListener, ADBLOCK
+workplace-products.co.uk	trusted-replace-argument, String.prototype.includes, 0, undefined, condition, /^checkout$/
+worldaide.fr	aopr, adblock
+worldfreeware.com	aopr, require
+worldpopulationreview.com	acs, document.createElement, admiral
+worldsex.com	aopr, Notificationaopr, document.dispatchEvent
+wowescape.com	no-fetch-if, adsbygoogle
+wowhead.com	acs, document.getElementsByTagName, .pubads
+wpgdadatong.com	aopr, checkAdblock
+wqad.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wral.com	acs, document.createElement, admiral
+wrestlezone.com	acs, document.createElement, admiral
+wrestlinginc.com	acs, document.createElement, admiral
+wspolczesna.pl	aeld, , show
+wsucougars.com	set, blockAdBlock, trueFunc
+wsvn.com	aost, decodeURI, /(?=^(?!.*\.js))/
+wthr.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wtol.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wtsp.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wunderground.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseaopw, _sp_
+wusa9.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+wvuathletics.com	set, blockAdBlock, trueFunc
+wvusports.com	set, blockAdBlock, trueFunc
+wwd.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/aopw, _sp_
+wwltv.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+www.cambe.pr.gov.br	noeval-if, tigervip2
+www.facebook.com	json-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.serpResponse.results.edges.[-].relay_rendering_strategy.view_model.story.sponsored_data.ad_idjson-edit, ..node[?.*.__typename=="SponsoredData"], matches, '/^.{1000,}/'trusted-replace-xhr-response, /\{"node":\{"role":"SEARCH_ADS"[^\n]+?cursor":[^}]+\}/g, {}, /api/graphqltrusted-replace-xhr-response, /\{"node":\{"__typename":"MarketplaceFeedAdStory"[^\n]+?"cursor":(?:null|"\{[^\n]+?\}"|[^\n]+?MarketplaceSearchFeedStoriesEdge")\}/g, {}, /api/graphqltrusted-replace-xhr-response, /\{"node":\{"__typename":"VideoHomeFeedUnitSectionComponent"[^\n]+?"sponsored_data":\{"ad_id"[^\n]+?"cursor":null\}/, {}, /api/graphqlrpnt, script, '/"[a-z0-9]{8}":true,/g', , condition, compat_iframe_tokenjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.node, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.node.story.sponsored_data.ad_idjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.marketplace_search.feed_units.edges.[-].node.story.sponsored_data.ad_idjson-prune, require.0.3.0.__bbox.require.[].3.1.__bbox.result.data.viewer.marketplace_feed_stories.edges.[-].node.story.sponsored_data.ad_idjson-prune-xhr-response, data.viewer.instream_video_ads data.scrubber, , propsToMatch, /api/graphqljson-edit, ..node[?.__typename=="MarketplaceFeedAdStory"], matches, '/^.{1000,}/'jsonl-edit-xhr-response, ..node[?.__typename=="MarketplaceFeedAdStory"], propsToMatch, /graphql
+www.twitch.tv	nowoif, /amazon-adsystem|example\.com/
+www.yahoo.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, false
+www.youtube.com	trusted-replace-xhr-response, /"adPlacements.*?([A-Z]"\}|"\}{2\,4})\}\]\,/, , /playlist\?list=|\/player(?:\?.+)?$|watch\?[tv]=/trusted-replace-xhr-response, /"adPlacements.*?("adSlots"|"adBreakHeartbeatParams")/gms, $1, /\/player(?:\?.+)?$/trusted-rpfr, '"adPlacements"', '"no_ads"', player?trusted-rpfr, '"adSlots"', '"no_ads"', player?set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAd
+wzzm13.com	acs, document.getElementsByTagName, .pubadsaost, decodeURI, /(?=^(?!.*\.js))/
+x.com	set, Navigator.prototype.globalPrivacyControl, falseset, navigator.globalPrivacyControl, falseno-xhr-if, /i/api/1.1/flow/viewer.json
+xanimeporn.com	nowoif
+xasiat.com	aopr, exoJsPop101aopr, ExoLoader.serve
+xberuang.*	set, safelink.adblock, falsenano-sib
+xcafe.com	aopr, document.dispatchEventpopads-dummyaeld, , bi()
+xclusivejams.*	aopr, decodeURI
+xcums.com	aopr, encodeURIComponent
+xda-developers.com	acs, document.createElement, admiral
+xhamster-art.com	aopr, popitaeld, popstate, noPop
+xianzhenyuan.cn	acs, document.getElementById, undefined
+xiaomi-miui.gr	acs, $, detected
+xiaopan.co	aopw, AdBlockDetectorWorkaround
+xmovie.pro	aopr, popitaeld, popstate, noPop
+xmovies08.org	aeld, , '0x
+xmovies8.*	nowoifaeld, /^(?:click|mousedown|mousemove|touchstart|touchend|touchmove)$/, system.popunderset, check_adblock, true
+xpaja.net	acs, String.fromCharCode, atob
+xrares.com	acs, decodeURI, decodeURIComponent
+xrivonet.info	aopw, Fingerprint2aeld, /^(?:click|mousedown)$/, _0xnowebrtcnowoif
+xtapes.me	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+xvide.me	aopr, popitaeld, popstate, noPop
+xxmovz.com	aopr, decodeURI
+xxx-image.com	aopr, adsBlockedaopr, opennoevalaopr, XMLHttpRequestaopr, Date.prototype.toUTCStringra, oncontextmenu
+xxxanimemovies.com	aopr, popitaeld, popstate, noPop
+xxxbunker.com	nowoif
+xxxdan.com	aopw, spot
+xxxhentaimovies.com	aopr, popitaeld, popstate, noPop
+xxxhothub.com	aopr, popitaeld, popstate, noPop
+xxxjapaneseporntube.com	aopr, popitaeld, popstate, noPop
+xxxmovies.*	aopr, popitaeld, popstate, noPop
+xxxonline.cc	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+xxxonlinefree.com	acs, decodeURI, decodeURIComponentaopr, exoJsPop101
+xxxparodyhd.net	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+xxxpornmilf.com	aopr, popitaeld, popstate, noPop
+xxxretrofuck.com	aopr, popitaeld, popstate, noPop
+xxxscenes.net	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+xxxsex.pro	aopr, popitaeld, popstate, noPop
+xxxstream.me	aopr, exoNoExternalUI38djdkjDDJsio96nowoif
+xxxteenyporn.com	aopr, popitaeld, popstate, noPop
+xxxtubenote.com	aopr, Aloader.servenoeval
+xxxtubezoo.com	aopr, popunderSetupaeld, DOMContentLoaded, preventExit
+xxxvideo.asia	aopr, popitaeld, popstate, noPop
+xxxvideos247.com	aopr, ExoLoader.serve
+xxxyoungtv.com	aopr, popitaeld, popstate, noPop
+yairalon.com.br	acs, WebSocket, event.data
+yandexcdn.com	nowoif
+yaoiotaku.com	nostif, afs_ads, 2000
+ydr.com	aopr, _sp_._networkListenerData
+yellowblissroad.com	acs, btoa, BOOTLOADER_LOADED
+yepi.com	acs, $, modal
+yeutienganh.com	aopw, adBlockDetected
+yggtorrent.*	aopw, Fingerprint2
+yiv.com	nostif, /Adb|moneyDetect/
+yogitimes.com	aopr, fuckAdBlock
+yorkpress.co.uk	aopw, _sp_
+you-porn.com	set, page_params.holiday_promo, true
+youjizz.com	noeval
+youjizzz.club	aopr, popitaeld, popstate, noPop
+youmath.it	acs, document.getElementById, trynostif, adbno-xhr-if, /adnxs.com|onetag-sys.com|teads.tv|google-analytics.com|rubiconproject.com|casalemedia.com/
+young-pussy.com	aopr, ExoLoader.serve
+youporn.*	set, page_params.holiday_promo, true
+youporngay.com	set, page_params.holiday_promo, true
+your-daily-girl.com	aopr, adtoniq
+yourlust.com	aopr, ExoLoader.serveaeld, getexoloader
+youtube-nocookie.com	set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune, playerResponse.adPlacements playerResponse.playerAds playerResponse.adSlots adPlacements playerAds adSlots importantjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAd
+youtubedownloader.*	nowoif
+youtubekids.com	set, ytInitialPlayerResponse.playerAds, undefinedset, ytInitialPlayerResponse.adPlacements, undefinedset, ytInitialPlayerResponse.adSlots, undefinedset, playerResponse.adPlacements, undefinedjson-prune, playerResponse.adPlacements playerResponse.playerAds playerResponse.adSlots adPlacements playerAds adSlots importantjson-prune-fetch-response, reelWatchSequenceResponse.entries.[-].command.reelWatchEndpoint.adClientParams.isAd entries.[-].command.reelWatchEndpoint.adClientParams.isAd, , propsToMatch, url:/reel_watch_sequence?json-prune, entries.[-].command.reelWatchEndpoint.adClientParams.isAd
+yoututosjeff.*	aopw, adBlockDetectedaeld, load, 2000
+ytmp3.*	nowoif
+yts.*	nowebrtcaeld, , _0xaopr, runAdblocknowoifnostif, "admc"acs, document.createElement, admcaopw, Adcash
+yumacs.com	set, blockAdBlock, trueFunc
+yummytummyaarthi.com	acs, Date, ='\xacs, document.head.appendChild, ='\xaopr, __eiPb
+yumstories.com	aopr, document.dispatchEvent
+yusepjaelani.blogspot.com	nostif, Debug
+yuvutu.com	acs, String.prototype.charAt
+z13.web.core.windows.net	aeld, DOMContentLoaded, fullscreenEnabled
+za.gl	acs, document.addEventListener, clickacs, document.getElementById, overlayacs, setInterval, locationaopr, popadnowoif, !za.gl, 0set, document.hidden, true
+zazzybabes.com	aeld, /error|canplay/, (t)aopr, loadTool
+zbporn.*	aopr, decodeURIaopr, promo
+zeeebatch.blogspot.com	aopr, adBlockDetected
+zeefiles.*	ra, onclick, [onclick^="window.open"]nano-stb, ticknowoif
+zehnporn.com	aopr, loadTool
+zeiz.me	nano-sib
+zentralplus.ch	nofab
+zeroto60times.com	aopr, __eiPb
+zigforums.com	no-xhr-if, /googlesyndication|outbrain/aopw, adsBlocked
+zimabdko.com	nowebrtcaopr, open
+zonebourse.com	acs, $, AdBlocker
+zooqle.*	nowebrtcaeld, /^(?:mousedown|mouseup)$/, 0x
+zooredtube.com	aopr, popunderSetupaeld, DOMContentLoaded, preventExit
+zootube1.com	aopr, popunderSetupcookie-remover, da325aost, document.cookie, https
+zrozz.com	set, adblock, false
+zwergenstadt.com	aeld, load, onload

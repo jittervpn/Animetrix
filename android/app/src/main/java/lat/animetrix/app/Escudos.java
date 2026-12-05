@@ -31,8 +31,9 @@ final class Escudos {
     private Escudos() {}
 
     private static volatile boolean listo;
-    private static byte[] hosts, malware, excepciones, cosmeticos, patronesBlob;
-    private static int[] hostsIdx, malwareIdx, excepcionesIdx, cosmeticosIdx;
+    private static byte[] hosts, malware, excepciones, cosmeticos, patronesBlob, scriptlets;
+    private static int[] hostsIdx, malwareIdx, excepcionesIdx, cosmeticosIdx, scriptletsIdx;
+    private static String libreria = "";
     /** token → posiciones (en patronesBlob) de las reglas con ese token; negativas = excepción. */
     private static Map<String, int[]> patrones;
     private static final ConcurrentHashMap<Integer, Pattern> compiladas = new ConcurrentHashMap<>();
@@ -46,12 +47,13 @@ final class Escudos {
         Thread t = new Thread(() -> {
             try {
                 byte[] h = leer(app, "hosts.txt"), m = leer(app, "malware.txt"), e = leer(app, "excepciones.txt");
-                byte[] co = leer(app, "cosmeticos.txt"), pa = leer(app, "patrones.txt");
-                int[] hi = indice(h), mi = indice(m), ei = indice(e), ci = indice(co);
+                byte[] co = leer(app, "cosmeticos.txt"), pa = leer(app, "patrones.txt"), sl = leer(app, "scriptlets.txt");
+                int[] hi = indice(h), mi = indice(m), ei = indice(e), ci = indice(co), si = indice(sl);
                 Map<String, int[]> pm = indicePatrones(pa);
                 synchronized (Escudos.class) {
                     hosts = h; hostsIdx = hi; malware = m; malwareIdx = mi; excepciones = e; excepcionesIdx = ei;
                     cosmeticos = co; cosmeticosIdx = ci; patronesBlob = pa; patrones = pm;
+                    scriptlets = sl; scriptletsIdx = si;
                     try { version = new String(leer(app, "version.txt"), StandardCharsets.UTF_8).trim(); } catch (Exception ignored) {}
                     listo = true;
                 }
@@ -62,6 +64,46 @@ final class Escudos {
     }
 
     static boolean listo() { return listo; }
+
+    /** Librería de scriptlets (assets/escudos/scriptlets.js) para inyectar al inicio de cada marco. */
+    static String libreria(Context c) {
+        if (libreria.isEmpty()) {
+            try { libreria = new String(leer(c.getApplicationContext(), "scriptlets.js"), StandardCharsets.UTF_8); } catch (Exception ignored) {}
+        }
+        return libreria;
+    }
+
+    /**
+     * Respuesta para un marco de otro sitio: {"css": "...", "sl": ["aopr, x", ...], "p": 1}.
+     * "sl" son los scriptlets de uBlock para ese sitio (y sus dominios padres, y "sitio.*");
+     * "p" = estamos en el reproductor: ese sitio no puede abrir ventanas.
+     */
+    static String reglasJson(String host, boolean enReproductor) {
+        org.json.JSONObject o = new org.json.JSONObject();
+        try {
+            if (listo && host != null && !host.isEmpty() && host.length() <= 253) {
+                String h = host.toLowerCase(Locale.ROOT);
+                String css = css(h);
+                if (!css.isEmpty()) o.put("css", css);
+                org.json.JSONArray sl = new org.json.JSONArray();
+                java.util.LinkedHashSet<String> vistos = new java.util.LinkedHashSet<>();
+                for (String d = h; d != null; d = padre(d)) {
+                    agregar(vistos, valor(scriptlets, scriptletsIdx, d));
+                    int punto = d.lastIndexOf('.');
+                    if (punto > 0) agregar(vistos, valor(scriptlets, scriptletsIdx, d.substring(0, punto) + ".*"));
+                }
+                for (String r : vistos) sl.put(r);
+                if (sl.length() > 0) o.put("sl", sl);
+            }
+            if (enReproductor) o.put("p", 1);
+        } catch (Exception ignored) {}
+        return o.toString();
+    }
+
+    private static void agregar(java.util.Set<String> out, String reglas) {
+        if (reglas == null) return;
+        for (String r : reglas.split("\u001f")) if (!r.isEmpty()) out.add(r);
+    }
     static String version() { return version; }
 
     /**

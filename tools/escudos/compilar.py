@@ -12,6 +12,8 @@ Salida (una entrada por línea, UTF-8):
   excepciones.txt dominios permitidos (@@||dominio^ y los propios de Animetrix)
   patrones.txt    <token>\t<regex> (bloqueo) o !<token>\t<regex> (excepción) para reglas con ruta
   cosmeticos.txt  <dominio>\t<selector CSS>, ... (elementos a ocultar en ese sitio)
+  scriptlets.txt  <dominio>\t<regla>\x1f<regla>... (scriptlets de uBlock/Brave: desactivan el código de los
+                  anuncios —popunders, enlaces directos, ventanas— dentro de ese sitio)
   version.txt     fecha y cantidad de reglas
 Si una lista no se puede descargar, se sigue con las demás (y si fallan todas, no se toca nada).
 """
@@ -104,11 +106,22 @@ def token_de(cuerpo):
 def compilar(textos):
     hosts, malware, excep = set(), set(), set(PERMITIDOS)
     patrones, cosm = [], {}
+    sl, sl_exc = {}, {}
     for nombre, (tipo, texto) in textos.items():
         for linea in texto.splitlines():
             l = linea.strip()
             if not l or l[0] in '![' or l.startswith('#'):
                 # Formato hosts (0.0.0.0 dominio) por si alguna lista lo usa.
+                continue
+            # --- Scriptlets: dominio1,dominio2##+js(nombre, arg1, arg2)  /  dominio#@#+js(...) = excepción
+            m = re.match(r'^([^#]*)#(@?)#\+js\((.*)\)$', l)
+            if m:
+                doms, ex, cuerpo = m.groups()
+                if not doms: continue          # genéricos: no se usan (podrían romper reproductores)
+                for d in doms.split(','):
+                    d = d.strip().lower()
+                    if not d or d[0] in '~!' or '/' in d: continue
+                    (sl_exc if ex else sl).setdefault(d, []).append(cuerpo.strip())
                 continue
             # --- Ocultar elementos: dominio1,dominio2##selector
             if '##' in l and '#@#' not in l and '##+js' not in l and '##^' not in l:
@@ -151,7 +164,12 @@ def compilar(textos):
     for p in PERMITIDOS:
         hosts = {h for h in hosts if h != p and not h.endswith('.' + p)}
         malware = {h for h in malware if h != p and not h.endswith('.' + p)}
-    return hosts, malware, excep, sorted(set(patrones)), cosm
+    for d, ex in sl_exc.items():
+        if d not in sl: continue
+        if '' in ex: del sl[d]; continue    # #@#+js() desactiva todos los scriptlets del sitio
+        sl[d] = [c for c in sl[d] if c not in ex]
+    sl = {d: list(dict.fromkeys(v)) for d, v in sl.items() if v}
+    return hosts, malware, excep, sorted(set(patrones)), cosm, sl
 
 def main():
     args = sys.argv[1:]
@@ -169,7 +187,7 @@ def main():
         if t: textos[nombre] = (tipo, t)
     if not textos:
         print('Ninguna lista disponible: se dejan los filtros que ya estaban.'); return
-    hosts, malware, excep, patrones, cosm = compilar(textos)
+    hosts, malware, excep, patrones, cosm, sl = compilar(textos)
     os.makedirs(salida, exist_ok=True)
     def escribir(n, lineas):
         with open(os.path.join(salida, n), 'w', encoding='utf-8') as f:
@@ -179,9 +197,11 @@ def main():
     escribir('excepciones.txt', sorted(excep))
     escribir('patrones.txt', patrones)
     escribir('cosmeticos.txt', [d + '\t' + ','.join(sorted(s)) for d, s in sorted(cosm.items())])
+    escribir('scriptlets.txt', [d + '\t' + '\x1f'.join(v) for d, v in sorted(sl.items()) if '\n' not in ''.join(v)])
     info = {'fecha': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d'), 'listas': sorted(textos),
             'hosts': len(hosts), 'malware': len(malware), 'excepciones': len(excep),
-            'patrones': len(patrones), 'sitios_cosmeticos': len(cosm)}
+            'patrones': len(patrones), 'sitios_cosmeticos': len(cosm),
+            'sitios_scriptlets': len(sl), 'scriptlets': sum(len(v) for v in sl.values())}
     escribir('version.txt', [json.dumps(info, ensure_ascii=False)])
     print(json.dumps(info, ensure_ascii=False))
 
