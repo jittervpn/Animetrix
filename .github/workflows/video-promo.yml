@@ -1,0 +1,22 @@
+name: Video promocional (capturas + voz)
+# Rama temporal: filma la app real y genera la voz del video. No publica nada.
+on:
+  push:
+    branches: [video-promo]
+permissions:
+  contents: read
+jobs:
+  capturas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python capturar.py
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install piper-tts && sudo apt-get install -y ffmpeg >/dev/null
+      - run: ./voz.sh
