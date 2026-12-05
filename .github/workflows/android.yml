@@ -94,6 +94,23 @@ jobs:
           path: dist/
           retention-days: 30
 
+      # Pruebas de otras ramas (a mano): enlace fijo de descarga, sin avisar a los usuarios.
+      # https://github.com/jittervpn/Animetrix/releases/download/app-prueba/Animetrix-prueba.apk
+      # Es una "pre-release": no cuenta como la última versión, así que la app no la ofrece como actualización.
+      - name: Publicar APK de prueba
+        if: env.SIGNING == 'permanente' && github.ref != 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp dist/Animetrix.apk dist/Animetrix-prueba.apk
+          if ! gh release view app-prueba >/dev/null 2>&1; then
+            gh release create app-prueba --prerelease --latest=false --target "$GITHUB_SHA" \
+              --title "Animetrix (prueba, sin publicar)" \
+              --notes "APK de prueba de una rama: no se ofrece como actualización a los usuarios."
+          fi
+          gh release upload app-prueba dist/Animetrix-prueba.apk --clobber
+          echo "Prueba (${GITHUB_REF_NAME}, v1.2.${{ github.run_number }}): https://github.com/${GITHUB_REPOSITORY}/releases/download/app-prueba/Animetrix-prueba.apk"
+
       - name: Publicar en Releases
         if: env.SIGNING == 'permanente' && github.ref == 'refs/heads/main'   # solo APK con la firma oficial y desde main (las pruebas de otras ramas no se publican)
         env:
