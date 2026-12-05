@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Degradado vertical de la pantalla de carga (oscuro → superficie → oscuro) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient android:angle="270" android:startColor="@color/studio_bg" android:centerColor="@color/studio_surface" android:endColor="@color/studio_bg" />
+</shape>

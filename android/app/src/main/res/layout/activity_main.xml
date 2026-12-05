@@ -37,74 +37,119 @@
         android:progressTint="@color/acc"
         android:progressBackgroundTint="@android:color/transparent" />
 
-    <!-- Pantalla de carga (se ve hasta que la primera pantalla está lista) -->
+    <!-- Pantalla de carga (se ve hasta que la primera pantalla está lista) — diseño de la app de Android Studio -->
     <LinearLayout
         android:id="@+id/loader"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/bg"
-        android:gravity="center"
-        android:orientation="vertical">
-
-        <ImageView
-            android:layout_width="112dp"
-            android:layout_height="112dp"
-            android:src="@mipmap/ic_launcher_round"
-            android:contentDescription="@null" />
-
-        <ProgressBar
-            style="@android:style/Widget.Material.ProgressBar.Small"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:layout_marginTop="28dp"
-            android:indeterminateTint="@color/acc" />
-    </LinearLayout>
-
-    <!-- Pantalla sin conexión -->
-    <LinearLayout
-        android:id="@+id/offline"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:background="@color/bg"
+        android:background="@drawable/bg_studio"
         android:gravity="center"
         android:orientation="vertical"
-        android:padding="32dp"
-        android:visibility="gone">
+        android:padding="24dp">
 
         <ImageView
-            android:layout_width="88dp"
-            android:layout_height="88dp"
-            android:src="@mipmap/ic_launcher_round"
-            android:contentDescription="@null" />
+            android:id="@+id/loader_logo"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:background="@drawable/logo_round"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/logo_studio"
+            android:contentDescription="@string/app_name" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="@string/offline_title"
-            android:textColor="@color/text"
-            android:textSize="22sp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/outfit"
+            android:text="@string/app_name"
+            android:textColor="@color/studio_text"
+            android:textSize="28sp"
             android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:fontFamily="@font/outfit"
+            android:letterSpacing="0.04"
+            android:text="@string/studio_name"
+            android:textColor="@color/studio_cyan"
+            android:textSize="14sp" />
+
+        <ProgressBar
+            style="@android:style/Widget.Material.ProgressBar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginTop="16dp"
+            android:indeterminateTint="@color/studio_crimson" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/loading_animetrix"
+            android:textColor="@color/studio_muted"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Pantalla sin conexión — diseño de la app de Android Studio -->
+    <LinearLayout
+        android:id="@+id/offline"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/studio_bg"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <FrameLayout
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/offline_circle">
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_cloud_off"
+                android:contentDescription="@null" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/outfit"
+            android:gravity="center"
+            android:text="@string/offline_title"
+            android:textColor="@color/studio_text"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
             android:gravity="center"
             android:text="@string/offline_text"
-            android:textColor="@color/muted"
+            android:textColor="@color/studio_muted"
             android:textSize="15sp" />
 
         <Button
             android:id="@+id/retry"
             android:layout_width="wrap_content"
             android:layout_height="52dp"
-            android:layout_marginTop="24dp"
-            android:background="@drawable/btn_acc"
-            android:paddingHorizontal="32dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/btn_studio"
+            android:drawableStart="@drawable/ic_refresh"
+            android:drawablePadding="8dp"
+            android:fontFamily="@font/outfit"
+            android:paddingHorizontal="28dp"
             android:text="@string/retry"
             android:textAllCaps="false"
-            android:textColor="#0B0D05"
+            android:textColor="@color/studio_text"
             android:textSize="16sp"
             android:textStyle="bold" />
     </LinearLayout>

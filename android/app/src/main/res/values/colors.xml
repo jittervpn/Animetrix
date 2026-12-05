@@ -5,4 +5,11 @@
     <color name="acc">#C8FF2E</color>
     <color name="text">#EEF0F6</color>
     <color name="muted">#8E95A9</color>
+    <!-- Colores de la app de Android Studio (pantallas de carga y sin conexión) -->
+    <color name="studio_bg">#080A16</color>
+    <color name="studio_surface">#111426</color>
+    <color name="studio_crimson">#FF2E54</color>
+    <color name="studio_cyan">#00E5FF</color>
+    <color name="studio_text">#F5F7FF</color>
+    <color name="studio_muted">#9BA3C2</color>
 </resources>
