@@ -11,14 +11,14 @@ for v in es_MX-claude-high es_AR-daniela-high; do
 done
 ls -la
 i=0
-while IFS= read -r line; do
+while IFS= read -r line <&3; do
   [ -z "$line" ] && continue
   i=$((i+1))
   for v in es_MX-claude-high es_AR-daniela-high; do
     echo "$line" | python3 -m piper -m "$v.onnx" -f "l${i}-${v}.wav" --length-scale 0.92 --sentence-silence 0.1 2>/dev/null \
       || echo "$line" | piper --model "$v.onnx" --output_file "l${i}-${v}.wav" --length_scale 0.92
-    ffmpeg -loglevel error -y -i "l${i}-${v}.wav" -c:a libmp3lame -b:a 128k "l${i}-${v}.mp3"
+    ffmpeg -nostdin -loglevel error -y -i "l${i}-${v}.wav" -c:a libmp3lame -b:a 128k "l${i}-${v}.mp3"
     echo "DUR l${i}-${v} $(ffprobe -v error -show_entries format=duration -of csv=p=0 "l${i}-${v}.mp3")"
-    b64=$(base64 -w0 "l${i}-${v}.mp3"); echo "AUD l${i}-${v} $b64"
+    base64 -w0 "l${i}-${v}.mp3" | fold -w 40000 | sed "s/^/AUD l${i}-${v} /"
   done
-done < ../guion.txt
+done 3< ../guion.txt
