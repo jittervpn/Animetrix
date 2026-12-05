@@ -210,10 +210,8 @@
 %2fopen	%2fopen\.aspx%3f
 %2frw%2fbeacon	%2frw%2fbeacon_
 000webhost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?000webhost\.com/images/banners/
-003165d250bb	/config\?key=d35e161b\-abb4\-4949\-b523\-003165d250bb
 01net	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?01net\.com/track/
 024569284e	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?camcaps\.io/024569284e\.php
-0311104f6b606e1ad6e4eaeb8aa6336c	/wp\-content/uploads/siteground\-optimizer\-assets/siteground\-optimizer\-combined\-js\-0311104f6b606e1ad6e4eaeb8aa6336c\.js
 07c225f3	\$popup,domain=07c225f3\.online\|content\-loader\.com\|css\-load\.com\|html\-load\.cc\|html\-load\.com\|img\-load\.com
 0calc	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web2\.0calc\..*/.*/
 0eckuwtxfr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xmilf\.com/0eckuwtxfr/
@@ -224,7 +222,6 @@
 0ldbu6cv0mz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wccftech\.com/0ldbu6cv0mz\.js
 0pixel	/0pixel\.php\?
 0rechner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web2\.0rechner\.de/.*/
-0wa0rni0ng0	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/0wa0rni0ng0\.mp3
 102	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?34\.102\.137\.201(?:[^a-z0-9_.%-]|$)
 10341xh50yz21mhhydueu4m5wad	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ebaystatic\.com/rs/v/10341xh50yz21mhhydueu4m5wad\.js
 104	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?104\.com\.tw/log/
@@ -258,7 +255,6 @@
 109	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?23\.109\.82\.
 109	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?23\.109\.87\.
 109	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?23\.109\.87\.123(?:[^a-z0-9_.%-]|$)
-109	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?23\.109\.87\.170(?:[^a-z0-9_.%-]|$)
 11st	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?11st\.co\.kr/st/
 120	/120\-600\-
 120	/120\-600\.
@@ -327,7 +323,6 @@
 162	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?162\.252\.214\.4(?:[^a-z0-9_.%-]|$)
 162	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?77\.162\.125\.199(?:[^a-z0-9_.%-]|$)
 163	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?163\.com/sn\.gif\?
-164	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?164\.132\.74\.156(?:[^a-z0-9_.%-]|$)
 164	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?23\.83\.67\.164(?:[^a-z0-9_.%-]|$)
 167	^167\.206\.10\.148(?:[^a-z0-9_.%-]|$)
 167	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?167\.206\.10\.148(?:[^a-z0-9_.%-]|$)
@@ -433,7 +428,6 @@
 232	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?35\.232\.188\.118(?:[^a-z0-9_.%-]|$)
 238	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?35\.238\.205\.163(?:[^a-z0-9_.%-]|$)
 239	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?35\.239\.57\.233(?:[^a-z0-9_.%-]|$)
-241	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?91\.241\.60\.117(?:[^a-z0-9_.%-]|$)
 24live	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?24live\.com/api/ads
 250	_ad_250\.
 27m703hm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?studocu\.com/27m703hm/init\.js
@@ -702,7 +696,6 @@
 728x90	_728x90\.
 728x90	_728x90_
 729x91	\-729x91\-
-749543d28fe1	/config\?key=6922a2c8\-d1e9\-43be\-b201\-749543d28fe1
 750	/750\-100\.
 750	/750_150\.
 750x100	/750x100\.
@@ -720,17 +713,14 @@
 800x100	_800x100\.
 800x160	/800x160/.*
 800x80	_800x80_
-80affa3aj0al	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xn\-\-80affa3aj0al\.xn\-\-80asehdb(?:[^a-z0-9_.%-]|$)
 80x468	/80x468_
 87sduif98q3rijax	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?booking\.com/87sduif98q3rijax
 8boobs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?8boobs\.com/flr\.js
-8cjknac3yxdqk4	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hkdk\.events/8cjknac3yxdqk4(?:[^a-z0-9_.%-]|$)
 8f96b1247cf4359f8fec	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d3nn82uaxijpm6\.cloudfront\.net/8f96b1247cf4359f8fec\.js
 8g4h3mhm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?uqload\.vc/7g6m8/8g4h3mhm\.js
 8kl7mzfgy6	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inporn\.com/8kl7mzfgy6
 8muses	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?8muses\.com/banner/
 900x100	\.900x100\.
-916391647955279943	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.discordapp\.com/attachments/916391647955279943/.*(?:[^a-z0-9_.%-]|$)
 960	/960_60_
 970x170	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?javhd\.com/sb/javhd\-970x170\.jpg
 980x60	\-980x60\-
@@ -742,9 +732,7 @@ a02342	://a02342\.
 a2d	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?p\.a2d\.io/plx\.js
 a78bc9401d16	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?imgdrive\.net/a78bc9401d16\.js
 aachener	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?aachener\-zeitung\.de/zva/drive\.js
-aanoitmessure	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.ap\-northeast\-1\.amazonaws\.com/ongoing\.com/aanoitmessure/index\.html(?:[^a-z0-9_.%-]|$)
 abc	/abc\.gif\?
-abceffgh	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?phpstat\.cntcm\.com\.cn/phpstat/count/abceffgh/abceffgh\.js(?:[^a-z0-9_.%-]|$)
 abema	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?abema\-tv\.com/v1/stats/
 ablincoln	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vimeo\.com/ablincoln/
 about	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?about\.me/track\?
@@ -1021,8 +1009,6 @@ advanced	/advanced\-ads\-sticky\-ads/assets/dist/sticky\.js
 advanced	/advanced\-ads\-tracking/assets/.*
 advanced	/advanced\-ads\-tracking/assets/dist/delayed\.js
 advanced	/advanced\-ads\-tracking/assets/dist/tracking\.js
-advanced	/wp\-content/plugins/advanced\-user\-manager/aum\-script\.js
-advanced	/wp\-content/plugins/advanced\-widget\-manage/awm\-script\.js
 advancedmp3players	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?advancedmp3players\.co\.uk/themes/basic/js/analytics\.js
 advantage	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.jsdelivr\.net/npm/@get\-advantage/advantage
 advbanner	/advbanner\.frontend\.js
@@ -1049,7 +1035,6 @@ advertisingwebrenderer	/umd/advertisingwebrenderer\.min\.js
 advertisment	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redtube\.fm/advertisment\.htm
 adverts	/mol\-adverts\-delayed\.js
 advgo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?advgo\.net/hits/
-advgroup	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?upload\.advgroup\.ru/mvwwie4h
 advnew	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?4rfv\.co\.uk/advnew/
 advrotator	/advrotator_banner_largo\.htm
 advrotator	/js/advrotator\.js
@@ -1180,9 +1165,6 @@ aktracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?adnkronos\.com/aktracking_isf\.js
 alaskaair	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?alaskaair\.com/alxmt4ma/init\.js
 albumview	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?imgur\.com/albumview\.gif\?
 alcmpn	\.alcmpn\.com/
-alert	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?r2\.dev/_fm7\-alert\.mp3
-alertmicrosoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurewebsites\.net/alertmicrosoft\.mp3
-alertmicrosoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/.*/alertmicrosoft\.mp3
 alexia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x1hub\.com/alexia_anders_jm\.gif
 alfalfalfa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?disquscdn\.com/next/embed/alfalfalfa\.
 alfemminile	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?alfemminile\.com/logpix\.php
@@ -1205,7 +1187,6 @@ aliyuncs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?aliyuncs\.com/r\.png
 allaboutberlin	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allaboutberlin\.com/whoisthere\.js
 allanalpass	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allanalpass\.com/track/
 allbbwcams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allbbwcams\.com/api/metrics
-allbikesputte	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allbikesputte\.be/sumconfirm\.php/
 allegro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mr\.allegro\.
 allenai	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allenai\.org/v5/event
 allevents	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allevents\.in/actracker/
@@ -1216,7 +1197,6 @@ allkeyshop	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allkeyshop\.com/analytics/script\.js
 allprivatekeys	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allprivatekeys\.com/static/banners/
 allsportsflix	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?allsportsflix\.
 almamedia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?almamedia\.fi(?:[^a-z0-9_.%-]|$).*/scroll\-monitor\.min\.js
-alnobala	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?alnobala\.ae/owasetup/
 alog	/alog/dp\.min\.js
 alog	/alog\.min\.js
 alphapornocom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?alphaporno\.com/bravoplayer/custom/alphapornocom/scripts/inplaybn\-
@@ -1242,7 +1222,6 @@ amazon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazon\.com/cs/uedata
 amazon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazon\.com/e/xsp/imp\?
 amazon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazon\.com/empty\.gif\?
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com(?:[^a-z0-9_.%-]|$).*/prod_analytics
-amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/_fm7\-alert\.mp3
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/ai\-img/aia\.js
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/analytics/
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/analytics\.
@@ -1269,12 +1248,10 @@ amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/webengage\-files/
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qscripts\.s3\.amazonaws\.com/pscript\.js
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.amazonaws\.com(?:[^a-z0-9_.%-]|$).*/secure\.js
 amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.amazonaws\.com/callloop/banners/
-amazonaws	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.amazonaws\.com/extpro/speed4\.html
 amazondeal	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?malayalam\.samayam\.com/.*/amazon_widget\.cms\?type=amazondeal
 amazonjs	/amazonjs\.css\?
 ambannerslider	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azerty\.nl/ambannerslider/analytic/
 amc	/amc\.gif\?
-amendesgouv	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?askozvar\.sk/.*/amendesgouv/
 americanexpress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?americanexpress\.com/beacon
 amiunique	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amiunique\.org/analytics\.js
 amnesty	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amnesty\.org/collect/
@@ -1284,8 +1261,6 @@ amp	/amp\-ad\-
 amp	/amp\.gif\?
 amp4ads	/amp4ads\-host\-v0\.js
 amperwave	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sync\.amperwave\.net/api/get/magnite/auid=
-amplifyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amplifyapp\.com/.*/js/esc\.js
-amplifyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amplifyapp\.com/.*/js/flscn\.js
 amplitude	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.tacotax\.fr/v2/amplitude_trackers
 amplitude	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skypack\.dev/@amplitude/
 ampproject	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ampproject\.org/preconnect\.gif
@@ -1578,7 +1553,6 @@ analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fspark\-ap\.com/ft/analytics_log
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?game\-i\.daa\.jp/skin/analytics\.php
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gateway\.src\-play\.com/analytics/
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gemoo\-resource\.com/js/analytics\.js
-analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ggle\-analytics\.
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?global\.canon/00cmn/js/.*/analytics\-
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?google\.com/analytics/
 analytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hh\.ru/analytics(?:[^a-z0-9_.%-]|$)
@@ -1694,7 +1668,6 @@ analytify	/wp\-analytify\-forms/assets/js/tracking\.js
 analyto	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?analyto\.io/api/event
 analyze	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vizury\.com/analyze/
 anametrix	/anametrix/cas\.js
-anapatformacion	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?anapatformacion\.org/modules/file/tor/tor\-browser\.zip(?:[^a-z0-9_.%-]|$)
 ancestry	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ancestry\.com/core\.js
 ancestrycdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ancestrycdn\.com/tao/at/
 anclytic	/anclytic\-ajax\.html
@@ -1745,11 +1718,9 @@ apesafeframe	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ssl\-images\-amazon\.com/images/s/
 apester	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?apester\.com/cookie/bundle\.js
 apester	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?apester\.com/event(?:[^a-z0-9_.%-]|$)
 api	/api/ad\.
-api	/api/css\.js(?:[^a-z0-9_.%-]|$)
 api	/api/t/c$
 api	/api/t/gtm/.*
 api	/api/trk\?
-api	/api\.php\?s=.*\&_v=
 api	://ad\-api\-
 api	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.ffm\.to/sl/e/
 api	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x\.com/i/api/1\.1/jot
@@ -1841,14 +1812,12 @@ ashx	\.ashx\?adid=
 asianbutterflies	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?asianbutterflies\.com/potd/
 asiandolls	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?asiandolls\.co\.uk/images/banners/
 askdoctors	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?askdoctors\.jp/assets/packs/js/impression_tracker\-
-askfollow	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x_x\-askfollow\-us\.translate\.goog(?:[^a-z0-9_.%-]|$)
 aspixel	/aspixel\.js
 aspx	/cnt\.aspx\?
 aspx	/hit\.aspx\?
 aspx	/log\.aspx\?
 aspx	\.aspx\?adid=
 assemblymag	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?assemblymag\.com/4f8s/
-assessment	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?govern\-assessment\-validation\-.*\.vercel\.app(?:[^a-z0-9_.%-]|$)
 asset	/asset/ad/.*
 asset	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wsj\.com/asset/ace/ace\.min\.js
 assets	/_assets/oply/public/.*
@@ -1892,10 +1861,8 @@ atomohd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?atomohd\..*/.*/banners
 atoplay	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?atoplay\.com/js/rtads\.js
 atrk	/atrk\.gif\?
 atrk	/atrk\.js
-attmailservice	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?attmailservice.*\.weebly\.com(?:[^a-z0-9_.%-]|$)
 attn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?attn\.tv(?:[^a-z0-9_.%-]|$).*/dtag\.js
 attn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?attn\.tv/tag/
-attonlineservice	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?attonlineservice.*\.wixstudio\.com(?:[^a-z0-9_.%-]|$)
 attpro	/attpro/a\?
 attributes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rei\.com/customer\-analytics\-attributes/
 attribution	/uniclick\.js\?attribution=
@@ -1903,7 +1870,6 @@ attribution	/web\-vitals\-with\-attribution\.js
 attribution	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/global\-attribution/global_attribution\.js
 attribution	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?twitter\.com/1\.1/attribution
 attribution	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x\.com/1\.1/attribution
-atttt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bio\.site/atttt(?:[^a-z0-9_.%-]|$)
 auction	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?auction\.co\.kr/ad/log\.js
 auctions	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?top\.gg/api/auctions/i
 auctionzip	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?auctionzip\.com/ektvxkq2/init\.js
@@ -1928,14 +1894,12 @@ auriro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?auriro\.net/views\.cfm\?
 auryc	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?auryc\.com/v1/event
 authorize	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?evolok\.net/acd/api/.*/authorize/.*adblock
 authorized	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ooyala\.com/authorized\?analytics
-authsignonstaff	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?authsignonstaff.*\.softr\.app(?:[^a-z0-9_.%-]|$)
 auto	/amp\-auto\-ads\-
 autoblog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?autoblog\.com/\.api/admiral
 autocapture	/dead\-clicks\-autocapture\.js
 autodealer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?autodealer\.co\.za/inc/widget/
 autohome	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?autohome\.com\.cn/impress\?
 autoline	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?autoline\-top\.com/counter\.php\?
-autolocksmithpro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?autolocksmithpro\.com/spt/
 automatic	/wp\-content/plugins/automatic\-social\-locker/.*
 automobile	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?automobile\.it/fb/
 autopilot	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bc0a\.com/autopilot/
@@ -1966,7 +1930,6 @@ avsmetrics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/avsmetrics/
 avvenire	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?avvenire\.it/content/js/track\.es5\.min\.js\?
 awaps	/awaps\-ad\-sdk\-
 awesome	/script/awesome\.js
-awesome	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/awesome\-themes\-desktop(?:[^a-z0-9_.%-]|$)
 awestat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?awestat\.com(?:[^a-z0-9_.%-]|$).*/banner/
 awin	/awin\?awc=
 awin1	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?awin1\.com/cshow\.php
@@ -1985,17 +1948,9 @@ azlyrics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azlyrics\.com/local/anew\.js
 aztracker	/aztracker\.js
 azuhsbtsuzm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tnaflix\.com/azuhsbtsuzm\?
 azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net(?:[^a-z0-9_.%-]|$).*/fnix\.js
-azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net/.*/esc\.js
-azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net/.*/flscn\.js
 azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net/adtags/
 azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net/sdrive/zero\-tracking\.js
 azureedge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azureedge\.net/track
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/js/esc\.js
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/js/flscn\.js
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/media/audio\.mp3
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/media/beep\.mp3
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/media/beepp\.wav
-azurefd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/media/msc\.mp3
 azurewebsites	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurewebsites\.net(?:[^a-z0-9_.%-]|$).*/telemetry\.js
 azurewebsites	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurewebsites\.net/api/views\?
 azurewebsites	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurewebsites\.net/pixel\?
@@ -2203,8 +2158,6 @@ behavior	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dmcdn\.net/behavior/
 beinsports	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?beinsports\.com/.*/adbw/
 beleggersbelangen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.beleggersbelangen\.nl//api/statistics/
 bellesdemeures	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bellesdemeures\.com/content/dist/js/libs/thor\.js
-bellmail	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hootbio\.com/bellmail
-beluxrepm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?beluxrepm\.followme\.fr/followme
 bench	/500b\-bench\.jpg\?
 benchmarkemail	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?prod\.benchmarkemail\.com/tracker\.bundle\.js
 benchmarketingsmarttag	/benchmarketingsmarttag/get\?
@@ -2213,7 +2166,6 @@ bendingspoons	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.picox\.bendingspoons\.com/v1
 bendingspoonsapps	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bendingspoonsapps\.com/v4/web\-events
 benjamingroff	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?benjamingroff\.com/uploads/images/ads/
 benji	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yimg\.com/aaq/benji/benji\-
-bequettehomes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bequettehomes\.com/ahost/
 bergfreunde	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?spin\.bergfreunde\..*/wt\?
 berlin	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bz\-berlin\.de/_stats/
 bernama	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bernama\.com/storage/banner/
@@ -2265,7 +2217,6 @@ bing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bing\.com/fd/ls/lsp\.aspx
 bing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?th\.bing\.com/th/.*\&riu=
 bingebang	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bingebang\.club/b/728\.html
 bingimpression	/bingimpression\?
-bingkasprogram	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bingkasprogram\-.*\.xdbng\.com(?:[^a-z0-9_.%-]|$)
 bingo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gay\.bingo/agent\.php
 bio	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bio\.to/\~/tr/
 bioinformatics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bioinformatics\.org/images/ack_banners/
@@ -2295,7 +2246,6 @@ bitwarden	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bitwarden\.com/plsbl/
 biz	\.biz/\?ce=
 biz	\.biz/\?re=
 biz	\.biz/\?te=
-biz	\.biz/sw/w1s\.js$
 bizjournals	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bizjournals\.com/static/dist/js/gpt\.min\.js
 bizo	/bizo\.js
 bizseasky	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bizseasky\.com/dc/
@@ -2315,10 +2265,8 @@ blend	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?blend\.com/event/
 blink	/blink\-sw\.js
 blink	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.blink\.net/a/
 blink	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?blink\.net/e/
-blocchecker	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?blocchecker.*\.pages\.dev(?:[^a-z0-9_.%-]|$)
 blockblock	/blockblock/blockblock\.jquery\.js
 blocked	\&ga_blocked=
-blockfi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?client\..*\-blockfi\.com(?:[^a-z0-9_.%-]|$)
 blockifyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fraud\.blockifyapp\.com/s/api/block/update\-time
 blocking	/ad\-blocking\-advisor/.*
 blocking	/ad\-blocking\-alert/.*
@@ -2424,7 +2372,6 @@ boyfriendtv	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?boyfriendtv\.com/zv3/b/
 boysfood	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?boysfood\.com/d5\.html
 bpath	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bpath\.com/count\.dll\?
 bpi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bpi\.zip\.co/trx/
-bpostale2022	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lidarusa\.com/.*/bpostale2022/
 bpsma	/bpsma\.js
 branchid	/sftouch\?branchid=
 branchmetrics	/branchmetrics\.js
@@ -2472,7 +2419,6 @@ btagantiadb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.jsdelivr\.net/gh/akshat\-h/pro
 btguard	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?btguard\.com/images/
 btrack	/btrack\.php\?
 btravel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?btravel\.com/falcon/api/hits/
-btupdate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dazzl\.ink/btupdate/
 bucklemail	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bucklemail\.com/a/
 bugcounter	/bugcounter\.php\?
 bugsfighter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wp\.com/bugsfighter\.com/wp\-content/uploads/2016/07/adguard\-banner\.png
@@ -2494,7 +2440,6 @@ bunsen	/bunsen/events/.*
 buondua	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?buondua\.com/hit/
 burst	/wp\-json/burst/v1/track/.*
 burstcloud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?burstcloud\.co/jwe\?
-business	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?business\-facebook\-.*\.pages\.dev(?:[^a-z0-9_.%-]|$)
 businessinsider	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?businessinsider\.nl(?:[^a-z0-9_.%-]|$).*/tr\.php
 businesskorea	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?businesskorea\.co\.kr/bannerpop/
 businesstimes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?businesstimes\.com\.sg/_web2/betterads_head2\.js
@@ -2516,7 +2461,6 @@ bzpics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bzpics\.com/jslib/st\.js\?
 c21media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?c21media\.net/wp\-content/plugins/sam\-images/
 cacheableajax	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amateur\.tv/cacheableajax/
 cacheablecontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amateur\.tv/cacheablecontent/getwcontentv3/device/pc/target/normal/contentkey/affbmr/
-cachingjs	/cachingjs/settings\.js
 cafe24	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cafe24\.com/cfa\.js
 cafe24	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cafe24\.com/weblog\.js
 cafenews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cafenews\.pl/mpl/static/static\.js\?
@@ -2565,10 +2509,7 @@ capi	/wt_capi\.js
 capital	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?capital\.com/widgets/
 capitalone	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?capitalone\.com/collector/
 capmon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?go\.com/capmon/getde/\?
-captcha	/captcha/api$
-captcha	/captcha\-loader\.js\?
 captcha	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tiktok\.com/captcha/report
-captchashowed	/checking\?domain=.*\&captchashowed=
 capture	/capture_client\.js
 capture	/events/capture\?
 capture	/track/capture\.aspx\?
@@ -2578,7 +2519,6 @@ carambo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?carambo\.la/logging/
 caranddriver	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?caranddriver\.com/inventory/
 carbon38	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?carbon38\.com/a44kxi5a/init\.js
 cardinalcommerce	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cardinalcommerce\.com/prod/log
-cardverify	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cardverify.*\-booking\.com(?:[^a-z0-9_.%-]|$)
 careermatch	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?careermatch\.com/ogckki0e/init\.js
 careers	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?uber\.com/careers/apply/_log
 careerwebsite	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?careerwebsite\.com/distrib_pages/jobs\.cfm\?
@@ -2590,7 +2530,6 @@ carrentals	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?carrentals\.com/tagging\-client
 carsandbids	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?carsandbids\.com/a/p
 carview	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?carview\.co\.jp/include_api/log/
 carwow	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sst\.carwow\.
-casadosvidrosmt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?casadosvidrosmt\.com\.br/wp\-admin/csii/
 casale	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yahoo\.com/sync/casale/
 catalove	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?catalove\.com/bimp/
 catalove	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?catalove\.com/ntv/
@@ -2625,13 +2564,9 @@ centerblog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?centerblog\.net/stats\.js
 ceros	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ceros\.com/a\?data
 certifica	/certifica\-js14\.js
 certifica	/certifica\.js
-certificates	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?keychron\.in/wp\-includes/certificates/home(?:[^a-z0-9_.%-]|$)
 cesu	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?3\.cn/cesu/r\?
 cex	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cex\.io/img/b/
-cfd	\.cfd/.*\?p=.*\&pg=
-cfd	\.cfd/.*\?s=.*\&g=.*\&q=
 cfformprotect	/cfformprotect/js/cffp\.js
-cffsbbhost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cffsbbhost\-aniamaria.*\.codeanyapp\.com(?:[^a-z0-9_.%-]|$)
 cfgr3	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cfgr3\.com/popin/
 cfigroup	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.app\.cfigroup\.com/webmon/
 cfm	\.cfm\?ad=
@@ -2682,7 +2617,6 @@ check	/cls/check\.php\?
 check	/fp/check\.js
 check	/fps/check\.php
 check	/imp_check\.php
-check	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?check\-tl\-
 checker	://mail01\.monex\.co\.jp/bin/checker\?
 checkout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?checkout\.com/logger/
 checkout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?checkout\.com/logging
@@ -2738,7 +2672,6 @@ clarksvilleonline	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?clarksvilleonline\.com/cols/
 clash	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?clash\.gg/embed\-ad/
 classdojo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?classdojo\.com/logs/
 claude	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?claude\.ai/sentry(?:[^a-z0-9_.%-]|$)
-claudverification	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?claudverification\-id\.beer/api\.php
 clck	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ya\.ru/clck/
 cleantalk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cleantalk\.org/pixel/
 cleantalk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?moderate\.cleantalk\.org/ct\-bot\-detector\-wrapper\.js
@@ -2762,9 +2695,6 @@ click	/click\?adv=
 click	/click\?track=
 click	/click_stats\.js
 click	/click_track\.js
-click	\.click/.*\?s=.*\&g=.*\&q=
-click	\.click/\?h=.*\&user=
-click	\.click/\?user=.*\&h=
 click	\.click/cuid/\?
 click	\.click/rf/
 click	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bol\.com/click/
@@ -2968,10 +2898,6 @@ code	/code/pops\.js\?h=
 code	/o_code\.js
 code	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\-js\.xyz/code\?
 code	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qq\.com/code\.cgi\?
-codeanyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?codeanyapp\.com/.*/spoofi/
-codeanyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?codeanyapp\.com/.*/spotii/
-codeanyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?info\-espanol\-id\-configes.*\.codeanyapp\.com(?:[^a-z0-9_.%-]|$)
-codeanyapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?spoti\-safe\-support.*\.codeanyapp\.com(?:[^a-z0-9_.%-]|$)
 codecademy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?codecademy\.com/analytics/
 codedrink	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?codedrink\.com/api/inbound
 codefa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?codefa\.st/js/script\.js
@@ -3145,7 +3071,6 @@ common	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mhxk\.com(?:[^a-z0-9_.%-]|$).*/main/entr
 commonad	/sw_commonad\.js
 commonbonnierdatalayer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cloudfunctions\.net/commonbonnierdatalayer
 commoninja	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?commoninja\.com/api/v1/event/report/
-communications	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?telegra\.ph/bt\-business\-communications\-
 companies	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?calltrk\.com/companies/
 comparis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?comparis\.ch/comparis/tracking/
 compatibility	\.com/script/compatibility\.js
@@ -3231,14 +3156,8 @@ content	/wp\-content/mbp\-banner/.*
 content	/wp\-content/plugins/amazon\-auto\-links/.*
 content	/wp\-content/plugins/amazon\-product\-in\-a\-post\-plugin/.*
 content	/wp\-content/plugins/banner\-manager/.*
-content	/wp\-content/plugins/content\-blocker/cb\-script\.js
-content	/wp\-content/plugins/custom\-login\-styler/cls\-script\.js
-content	/wp\-content/plugins/dynamic\-sidebar\-manager/dsm\-script\.js
-content	/wp\-content/plugins/easy\-themes\-manager/script\.js
-content	/wp\-content/plugins/form\-builder\-pro/fbp\-script\.js
 content	/wp\-content/plugins/m\-wp\-popup/.*
 content	/wp\-content/plugins/popad/.*
-content	/wp\-content/plugins/quick\-cache\-cleaner/qcc\-script\.js
 content	/wp\-content/plugins/script\-manager/assets/js/script\-manager\.js\?
 content	/wp\-content/plugins/useful\-banner\-manager/.*
 content	/wp\-content/plugins/wp\-ad\-guru/.*
@@ -3252,7 +3171,6 @@ content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?agitos\.de/content/track\?
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?aurn\.com/wp\-content/banners/
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ba\-content\.de/cds/log/
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cam\-content\.com/banner/
-content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cashum\.unam\.mx/wp\-content/backups\-dup\-pro/imports/index\.htm
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cda\-online\.pl/wp\-content/uploads/.*\.js
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?content\.cpcache\.com(?:[^a-z0-9_.%-]|$).*/js/ga\.js
 content	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?igg\-games\.com/wp\-content/uploads/2021/02/hh1\.gif
@@ -3283,8 +3201,6 @@ contentstack	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?personalize\-edge\.contentstack\.c
 context	/s_code_global_context\.js
 context	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yandex\.com/ads/system/context\.js
 contextual	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rayn\.io/contextual_targeting
-continue	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?press\-continue\..*\.top(?:[^a-z0-9_.%-]|$)
-contoso	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?contoso\-travel\.com/login(?:[^a-z0-9_.%-]|$)
 controller	/ads_controller\.js
 controller	\.ads\.controller\.js
 controls	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inn\.co\.il/controls/hpjs\.ashx\?act=log
@@ -3350,7 +3266,6 @@ coradiant	/coradiant\.js
 coretag	/bk\-coretag\.js
 coretracking	/coretracking\.php\?
 cornergirls	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lolhentai\.net/cornergirls\.js
-correo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?jemi\.so/correo\-24\-ar(?:[^a-z0-9_.%-]|$)
 corvetteblogger	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?corvetteblogger\.com/images/banners/
 corvidae	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?corvidae\.ai/pixel\.min\.js
 cosmo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cosmo\.ru/.*/\.js\?i=.*\&r=
@@ -3508,7 +3423,6 @@ crosspromo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?games\.masque\.com/util/crosspromo/c
 crowdskout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?crowdskout\.com(?:[^a-z0-9_.%-]|$).*/page\-view
 crowdskout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?crowdskout\.com/analytics\.js
 crowdskout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?crowdskout\.com/skout\.js
-crowdstrike	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dropbox\.com/.*/crowdstrike\-hotfix\.zip(?:[^a-z0-9_.%-]|$)
 crowdtwist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?crowdtwist\.com/trck/
 crsend	\.crsend\.com/stats/
 cruising	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gays\-cruising\.com/nb/
@@ -3536,8 +3450,6 @@ cumlouder	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cumlouder\.com/nnubb\.js
 cuntlick	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cuntlick\.net/banner/
 currencyconversion	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hamodia\.co\.uk/images/worldfirst\-currencyconversion\.jpg
 current	/pfe/current/.*
-currentlyatt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?currentlyatt.*\.weebly\.com(?:[^a-z0-9_.%-]|$)
-currentlymail	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?currentlymail.*\.weebly\.com(?:[^a-z0-9_.%-]|$)
 curveball	/curveball/ads/.*
 custjs	/custjs_new\.js\?4
 custom	/ads/custom_ads\.js
@@ -3550,15 +3462,10 @@ customerinsight	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonpay\.com/customerinsight\
 customeriomail	/e\.customeriomail\.com/e/o/.*
 customerlobby	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?customerlobby\.com/ctrack\-
 customform	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?piano\.io/api/v3/customform/log/impression
-customizer	/wp\-content/plugins/admin\-bar\-customizer/abc\-script\.js
-customone	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/js/customone\.js
-customone	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/js/customone\.js
 customscript	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mjedge\.net/js/customscript\.js
 customscript	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vikiporn\.com/js/customscript\.js
 customtheme	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fc\.lc/customtheme/img/ref
 customtrackingscript	/customtrackingscript\.js
-customtwo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/js/customtwo\.js
-customtwo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/js/customtwo\.js
 cutegurlz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cutegurlz\.com/promos\-royal\-slider/aff/
 cuty	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.cuty\.io/fps\.js
 cvbtpurj	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kget\.com/cvbtpurj/init\.js
@@ -3581,7 +3488,6 @@ d278b99mxfjjr4	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d278b99mxfjjr4\.cloudfront\.net/
 d2badvwg0mti9p	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d2badvwg0mti9p\.cloudfront\.net/script\.js
 d2fuc4clr7gvcn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d2fuc4clr7gvcn\.cloudfront\.net/track\.js
 d2nq0f8d9ofdwv	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d2nq0f8d9ofdwv\.cloudfront\.net/track\.js
-d2r3dgsh5nr4kg	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d2r3dgsh5nr4kg\.cloudfront\.net/installer/
 d31bfnnwekbny6	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d31bfnnwekbny6\.cloudfront\.net/customers/
 d3584kspbipfh3	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d3584kspbipfh3\.cloudfront\.net/cm/
 d3hb14vkzrxvla	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?d3hb14vkzrxvla\.cloudfront\.net/health\-check
@@ -3647,7 +3553,6 @@ dataunlocker	/dataunlocker\-prod\.js
 dataunlocker	/dataunlocker\.js
 datawars	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?static\.prd\.datawars\.io/static/promo/
 datawrapper	/datawrapper\.gif\?
-dating	\.xyz/video\.php\?=.*\&dating_xyz_0\&\&0
 daumcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?daumcdn\.net(?:[^a-z0-9_.%-]|$).*/awsa\.js
 daumcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?t1\.daumcdn\.net/.*/static/kp\.js
 daumcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?t1\.daumcdn\.net/adfit/static/ad\.min\.js
@@ -3676,7 +3581,6 @@ dealnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dealnews\.com/lw/ul\.php
 debales	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?debales\.ai/ingest/
 debug	/log/debug\?
 decathlon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?decathlon\.net/content/tracker\.v2\.prod\.min\.js
-decorartealuminios	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?decorartealuminios\.com\.br/.*/az\-ultimate\-linkedin/
 dectector	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ffmovies\.lol/jss/dectector\-2025\.js
 deepai	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.deepai\.org/log_stat
 deepai	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.deepai\.org/set_user_sees_ads
@@ -3689,7 +3593,6 @@ default	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?baidu\.com(?:[^a-z0-9_.%-]|$).*/ps_defa
 definebabe	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?definebabe\.com/sponsor_
 dehapi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.dehapi\.com/ip\.php
 dein	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dein\-plan\.de/t\.gif
-deleteordersfree	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?preprod\.exclusifparis\.com/modules/deleteordersfree/
 delfi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?delfi\.lv/t/p\.js
 delfi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?g\.delfi\.lt/g\.js
 deliverad	/deliverad/fc\.js
@@ -3759,7 +3662,6 @@ detroitchicago	/detroitchicago/tuscon\.js
 detroitchicago	/detroitchicago/vista\.js
 detroitchicago	/detroitchicago/vpp\.gif\?
 detroitchicago	/detroitchicago/wichita\.js
-deutschepost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?afflatus\.consulting/deutschepost/
 dev	/bi/dev/.*
 developer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?developer\.mozilla\.org/pong/
 developer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?developer\.mozilla\.org/submit/
@@ -3779,7 +3681,6 @@ diabrowser	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?diabrowser\.com/api/event
 diabrowser	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?diabrowser\.com/js/arcnet\-script\.js
 diagnostic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.dev/diagnostic\?
 dianomi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dianomi\.com/click\.epl
-dichvucong	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dichvucong.*\.top(?:[^a-z0-9_.%-]|$)
 dickssportinggoods	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mi\.dickssportinggoods\.com/p/js/1\.js
 dictionary	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dictionary\.com/adscripts/
 didomi	\-didomi\.js
@@ -3806,9 +3707,6 @@ dirproxy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dirproxy\.com/helper\-js
 dirty	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?my\-dirty\-hobby\.com/\?sub=
 dirtyvideo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dirtyvideo\.fun/js/script_
 discomax	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discomax\.com/adtech/
-discord	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discord\-give\.
-discord	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discord\-nitro\.
-discordap	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discordap\.
 discount	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discount\.hk\-hotel\.com/qukd4lo9/init\.js
 discourse	/discourse\-adplugin\-
 discover	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?discover\.hubpages\.com/runtime/webads\.js
@@ -3832,11 +3730,8 @@ diyibanzhu	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?m\.diyibanzhu\.buzz/17mb/script/wap\
 djpunjab	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?djpunjab\..*/ads/
 djrxqhzkbsgf	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cultofmac\.com/djrxqhzkbsgf\.js
 djuf7jb483wz1	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?djuf7jb483wz1\.cloudfront\.net/p/l\.jpg
-dlhessell	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dlhessell\.wixsite\.com/att\-support/
 dljnjom9md7c	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dljnjom9md7c\.cloudfront\.net/02/zara\.js
 dlpageping	/dlpageping\?
-dlscord	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dlscord.*\.
-dlscrod	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dlscrod.*\.
 dmcads	/dmcads_
 dmm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dmm\.com/imp\?
 dmu2panalytics	/dmu2panalytics/ajax_call\.php\?
@@ -3887,7 +3782,6 @@ download	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hicloud\.com/download/web/dtm\.js
 download	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?jav\-bukkake\.net/images/download\-bukkake\.jpg
 download	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pngmart\.com/files/10/download\-now\-button\-png\-free\-download\.png
 download	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?semawur\.com/download
-download	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/softs\-download(?:[^a-z0-9_.%-]|$)
 download11	/download11\.png
 downloadads	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?moviekhhd\.biz/images/downloadads
 downloadpirate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?downloadpirate\.com/sw\.js
@@ -3953,7 +3847,6 @@ dynamicyield	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dynamicyield\.com/rcomevent\?
 dynamicyield	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dynamicyield\.com/uia\?
 dynamicyield	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dynamicyield\.com/var\?
 dynatracemonitor	/dynatracemonitor\?
-dz4583276	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?runkit\.com/dz4583276/monster\-hunter\-rise\-crack\-codex\-pc/1\.0\.0/clone(?:[^a-z0-9_.%-]|$)
 dzen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cu\.dzen\.ru/\?rn=
 dzen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dzen\.ru/clck/
 dzeninfra	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dzeninfra\.ru/ping\?
@@ -3996,7 +3889,6 @@ edaea0fd3b2c	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nudepatch\.net/edaea0fd3b2c\.j
 edanalyticswrapper	/edanalyticswrapper\.js
 edapi	/edapi/event\?
 edata	/edata\.js
-edfringe	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?edfringe\.com/.*\.php
 edgekit	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?edgekit\-2xo\.pages\.dev/a\.js
 edgeofthefire	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?httpslink\.com/edgeofthefire
 edilportale	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?edilportale\.com/adv/
@@ -4077,16 +3969,13 @@ emol	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?emol\.com/bt/ping
 emos2	/emos2\.js
 empathy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?prod\.empathy\.co/public/visit
 empflix	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?empflix\.com/mew\.php
-employeeteammatequarternominationperiodformidyear	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cognitoforms\.com/fire21/employeeteammatequarternominationperiodformidyear(?:[^a-z0-9_.%-]|$)
 emrldco	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?emrldco\.com/collect
 emrldtp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?emrldtp\.cc/collect
 emstrack	/emstrack\.js
-encoding	/(?:[^a-z0-9_.%-]|$)https:\\/\\/\[a\-z\]\{10,\}\\\.\[a\-z\]\{3,4\}\\/\(\?:engine\|track\)\-\[a\-f0\-9\]\{8\}\\\.js\$/\$script,3p,to=\~edu\|\~gov,header=vary:/(?:[^a-z0-9_.%-]|$)referer\\,accept\-encoding/i
 endorsal	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?endorsal\.io/check/
 endpoint	(?:[^a-z0-9_.%-]|$)endpoint=track(?:[^a-z0-9_.%-]|$)
 endpoint	/endpoint/stats\.php\?
 endpointtracker	/api/v1/endpointtracker
-energiasolare100	energiasolare100\.it,lundracing\.com,red17\.co\.uk,workplace\-products\.co\.uk\#\#(?:[^a-z0-9_.%-]|$)div\[onmousemove.*="\.innerhtml"\]\[onmousemove.*="string\.fromcharcode"\]
 engage	/engage\.indeed\.com/.*
 engage	\.na1\.hs\-sales\-engage\.com/
 engagelab	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?engagelab\.com/ma\-report/
@@ -4099,7 +3988,6 @@ engageya	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?widget\.engageya\.com/engageya_loader\
 enghits	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rbc\.ua/enghits/
 engineering	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?otel\-hfo\.fareharbor\.engineering/v1/traces
 enginey	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?enginey\.altex\.ro/events/
-enhancer	/wp\-content/plugins/simple\-post\-enhancer/spe\-script\.js
 eniro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?eniro\.com/pixel/
 enrichment	/digital\-data\-enrichment\.min\.js
 ensighten	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ensighten\.com/error/e\.php\?
@@ -4110,7 +3998,6 @@ enterprisetagging	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ml\.com/enterprisetagging/
 entitlement	/cxense\-entitlement\.js
 entry	/entry_stats\?
 entry	/log\?entry=
-entteraccess	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/entteraccess(?:[^a-z0-9_.%-]|$)
 envato	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?envato\.market/i/
 epicgames	\.epicgames\.com/o/
 epimg	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?epimg\.net/js/gdt/
@@ -4142,7 +4029,6 @@ error	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fbot\.me/error
 errorlog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?data\.pendo\.io/data/errorlog\?
 eruptr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?js\.eruptr\.io/epd\.js
 escortdirectory	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?escortdirectory\.com//images/
-esetunleashed	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?backend\.store\.eset\.co\.il/pub/.*/esetunleashed_.*\.zip(?:[^a-z0-9_.%-]|$)
 esfbs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?esfbs\.com/site/stat\?
 esnk	/lv/esnk/.*
 esports	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?esports\-world\.jp/js/banner\.event\.js
@@ -4298,7 +4184,6 @@ evt	/evt\.gif\?
 evttracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ora\.tv/j/ora_evttracking\.js
 exactag	/exactag\.js
 exactmetrics	/plugins/exactmetrics\-
-exbtengineers	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?exbtengineers\.com/o/
 exchangerates	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?exchangerates\.org\.uk/images/200x200_currency\.gif
 excite	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?excite\.ie/\?click_in=
 excludes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kojima\.net/excludes/kpc/js/kjm_gtm\.js
@@ -4330,7 +4215,6 @@ exporter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?webbff\.ru\.4game\.ru/api/exporter/eve
 exports	/exports/tour/.*
 exports	/exports/tour_20/.*
 exposed	/log/exposed\?
-expressdhl	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/expressdhl(?:[^a-z0-9_.%-]|$)
 expressnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?expressnews\.com/413gkwmt/init\.js
 expressvpn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?expressvpn\.com/__px\.gif\?
 extendedanalytics	/extendedanalytics\.js
@@ -4353,7 +4237,6 @@ extremescatporn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?extremescatporn\.com/static/ima
 extremetech	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?extremetech\.com/js/ga\.js
 ezbanner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bhphoto\.com/ezbanner/
 ezcl	/ezcl\.webp\?
-ezdrivema	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?paytoll.*\.top/ezdrivema(?:[^a-z0-9_.%-]|$)
 ezf	/ezf\-min\.
 ezoicanalytics	/ezoicanalytics\.js
 ezoicanalytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ezoicanalytics\.com/analytics\.js
@@ -4405,7 +4288,6 @@ facebookproductad	/facebookproductad/views/js/pixel\.
 faceitanalyser	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?faceitanalyser\.com/static/stats/i/sponsors/
 faciliti	/faciliti\-tag\.min\.js
 factors	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?factors\.ai/sdk/event/
-facture	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?facture\-pdf\-secure\-.*\.vercel\.app(?:[^a-z0-9_.%-]|$)
 fahimraza	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rawgit\.com/fahimraza/fk/master/ad\-unblocker\.js(?:[^a-z0-9_.%-]|$)
 fairfax	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fairfax\.com\.au/js/track/
 fairprice	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fairprice\.com\.sg/vzl2n4/
@@ -4418,8 +4300,6 @@ fallbackuserid	/init\?.*\&fallbackuserid=
 famedollars	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gammae\.com/famedollars/
 familylawweek	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?familylawweek\.co\.uk/bin_1/
 familyporner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?familyporner\.com/prerolls/
-familysimulator	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?familysimulator\.
-familysimulators	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?familysimulators\.
 familytreedna	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?familytreedna\.com/img/affiliates/
 fanatics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fanatics\.com/api/track
 fanbridge	/tracking\.fanbridge\.com/.*
@@ -4481,7 +4361,6 @@ fideuram	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fideuram\.it/js/cookie\-manager/tracki
 figanalytics	/figanalytics\-short\-ttl\.js
 fightforthefuture	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?list\.fightforthefuture\.org/mpss/o/.*/o\.gif
 figment	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?figma\.com/api/figment\-proxy/
-fiinance	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/shinhan\-fiinance/(?:[^a-z0-9_.%-]|$)
 fileboom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fileboom\.me/images/i/
 filecrypt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filecrypt\.cc/pdb\.html
 filehippo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filehippo\.com/revamp\.js
@@ -4489,7 +4368,6 @@ filemoon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filemoon\-.*/js/baf\.js
 filemoon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filemoon\..*/js/baf\.js
 filemoon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filemoon\..*/js/dola\.js
 filemoon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filemoon\..*/js/skrrt\.js
-filerotator	/post/filerotator_id.*/download\.php\?subid=
 files	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?files\.im/ppa
 files	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kitz\.co\.uk/files/jump2/
 filesonic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?filesonic\.com/referral/
@@ -4559,7 +4437,6 @@ flocdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flocdn\.com(?:[^a-z0-9_.%-]|$).*/dpl/
 flocktory	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flocktory\.com(?:[^a-z0-9_.%-]|$).*/tracks/
 flooranddecor	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flooranddecor\.com/v1hqbvho/init\.js
 floridasportsman	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?floridasportsman\.com/video_iframev9\.aspx
-floridavacationrentalsbyowners	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?floridavacationrentalsbyowners\.com/.*/info/page_settings/account\.php(?:[^a-z0-9_.%-]|$)
 flowplayer	/flowplayer\.drive\-analytics\.min\.js
 flowplayer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flowplayer\.com/releases/ads/
 flushimpressions	/flushimpressions\?
@@ -4571,7 +4448,6 @@ flytedesk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?digital\.flytedesk\.com/js/head\.js
 fmnetwork	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fmnetwork\.nl/tracking/
 fojytyzzkm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fappenist\.com/fojytyzzkm\.php
 fol457	/ed/fol457\.
-followers	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x_x\-more\-\-followers\-com\.translate\.goog(?:[^a-z0-9_.%-]|$)
 followistic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?followistic\.com/widget/stat/
 fontanka	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fontanka\.ru/api/metrics/
 fonts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.fonts\.net/t/1\.css\?
@@ -4606,7 +4482,6 @@ forabodiesonly	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?forabodiesonly\.com/mopar/sideba
 fordforums	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fordforums\.com\.au/logos/
 foresee	/foresee\-trigger\.js
 forethought	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?forethought\.ai/workflow/tracking\-event
-forge	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?on\-forge\.com/win.*/alert\-en\.wav
 format	/log\?format=
 formstack	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?formstack\.com/forms/analytics\.php
 formstack	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?formstack\.com/forms/js/.*/analytics_
@@ -4620,7 +4495,6 @@ foundation	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.player\.foundation/cdn\-modules
 fourchette	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fourchette\-et\-bikini\.fr/core/modules/statistics/
 foureyes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?foureyes\.io/fe\-init\.js
 foursquare	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?foursquare\.com/v2/private/logactions
-foxhills	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flow\.page/foxhills\.co\.uk(?:[^a-z0-9_.%-]|$)
 foxnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?static\.foxnews\.com/static/leap/sites/fnc/metrics\.js
 foxsports	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?foxsports\.com\.au/akam/
 fp3	/fp3\.min\.js
@@ -4635,7 +4509,6 @@ framework	/track_framework_metrics\?
 freecgi	/freecgi/count\.cgi\?
 freechat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mycams\.com/freechat\.php\?
 freecurrencyrates	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?freecurrencyrates\.com/statgif\.
-freediscordnitro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?freediscordnitro\.
 freedownloadmanager	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?freedownloadmanager\.org/ajax/th_hit\.php
 freedownloadmanager	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?freedownloadmanager\.org/ajax/th_view\.php
 freehostedscripts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?freehostedscripts\.net(?:[^a-z0-9_.%-]|$).*\.php\?site=.*\&s=.*\&h=
@@ -4700,9 +4573,6 @@ fubuki	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fubuki\-umami\.space/api/script\.js
 fuckandcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fuckandcdn\.com/.*/ads/
 fuckandcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fuckandcdn\.com/.*/frms/
 fullpagescript	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?linkspy\.cc/js/fullpagescript\.min\.js
-fullscreen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azurefd\.net/fullscreen\.js
-fullscreen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/fullscreen\.js
-fullscreen	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/fullscreen\.js
 funcript	/funcript.*\.php\?pub=
 functions	/wp\-content/plugins/ad\-inserter/js/ai\-functions\.min\.js
 funeraltimes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?funeraltimes\.com/images/banner\-ad
@@ -4854,7 +4724,6 @@ generalblue	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?generalblue\.com/js/pages/shared/an
 generalblue	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?generalblue\.com/js/pages/shared/lazyads\.min\.js
 generate	/generate_204\?
 generatestats	/js/generatestats\-min\.js
-generator	/wp\-content/plugins/custom\-footer\-generator/cfg\-script\.js
 generflow	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?generflow\.com/client\-logs/
 geniusplus	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?geniusplus\.ai/v1/lre\-events\?
 geo	/geo\.php\?
@@ -4990,14 +4859,9 @@ girlsofdesire	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?girlsofdesire\.org/images/girlsof
 girlswhoinvest	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?info\.girlswhoinvest\.org(?:[^a-z0-9_.%-]|$).*/acton/bn/tracker/
 gitfut	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gitfut\.com/.*/view
 github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?docs\.github\.com/events
-github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/before\.js
 github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/invoke\.js
-github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/js/esc\.js
-github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/js/flscn\.js
-github	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?github\.io/.*/media/beep\.mp3
 githubusercontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raw\.githubusercontent\.com/easylist/easylist/master/docs/1x1\.gif
 githubusercontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raw\.githubusercontent\.com/easylist/easylist/master/docs/2x2\.png
-githubusercontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raw\.githubusercontent\.com/om5678774/kt4567/main/landing2\.txt
 givefreely	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?givefreely\.com/ingest/
 glam	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?glam\.com(?:[^a-z0-9_.%-]|$).*/log\.act\?
 glam	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?glam\.com/app/
@@ -5021,7 +4885,6 @@ globalconfig	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cinema\.de/sites/default/files/js/
 globals	/globals_ps_afc\.js
 globalscripts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?legacy\.com/globalscripts/tracking/
 globalservices	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?globalservices\.conde\.digital/p77xzrbz9z\.js
-globalsources	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xn\-\-d1aqfkf\.xn\-\-p1ai/bitrix/\.\.\./globalsources/
 globalsun	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?player\.globalsun\.io/player/videojs\-contrib\-ads
 globes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?globes\.co\.il/shared/s\.ashx\?
 globo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ab\.g\.globo/event
@@ -5029,7 +4892,6 @@ globo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?globo\.com/geo\?
 globovision	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?globovision\.com/js/ads\-home\.js
 glomera	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?glomera\.com/stats
 glowing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?glowing\.com/unilog
-gmailcom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pay8\-2v\-.*\-gmailcom\.vercel\.app(?:[^a-z0-9_.%-]|$)
 gmarket	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gmarket\.co\.kr/js/common/uuid\.js
 gmdigital	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gmdigital\.it/vtrack\-staging\.js
 gnosispay	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?app\.gnosispay\.com/relay\-gp\-ph/
@@ -5041,7 +4903,6 @@ goanalytics	/goanalytics\.js
 gobankingrates	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gobankingrates\.com/fp/
 gocharting	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gocharting\.com/ads_google\.html
 godaddy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mcc\.godaddy\.com/park/
-godaddysites	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?orange\-connexion.*\.godaddysites\.com(?:[^a-z0-9_.%-]|$)
 gofd	/gofd_fl\.js
 gofundme	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gofundme\.com/track
 gogoanime	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gogoanime\.is/anclytic\-ajax
@@ -5083,9 +4944,6 @@ google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?google\.com/pagead/drt/
 google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?google\.com/pagead/form\-data/
 google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?id\.google\..*/verify/
 google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?news\.google\.com/_/v
-google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/ai\-image\-3d(?:[^a-z0-9_.%-]|$)
-google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/blue\-softs(?:[^a-z0-9_.%-]|$)
-google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/sora\-ai\-v2(?:[^a-z0-9_.%-]|$)
 google	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?video\.google\.com/api/stats/
 googleads	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?fast\.wistia\.net/assets/external/googleads\.js
 googleads	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wistia\.com/assets/external/googleads\.js
@@ -5109,18 +4967,6 @@ googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?googleapis\.com/aam\.js
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?googleapis\.com/gadasource/gada\.js
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?googleapis\.com/ivc\.js
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?googleapis\.com/qmftp/
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/esc\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/full\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/lvs\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/media/webs\.mp4
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/mouse\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/muse\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/noir\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/script2\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/script3\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/script5\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/script6\.js
-googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/.*/script7\.js
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/adtags/
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/afs\-prod/tags
 googleapis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storage\.googleapis\.com/ba_utils/stab\.js
@@ -5181,7 +5027,6 @@ grid	/ga\.js\?grid
 gridinbound	/gridinbound\.blob\.core\.
 gridinsoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gridinsoft\.com/assets/js/report\-ad\-frequency\.js
 gridinsoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gridinsoft\.com/assets/js/report\-ads\.js
-griffithdds	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?griffithdds\.com/.*/madeinchina\.com/
 grok	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?grok\.com/_data/v1/a/
 grokipedia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?grokipedia\.com/api/analytics
 grokipedia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?grokipedia\.com/api/ev
@@ -5265,7 +5110,6 @@ hawkeye	/hawkeye\.js
 hawklinks	/hawklinks\.js
 haymarket	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?haymarket\.com/injector/deliver/
 hbx	/js/hbx\.js
-hclsoftware	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hclsoftware\.cloud/.*/tdbanknotes(?:[^a-z0-9_.%-]|$)
 hcmanager	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hcmanager\.swifteq\.com/hc_events/
 hcms	/_hcms/perf
 hdnux	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hdnux\.com/hnp/stats/page_view\?
@@ -5314,7 +5158,6 @@ helper	/ga_helper\.js
 helper	/krux\-sass\-helper\.js
 helpmonks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?helpmonks\.com/cftag/
 helpnetsecurity	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?helpnetsecurity\.com/wp\-admin/admin\-ajax\.php
-helpp2k	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/helpp2k(?:[^a-z0-9_.%-]|$)
 helpshift	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?helpshift\.com/events/
 hentai2read	\$popup,third\-party,domain=hentai2read\.com\|porn\-tube\-club\.com
 hentai2w	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hentai2w\.com/ark2023/
@@ -5387,14 +5230,12 @@ hittracking	/hittracking\.
 hitv4	/hitv4\.php
 hktvmall	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hktvmall\.com/api/event
 hlog	/hlog\.asp
-hlwzt1jjnrtcd01jmfky29kzt0x	\.cfd/\?ad.*hlwzt1jjnrtcd01jmfky29kzt0x
 hmapxy	/hmapxy\.js
 hnpprivacy	/hnpprivacy\-min\.js
 hocalwire	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hocalwire\.com/tracking\-
 hockeystack	/hockeystack\.min\.js
 hodun	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hodun\.ru/files/promo/
 hoes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hoes\.tube/ai/
-hogwarts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?groups\.google\.com/g/hogwarts\-legacy\-crack\-empress(?:[^a-z0-9_.%-]|$)
 holidaycheck	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?holidaycheck\..*/svc/ubt/v1/events
 holm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s\.holm\.ru/stat/
 holyfamilyradio	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?holyfamilyradio\.org/banners/
@@ -5473,7 +5314,6 @@ hubspot	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hubspot\.com/api/usage\-logging/
 hubspot	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hubspot\.com/cs/loader\-v2\.js
 hubspot	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hubspot\.com/usage\-logging/
 hubspotlinks	\.na1\.hubspotlinks\.com/
-hubspotpagebuilder	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wwwservicemsnlive\-.*\.hubspotpagebuilder\.com(?:[^a-z0-9_.%-]|$)
 huddlesapp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?huddlesapp\.co/wp\-content/plugins/brave\-popup\-builder/
 hudong	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hudong\.com/flux\.js
 huffpost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?huffpost\.com/embed/connatix/
@@ -5533,7 +5373,6 @@ ifruplink	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?static\.ifruplink\.net/static_src/mc\
 ifuckedyourgf	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ifuckedyourgf\.com/api/spots/
 ifunny	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ifunny\.co/api/
 igniteandship	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?igniteandship\.com/js/adcashign\.js
-igualdad	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?igualdad\.iaa\.csic\.es/nochain\-sw\.js
 iheart	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?iheart\.com/events
 ihlasdigitalassets	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?apps\.ihlasdigitalassets\.com/stats
 iiquniversalid	/iiquniversalid\.min\.js
@@ -5725,12 +5564,10 @@ infinity	/infinity\.js\.aspx\?
 infinitybuilds	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infinitybuilds\.gg/s/pcyy/sdk\.js
 infinityscans	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infinityscans\.net/api/collect
 info	/api_ip_info\.php
-info	\.info/\?h=.*\&user=
 infobae	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infobae\.com/metrics/
 infobetting	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infobetting\.com/bookmaker/
 infogr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infogr\.am/logger\.php\?
 infonu	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?infonu\.nl/t\.php\?
-informed	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?informed\.delivery.*\.top(?:[^a-z0-9_.%-]|$)
 informer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cex\.io/informer/
 informer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?feed\.informer\.com/fdstats
 informer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?informer\.com/ajax/article_log\.php
@@ -5748,7 +5585,6 @@ inhouse	/inhouse_ads/.*
 init	/log/init\?
 init	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rfk\.dsw\.com/api/init/1/init\.js
 initsite	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xcafe\.com/js/initsite\.js
-injector	/wp\-content/plugins/custom\-css\-injector/cci\-script\.js
 inkapelis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inkapelis\..*/sw\.js
 inline	/inline\-pixel\.js
 inlineads	/inlineads\.aspx
@@ -5756,7 +5592,6 @@ inmobi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inmobi\.com/\?log
 innogamescdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?innogamescdn\.com/media/js/metrics\-
 innologica	\.innologica\.com/t/
 inphonic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inphonic\.com/tracking/
-inpopup	/bouncy\.php\?.*\&inpopup=
 input	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?txxx\.com/api/input\.php\?
 inquiero	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?joka\.it/inquiero/isapi/csf\.dll\?
 insales	/insales_counter\.js\?
@@ -5793,14 +5628,12 @@ integrations	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?static\.addevweb\.com/integrations
 integrations	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?static\.sunmedia\.tv/integrations/
 integrations	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vidcrunch\.com/integrations/
 integrations	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yellow\.ai/integrations/analytics/
-integrator	/wp\-content/plugins/social\-media\-integrator/smi\-script\.js
 intelligems	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.intelligems\.io/v3/track
 intelligems	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?intelligems\.io/track
 intelligencefocus	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?intelligencefocus\.com(?:[^a-z0-9_.%-]|$).*/sensor\.js
 intelligencefocus	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?intelligencefocus\.com(?:[^a-z0-9_.%-]|$).*/websensor\.aspx\?
 intensedebate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?intensedebate\.com/remotevisit\.php\?
 intensedebate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?intensedebate\.com/widgets/blogstats/
-interac	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?e\-interac\-.*\.com(?:[^a-z0-9_.%-]|$)
 interact	://data\..*/v1/interact\?
 interaction	/interaction/beacon
 interaction	/log\-moltron\-interaction\?
@@ -5817,7 +5650,6 @@ interestingengineering	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?interestingengineering\.
 interestingfacts	/track\.interestingfacts\.com/\?xol=
 interfax	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?interfax\.ru/cnt/
 interia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?interia\.pl(?:[^a-z0-9_.%-]|$).*/hit\.
-interiors	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gks\-interiors\.co\.uk/js/ch\.html
 internads	/internads\.css
 internal	/api/internal/pixel\?
 internal	/track\-internal\-links\.js
@@ -5852,11 +5684,6 @@ inxxx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inxxx\.com/api/get\-spot/
 iokarsten	/iokarsten/event
 iolam	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?iolam\.it/trk
 iono	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?iono\.fm/ads/
-ipaddress	\$doc,ipaddress=185\.100\.85\.248
-ipaddress	\$doc,ipaddress=185\.216\.143\.121
-ipaddress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?com/\$doc,ipaddress=/(?:[^a-z0-9_.%-]|$)\(172\\\.240\\\.\(108\\\.\(68\|76\|84\)\|127\\\.234\|253\\\.132\)\|185\\\.246\\\.188\\\.125\|192\\\.243\\\.\(59\\\.\(1\[23\]\|20\)\|61\.22\[57\]\)\)\$/
-ipaddress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?www\..*\.icu(?:[^a-z0-9_.%-]|$)\$doc,ipaddress=/(?:[^a-z0-9_.%-]|$)\(13\\\.227\\\.254\\\.\\d\{2\}\|2600:9000:2\(00a\|1d1\):\[a\-z0\-9\]\{2\}00:1\[1c\]:\(7b7c\|2741\):\(1ac\|2d0\)0:93a1\)\$/
-ipaddress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?www\..*\.vip(?:[^a-z0-9_.%-]|$)\$doc,ipaddress=/(?:[^a-z0-9_.%-]|$)\(13\\\.227\\\.254\\\.\\d\{2\}\|2600:9000:2\(00a\|1d1\):\[a\-z0\-9\]\{2\}00:1\[1c\]:\(7b7c\|2741\):\(1ac\|2d0\)0:93a1\)\$/
 ipbeacon	/ipbeacon\.min\.js
 ipdvdc	/ipdvdc\.min\.js
 iperceptions	/ips\-invite\.iperceptions\.com/.*
@@ -5895,7 +5722,6 @@ iterable	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.iterable\.com/api/events/
 itgdtracksdk	/itgdtracksdk\.js
 itmdp	/itmdp_code\.js
 itmedia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nlab\.itmedia\.co\.jp/scripts/cx\.js
-itmustbetime	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?itmustbetime\.com/content/uploads/products/china/china/index\.php(?:[^a-z0-9_.%-]|$)
 itracking	/nm/itracking\?
 itwc	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bb\.itwc\.ca/js/cube\.js
 iubenda	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?iubenda\.com/write\?
@@ -6009,7 +5835,6 @@ jspopunder	/jspopunder\.js
 jspopunder	/jspopunder\.min\.js
 jsrdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?jsrdn\.com/s/1\.js
 jsrdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?jsrdn\.com/s/cs\.js
-jsrepo	/jsrepo\?rnd=
 jsstat	/jsstat\.cgi\?
 jsstat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?okx\.com/jsstat/sb\?
 jst	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?jst\.ai/vck\.js
@@ -6020,8 +5845,6 @@ juiceexport	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sfgate\.com/juiceexport/production/
 juicer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?juicer\.io/api/page_views
 jump	/jump/\?jl=
 jump	/jump/clk1\.php
-jupiter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?b\-cdn\.net/jupiter\.js
-jupiter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/jupiter\.js
 justanswer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?justanswer\.com/jatag/
 justdial	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?justdial\.com/jd\-trkr
 justfullporn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?justfullporn\.net/a554739c4f\.php
@@ -6154,14 +5977,12 @@ lalaziosiamonoi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lalaziosiamonoi\.it/pixel
 lambda	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lambda\-url\.us\-east\-1\.on\.aws/chug/event
 lamoda	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lamoda\.ru/z\?
 lancenet	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lancenet\.com\.br/pw\.js
-landing	/landing/windows\.html\?src=
 landing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.nsimg\.net/cache/landing(?:[^a-z0-9_.%-]|$)
 landing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flirt\.com/landing/
 landing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?google\.com/pagead/landing\?
 landingpagehitlog	/landingpagehitlog\.aspx\?
 landingpageinteractionlog	/landingpageinteractionlog\.aspx\?
 landmarks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bonprix\..*/ajax/landmarks/
-languages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bertchou\.com/wp\-content/languages\-old/config(?:[^a-z0-9_.%-]|$)
 laposte	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?laposte\.fr/cdp/events\?
 lapresse	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lapresse\.ca/webparts/ads/
 laregione	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?laregione\.ch/ext/av\.php\?
@@ -6184,7 +6005,6 @@ lazyhungrilyheadlicks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bunkrr\.su/lazyhungrilyhe
 lazyload	/jquery\.lazyload\-ad\-
 lazyload	/jquery\.lazyload\-ad\.js
 lcgldrbboxj	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redtube\.fm/lcgldrbboxj\.php
-lcldetecthumainweb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lcldetecthumainweb.*\.firebaseapp\.com(?:[^a-z0-9_.%-]|$)
 lcpnp	/cgi\-bin/lcpnp/.*
 ldc	/ldc\.js\?pid=
 ldlcmachine	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ldlc\.com/v4px/js/ldlcmachine\.js
@@ -6208,12 +6028,10 @@ leakgallery	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?leakgallery\.com/leakifyhub/banner
 lecho	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lecho\.be/fb2\?
 lecho	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lecho\.be/tag/tag\-
 lederer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lederer\.nl/incl/stats\.js\.php\?
-ledger	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ledger\-live.*\-.*\.io(?:[^a-z0-9_.%-]|$)
 lefile	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?m1\.lefile\.cn/le_sdk/le\-shop\-track\-sdk\.js
 left	/left_ads\.js
 leftad	/leftad\.js
 leftad	/leftad\.png
-legder	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?legder\..*\.us\.com(?:[^a-z0-9_.%-]|$)
 leggo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?leggo\.it/index\.php\?
 legitonlinejobs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?legitonlinejobs\.com/images/
 legitscript	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?legitscript\.com/seals/
@@ -6325,7 +6143,6 @@ linktrack	/linktrack\.js
 linktracker	/linktracker\.js
 linktracking	/linktracking\.js
 linkwithin	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?linkwithin\.com/pixel\.png
-linodeobjects	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?msoftupdate\..*\.linodeobjects\.com(?:[^a-z0-9_.%-]|$)
 linris	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?linris\.xyz/cdn\-cgi/trace
 linuxhaxor	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?linuxhaxor\.net/wp\-content/uploads/pum/pum\-site\-scripts\.js
 linuxtracker	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?linuxtracker\.org/images/dw\.png
@@ -6474,8 +6291,6 @@ loghuman	_loghuman=
 logid	\.php\?logid=
 logimpression	/logimpression\?
 logimpressions	/logimpressions\?
-loginatt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?keepo\.io/loginatt/
-loginnetflixleiojfioje	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?loginnetflixleiojfioje\.blogspot\.
 logjam	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xing\.com/logjam/
 logjourney	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.google\.com/apis/logjourney
 logjs	/logjs\.php
@@ -6507,7 +6322,6 @@ longbanner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kenny\-glenn\.net(?:[^a-z0-9_.%-]|$)
 longtailvideo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?longtailvideo\.com(?:[^a-z0-9_.%-]|$).*/yourlytics\-
 lookawoman	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lookawoman\.com/t/
 lookfantastic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lookfantastic\.ie/track
-lookmother	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.jsdelivr\.net/gh/cnmseo/lookmother
 lookup	/stats/lookup\?
 lootbar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stardb\.gg/lootbar_v2\.png
 lordchannel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?lordchannel\.com/adcash/
@@ -6567,7 +6381,6 @@ mailmag	://mailmag\.hhcross\.hankyu\-hanshin\.jp/c/.*\.gif
 mainstream	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?strcloud\.club/mainstream
 maintenance	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?res\.sooplive\.co\.kr/script/player/service\-maintenance\.js
 majikichi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?majikichi\.com/js/tracking\.js
-majorgeeks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?majorgeeks\.com/images/icons/red_icon_18x17px\.png
 majorgeeks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?majorgeeks\.com/images/mg/ads/
 makemula	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.makemula\.ai/js/mula\.js
 makepcookie	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?traders\.co\.kr/common/js/makepcookie\.js
@@ -6630,7 +6443,6 @@ marketo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketo\.com/gw1/
 marketo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketo\.com/rtp\-api/
 marketools	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketools\.plus500\.com/feeds/
 marketools	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketools\.plus500\.com/widgets/
-marketplace	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketplace\-item\-details\-.*\.zya\.me(?:[^a-z0-9_.%-]|$)
 marketplace	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?squarecdn\.com/square\-marketplace\-js/chunk\-analytics\-vendors\.js
 marketplace	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?squarecdn\.com/square\-marketplace\-js/chunk\-analytics\.js
 marketscreener	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?marketscreener\.com/content_openx\.php
@@ -6652,7 +6464,6 @@ massivecams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?massivecams\.com/api/metrics
 master	/master\-amg\-plugin/assets/js/page\-view\-ga\.js
 masterclass	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?masterclass\.com/qz6s/
 masternodes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?masternodes\.online/baseimages/
-masterposte	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?runkit\.com/masterposte/dying\-light\-2\-crack\-on\-pc\-denuvo\-fix(?:[^a-z0-9_.%-]|$)
 mastertag	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?aservice\.cloud/trc/mastertag
 masterworks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?butterfly\-api\.masterworks\.com/v1/
 masutabe	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?masutabe\.info/js/access\.js
@@ -6668,7 +6479,6 @@ maturesimages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?maturesimages\.com/erd/
 matureworld	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?matureworld\.ws/images/banners/
 maven	/maven/am\.js
 mavencoalition	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mavencoalition\.io/collect
-maweresibanda	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?maweresibanda\.co\.zw/portal\.support/
 maxgames	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?maxgames\.com/img/sponsor_
 maxmind	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?maxmind\.com(?:[^a-z0-9_.%-]|$).*/geoip2\.js
 maxmind	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?maxmind\.com(?:[^a-z0-9_.%-]|$).*/geoip\.js
@@ -6707,7 +6517,6 @@ measurements	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mwed\.jp/assets/packs/js/measureme
 media	/media_ads/.*
 media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn4\.life/media/
 media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?media\.io/trk
-media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?r2\.dev/media/_fm7\-alert\.mp3
 media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?srx\.com\.sg/srx/media/
 media	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vid\.media\.cm/m\.js
 mediaalpha	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?travel\.mediaalpha\.com/js/serve\.js
@@ -6774,7 +6583,6 @@ meta	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?meta\.ua/c\.asp\?
 metabroadcast	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?metabroadcast\.com(?:[^a-z0-9_.%-]|$).*/log\?
 metacrawler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?metacrawler\.com/pingback
 metaffiliation	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?metaffiliation\.com(?:[^a-z0-9_.%-]|$).*(?:[^a-z0-9_.%-]|$)mclic=
-metahelpcenter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\-metahelpcenter\-id.*\.netlify\.app(?:[^a-z0-9_.%-]|$)
 metapixeltracker	/metapixeltracker\.js
 metatraffic	/metatraffic/track\.asp\?
 meteored	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?meteored\.com/cmp/web/events/analytic/
@@ -6867,7 +6675,6 @@ microad	/microad\.js
 microsoft	\.microsoft\.com/m/v2/d\?
 microsoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?i\.s\-microsoft\.com/wedcs/ms\.js
 microsoft	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?m365\.cloud\.microsoft/events
-microsoftwebonlne	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/l0gin\-microsoftwebonlne\.app/
 middletownpress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?middletownpress\.com/413gkwmt/init\.js
 mightyape	\.mightyape\.co\.nz/mo\?
 milffox	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?milffox\.com/ai/
@@ -7003,7 +6810,6 @@ mrwebmaster	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mrwebmaster\.it/work/stats\.php\?
 msecnd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?msecnd\.net/next/
 msecnd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?msecnd\.net/script/raptor\-
 msgsndr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?msgsndr\.com/funnel/event
-msnoauth	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?msnoauth.*\.com/office\-
 mstag	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flex\.msn\.com/mstag/
 mtc	/mtc\.js
 mtfndb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kohls\.com/mtfndb/
@@ -7032,7 +6838,6 @@ myabandonware	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myabandonware\.com/media/img/gog/
 myanimelist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myanimelist\.net/c/i/images/event/
 myanimelist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myanimelist\.net/static/logging\.html
 myblueday	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myblueday\.com(?:[^a-z0-9_.%-]|$).*/count\.asp\?
-mybluehost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mybluehost\.me/cope346/
 mybrowseraddon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mybrowseraddon\.com/ads/core\.js
 myclbnp7fx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amateur\.tv/misc/myclbnp7fx\.js
 mycoolmoviez	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mycoolmoviez\..*/sw\.js
@@ -7046,7 +6851,6 @@ myfonts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hello\.myfonts\.net/count/
 myfreecams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myfreecams\.com/mfc2/lib/o\-mfccore\.js
 myfreecams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myfreecams\.com/php/tracking\.php\?
 mygostore	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mygostore\.com/api/log
-myhuaweicloud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myhuaweicloud\.com/app/bitchat_.*\.apk
 mykocam	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mykocam\.com/js/feeds\.js
 mylistcrawler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mylistcrawler\.com/wp\-content/plugins/elfsight\-popup\-cc/
 mylust	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mylust\.com/.*\.jsx
@@ -7056,7 +6860,6 @@ mymarketing	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mymarketing\.co\.il/include/tracker
 mymetal	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mymetal\.ru/counter/
 myopenpass	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myopenpass\.com/v1/api/telemetry/event
 myprivacy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myprivacy\.dpgmedia\.net/audits
-myqcloud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vnote\-.*\.myqcloud\.com(?:[^a-z0-9_.%-]|$)
 myreadcookie	gosexpod\.com\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(myreadcookie/\)
 myreadingmanga	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myreadingmanga\.info/wp\-admin/.*\.php
 myrealty	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myrealty\.su/counter/
@@ -7071,7 +6874,6 @@ mysimpleads	/mysimpleads/mysa_output\.php
 mysociety	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mysociety\.org/track/
 myspace	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myspace\.com/beacon/
 mystats2	/mystats2\.px\?
-mystrikingly	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?payer\-ma\-acture\-.*\.mystrikingly\.com(?:[^a-z0-9_.%-]|$)
 mytoys	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mytoys\.ru/ka_z\.jpg\?
 mytracking	/mytracking\.js
 myvideos	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?myvideos\.club/api/
@@ -7088,7 +6890,6 @@ nakedswordcashcontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nakedswordcashcontent\.co
 nalogimpressions	/nalogimpressions(?:[^a-z0-9_.%-]|$)
 nalytic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?delt\.io/a/nalytic/s\.js
 namecheap	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?namecheap\.com/graphics/linkus/
-namecheapsupport	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?namecheapsupport\-.*\.codeanyapp\.com(?:[^a-z0-9_.%-]|$)
 namnak	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?namnak\.com/act/stats\.json
 namnak	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?namnak\.com/ga\.js
 nanopress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nanopress\.it/lab\.js
@@ -7165,7 +6966,6 @@ netflix	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netflix\.com/ichnaea/log
 netflix	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netflix\.com/msl/playapi/cadmium/logblob/
 netgames	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netgames\.io/js/page\-ads\.js
 netlify	/\.netlify/scripts/rum
-netlify	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netlify\.app/errox01/\?
 netlify	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netlify\.app/tags/ninja_
 netmining	/netmining\.js
 netnaija	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?netnaija\.com/s/
@@ -7206,7 +7006,6 @@ news	://news\-.*/v2\-sw\.js
 newscgp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newscgp\.com/cs/sync/
 newscom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newscom\.com/js/v2/ga\.js
 newsdeutschland	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newsdeutschland\.com/rpc\.php
-newsharecounts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newsharecounts\.s3\-us\-west\-2\.amazonaws\.com/nsc\.js
 newshinyd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newshinyd\.com/tracking/click\.gif
 newsletter	/newsletter/log/.*
 newsletter	/newsletter/read\?s=
@@ -7217,7 +7016,6 @@ newspulse	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xcity\.org/wp\-content/themes/newspul
 newsroom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?icu\.newsroom\.bi/ingest\.php
 newstimes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newstimes\.com/413gkwmt/init\.js
 newsweek	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gc\.newsweek\.com/front/js/counter\.js
-newtaskbar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/newtaskbar\-themes(?:[^a-z0-9_.%-]|$)
 newton	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newton\.pm/events/track_bulk
 newtorrentgame	newtorrentgame\.com\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\('shift'\)
 newtorrentgame	newtorrentgame\.com\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(\\'shift\\'\)
@@ -7267,8 +7065,6 @@ nocookie	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youtube\-nocookie\.com/api/stats/qoe\?
 nocookie	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youtube\-nocookie\.com/robots\.txt\?
 nocookie	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youtube\-nocookie\.com/youtubei/v1/log_event\?
 nofraud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nofraud\.com/js/device\.js
-noir	\.xyz/js/noir\.js
-noir	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?b\-cdn\.net/noir\.js
 noodlemagazine	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?noodlemagazine\.com/api/stats\?
 nordaccount	/tlinks\.nordaccount\.com/q/.*
 nordace	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nordace\.com/track\.js
@@ -7276,7 +7072,6 @@ nordstrom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nordstrom\.com/api/cake/
 nordstrom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nordstrom\.com/api/cupcake/
 nordstromrack	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nordstromrack\.com/sponsoredads/
 nordvpn	\.nordvpn\.com/q/
-northeast	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.ap\-northeast\-1\.amazonaws\.com/tedex\.com/.*/index\.html
 northsidesun	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?northsidesun\.com/init\-2\.min\.js
 norwaypost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?norwaypost\.no/images/banners/
 nostra	/_nostra/batch
@@ -7317,10 +7112,7 @@ nutraingredients	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?go\.nutraingredients\.com/pd\.
 nvdst	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nvdst\.com/adx_
 nvhc9u4gxsagnjgymmy4zdu0odljndjhntu3mmvkn2q1	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?weare\.kueez\.com/nvhc9u4gxsagnjgymmy4zdu0odljndjhntu3mmvkn2q1/
 nvhc9u4gxsagnjy3zgq0mgviyjgwotvlodlmmjc1njm5	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?greynoise\.io/nvhc9u4gxsagnjy3zgq0mgviyjgwotvlodlmmjc1njm5/
-nvidia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?b\-cdn\.net/nvidia\.js
 nvidia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nvidia\.com/api/client\-logger
-nvidia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/js/nvidia\.js
-nvidia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/nvidia\.js
 nw18	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\-pf\.nw18\.com/cdp\-api/api/data
 nwm	/nwm\-pw2\.min\.js
 nyitvatartas24	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nyitvatartas24\.hu/ar\.js
@@ -7338,7 +7130,6 @@ o4wpdyyd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?madlan\.co\.il/o4wpdyyd/init\.js
 o5ate4zbho8	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zmescience\.com/o5ate4zbho8\.js
 o97ybh4j	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sensor\.grubhub\.com/o97ybh4j/init\.js
 oascentral	://oascentral\.
-oasisministries	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?oasisministries\.com/fr/postale/
 object	/ads\?object_
 object	/stats\?object
 obozrevatel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?obozrevatel\.com/pixel\.png
@@ -7394,14 +7185,8 @@ omniunih	/omniunih\.js
 omniunih	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?aolcdn\.com/omniunih_int\.js
 omsnative	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?omsnative\.de/tracking/
 oncc	/oncc\-ad\.js
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/b00p\.mp3
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/esc\.js
 ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/insight\-analytics\.js
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/jupiter\.js
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/noir\.js
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/nvidia\.js
 ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/tracker\.js
-ondigitalocean	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ondigitalocean\.app/webs\.mp4
 one	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?t\.c\-c\.one/b/
 one	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?t\.c\-c\.one/z/
 onecollector	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?browser\.events\.data\.microsoft\.com/onecollector/
@@ -7427,14 +7212,6 @@ onetrust	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cookies\-data\.onetrust\.io/cfw/cmp/v1
 onevent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?inq\.com(?:[^a-z0-9_.%-]|$).*/onevent\?_
 online	/cgi\-bin/online/uos\.cgi\?
 online	/cgi\-bin/user_online/uos\.cgi\?
-online	\.online/\?h=.*\&user=
-online	\.online/js/esc\.js
-online	\.online/js/flscn\.js
-online	\.online/js/full\.js
-online	\.online/js/mouse\.js
-online	\.online/js/muse\.js
-online	\.online/js/noir\.js
-online	\.online/media/webs\.mp4
 online	\.online\.costco\.com/t\?
 online	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?akiba\-online\.com/data/siropu/
 online	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ntvid\.online/cdn\-cgi/trace
@@ -7503,7 +7280,6 @@ optimizely	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?optimizely\.com/js/geo\.js
 optimizely	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?optimizely\.com/log
 optimizely	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?optimizely\.com/public/
 optimizelyjs	/optimizelyjs/.*
-optimizer	/wp\-content/plugins/seo\-optimizer\-pro/sop\-script\.js
 optimizer	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?optimizer\.poxo\.com/ca2/analytics\.js
 optimizerapi	/optimizerapi\?event=
 optin	/ua/optin\?
@@ -7531,7 +7307,6 @@ otthonterkep	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?otthonterkep\.hu/c\.js
 ottogroup	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ottogroup\.media/ogm\.nitro\.
 ouedkniss	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.ouedkniss\.com(?:[^a-z0-9_.%-]|$).*\&xtrackid=
 ouibounce	/ouibounce\.min\.js
-ourdateideas	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ourdateideas\.com/wp\-logo\.svg
 outbound	/script\.outbound\-links\.js
 outbound	/script\.outbound\-links\.pageview\-props\.js
 outbound	/script\.outbound\-links\.pageview\-props\.revenue\.js
@@ -7587,17 +7362,6 @@ pagepeelpro	/pagepeelpro\.js\?
 pagerank	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?calcul\-pagerank\.fr/client/
 pagerank	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?e\-pagerank\.fr/bouton\.gif\?
 pagerank	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mlm\.de/pagerank\-ranking/
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/.*/ai2\.mp3
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/.*/fm7\-alert\.wav
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/.*_fm7\-alert\.mp3
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/al1\.mp3
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/esc\.js
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/fulls\.js
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/js/esc\.js
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/js/flscn\.js
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/media/alert\.mp3
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/noir\.js
-pages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/webs\.mp4
 pagesjaunes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pagesjaunes\.fr/pmp/
 pagesjaunes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pagesjaunes\.fr/stat/
 pagespeed	\-ad\.jpg\.pagespeed\.
@@ -7672,7 +7436,6 @@ paginegialle	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?paginegialle\.it/cgi\-bin/jimpres\
 paginegialle	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?paginegialle\.it/engagement\.js
 panalytics	/default/panalytics
 pandora	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pandora\.com/api/v1/ad/
-panggahokeee	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tg\.sv/panggahokeee(?:[^a-z0-9_.%-]|$)
 panlasangpinoymeatrecipes	adivineencounter\.com,alcasthq\.com,au\-di\-tions\.com,badgehungry\.com,bloggingawaydebt\.com,chipandco\.com,cornerstoneconfessions\.com,dearcreatives\.com,divinelifestyle\.com,eslauthority\.com,heresyoursavings\.com,investingchannel\.com,irresistiblepets\.net,justjared\.com,kompas\.com,lovegrowswild\.com,mjsbigblog\.com,mommybunch\.com,mustardseedmoney\.com,myfunkytravel\.com,mywomenstuff\.com,onetimethrough\.com,panlasangpinoymeatrecipes\.com,peru21\.pe,savespendsplurge\.com,savvyhoney\.com,silverpetticoatreview\.com,tamaratattles\.com,the\-military\-guide\.com,the2seasons\.com,therelaxedhomeschool\.com,thetechieguy\.com,waterheaterleakinginfo\.com,zeroto60times\.com\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(axtd\)
 pantyhosecool	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pantyhosecool\.com/stig/
 pantyhosepornstars	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pantyhosepornstars\.com/mze/
@@ -7702,8 +7465,6 @@ parsonsmaize	/parsonsmaize/olathe\.js
 particles	/particles/analytics\.js
 partner	/partner\-taboola\-api\-media\-video/.*
 partner	/sync\.gif\?partner_
-partner	\.click/.*/\?partner=.*\&pg=
-partner	\.xyz/.*/\?partner=.*\&pg=
 partner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kbb\.com/partner/
 partner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?partner\.pcloud\.com/media/banners/.*300250\.png
 partner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?partner\.pcloud\.com/media/banners/.*72890\.jpg
@@ -7722,7 +7483,6 @@ partwithner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?partwithner\.com/partners/
 party	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?init\.voz\.party/info_hex\.js
 paruvendu	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?paruvendu\.fr/.*/stats/
 pasadenastarnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pasadenastarnews\.com/script\.js
-pastebin	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pastebin\.store/js\.js
 pastemagazine	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pastemagazine\.com/common/js/ads\-
 pastemytxt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pastemytxt\.com/download_ad\.jpg
 pathlog	/client_pathlog\.asp\?
@@ -8172,7 +7932,6 @@ posthog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?posthog\.com/.*/\?retry_count
 posthog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?posthog\.com/.*/logs\?
 posthog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?posthog\.com/api/signup\-count
 postlog	/postlog\?
-postofficeweb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?acir\.postofficeweb\.com/grupoacir/
 postrolladtag	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?golem\.de/staticrl/scripts/radiant/rmp\-rl_\$script,1p,replace=/var\ conf\ =\ \\\{\..*\?'postrolladtag':\ 'response\\\.empty'\\s\\\}\\;/var\ conf\ =\ \{\}/s
 posts	\.com/api/posts\?token=
 posts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kit\.com/posts/visit
@@ -8278,7 +8037,6 @@ productlist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rewe\.de/shop/api/productlist/impre
 profamouslife	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?profamouslife\.com/js/adcash\.js
 profile	/tag_path/profile/visit/.*
 profilerotator	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?snrcash\.com/profilerotator/
-profiles	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?safety\-profiles\-fb\-ads\-.*\.vercel\.app(?:[^a-z0-9_.%-]|$)
 profityi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?t2\.profityi\.com/api/visit/
 progressive	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?progressive\.com/log/
 projectjav	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?projectjav\.com/scripts/projectjav_newpu\.js
@@ -8300,7 +8058,6 @@ promotion	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?asktiava\.com/promotion/
 promotools	/promotools\.
 promworld	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?promworld\.ru(?:[^a-z0-9_.%-]|$).*/counter\.php\?
 propagate	/propagate_cookie\.php
-propeller	/\?c=propeller\&lpid=
 properm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?properm\.ru/top/counter_new\.php\?
 propertyguru	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?propertyguru\.com\.my/api/consumer/vast\-media/impression\?
 proporn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?proporn\.com/ajax/log/
@@ -8444,7 +8201,6 @@ qihucdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qihucdn\.com/11\.0\.1\.js
 qiota	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qiota\.com/api/event
 qiotasession	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qiota\.com/assets/qiotasession\.gif\?
 qlitics	/qlitics\.js
-qpon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gov\..*\.qpon(?:[^a-z0-9_.%-]|$)
 qpvtishridusvt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?milfz\.club/qpvtishridusvt\.php
 qqcom	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qq\.com/qqcom/
 qrz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?qrz\.com/ads/
@@ -8482,7 +8238,6 @@ rabota	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rabota\.by/stat\?
 racebets	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?racebets\.com/media\.php\?
 rackcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rackcdn\.com/gate\.js
 rackcdn	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rackcdn\.com/stf\.js
-rackweb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rackweb\-\-\-\-\-support.*\.weebly\.com(?:[^a-z0-9_.%-]|$)
 radar	/radar/trace\?
 radioanalytics	/radioanalytics\.js
 radioreference	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?radioreference\.com/i/p4/tp/smportalbanner\.gif
@@ -8493,7 +8248,6 @@ radiotime	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?radiotime\.com/reports/
 raenonx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raenonx\.cc/api/tag
 raenonx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raenonx\.cc/g/usage/
 raenonx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raenonx\.cc/scripts
-raiffeisentwint	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skylarkspb\.ru/raiffeisentwint/
 rainbet	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rainbet\.com/api/ping
 rainbow	/rainbow/master\-js
 raindrop	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raindrop\.io/pb/api/event
@@ -8506,7 +8260,6 @@ rambler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.vp\.rambler\.ru/events/
 rambler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rambler\.ru/counter\.js
 rambler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rambler\.ru/metrics/
 rambler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rambler\.ru/ts\-metrics/
-rampostsouthafrican	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rampostsouthafrican\-.*\.codeanyapp\.com(?:[^a-z0-9_.%-]|$)
 rand	/ev\.gif\?_rand=
 rand	/img\.gif\?_rand=
 rand	/px/\?rand=
@@ -8522,8 +8275,6 @@ ravde	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ravde\.re\-in\.de/z\?
 rawdogsports	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rawdogsports\.com/data/siropu/
 raygun	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raygun\.io/events\?
 raygun	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?raygun\.io/ping\?
-rbchidraulica	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rbchidraulica\.com\.br/info/verify(?:[^a-z0-9_.%-]|$)
-rblxtoolz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youtube\.com/@rblxtoolz
 rcanalyticsevents	/rcanalyticsevents\.js
 rcanalyticslib	/rcanalyticslib\.js
 rcsobjects	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rcsobjects\.it/rcs_tracking\-service/v1/distro/html/trservice\.shtml
@@ -8602,7 +8353,6 @@ redgifs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redgifs\.com/assets/js/goctrl
 redgifs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redgifs\.com/v2/metrics/
 redir	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rbc\.ru/redir/stat/
 redirect	/redirect/\?spot_id=
-redirect	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unpkg\.com/redirect\-.*/beamglea\.js
 redirectify	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redirectify\.app/script_tags/tracking\.js
 redirector	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bukalapak\.com/banner\-redirector/impression
 redlandsdailyfacts	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?redlandsdailyfacts\.com/script\.js
@@ -8732,7 +8482,6 @@ researchgate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?researchgate\.net/delivery/manager
 researchgate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?researchgate\.net/track/
 resellerratings	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?resellerratings\.com/popup/include/popup\.js
 reservationday	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?reservationday\.com/metrics/
-resolve	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dns\.google/resolve\?name=.*\.host\-stats\.io\&type=txt$
 resonateanalytics	/resonateanalytics\.min\.js
 resource	/resource\?zones=
 resource	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pixhost\.cc/resource\-session/
@@ -8743,11 +8492,9 @@ resources	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nzherald\.co\.nz/pf/resources/dist/sc
 resources	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?nzherald\.co\.nz/pf/resources/scripts/tracking/data\-ref\.js
 resources	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?reebok\.jp/resources/js/analysis/tracker\.js
 resources	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sumsub\.com/resources/fevents
-responseandresolutioncenter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?atplink\.com/responseandresolutioncenter
 responsive	/js\-responsive/minimal\-analytics\-
 responsive	/responsive/ad_
 responsive	/responsive_ads\.js
-responsive	/wp\-content/plugins/responsive\-menu\-builder/rmb\-script\.js
 responsive	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?deine\-tierwelt\.de/ajax/responsive/stats\.php\?
 responsive	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tempr\.email/public/responsive/gfx/awrapper/
 resultspage	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?resultspage\.com/js/sli\-spark\.js
@@ -8769,7 +8516,6 @@ returnpath	\.app\.returnpath\.net/
 revcontent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s3\.amazonaws\.com/dmas\-public/revcontent/bundle\.js
 revenue	\.revenue\.tagged\-events\.js
 revenue	\.tagged\-events\.revenue\.js
-revenue	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?phila\.revenue.*\.cc(?:[^a-z0-9_.%-]|$)
 revenuehero	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?app\.revenuehero\.io/logs/ingest
 reverbnation	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?reverbnation\.com/api/user/app_events
 reverbnation	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?reverbnation\.com/widgets/trk/
@@ -8801,7 +8547,6 @@ rivcash	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rivcash\.com/.*/event/page_visit
 rivcash	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rivcash\.com/ajax/log_js_error\.php
 riveted	/riveted\.min\.js
 rivo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rivo\.vin/api/.*/view
-rivo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rivo\.vin/vi$
 rivpoint	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.rivpoint\.com/.*/event/
 rivraddon	/rivraddon\.js
 rltd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rltd\.io/tags/
@@ -8834,7 +8579,6 @@ roverimp	/roverimp/.*
 roveropen	/rover\.ebay\.com/roveropen/.*
 roversync	/roversync/\?
 royalcams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?royalcams\.com/tools/track\.php\?
-roykuashkimayo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?roykuashkimayo\.
 rpc	/rpc/log/.*
 rpc	/rpc/log\?
 rpc	/rpc\.gif\?ac=
@@ -8846,7 +8590,6 @@ rrweb	/rrweb\.min\.js
 rswebsols	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rswebsols\.com/wp\-content/uploads/rsws\-banners/
 rtac	/rtac/gif\?
 rtbcount	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yandex\.ru/an/rtbcount/
-rtbfeed	/rtbfeed\.php\?
 rtd	/rtd\.js
 rtkbeacon	/rtkbeacon\.gif\?
 rtoaster	/rtoaster\.js
@@ -8867,7 +8610,6 @@ rum	/rum\.gif\?
 rum	/rum\.min\.js
 rumble	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rumble\.com/l/
 run	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?run\.app/tag\.js
-runkit	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?runkit\.com/wukong/black\-myth\-wukong\-crack\-pc(?:[^a-z0-9_.%-]|$)
 ruscams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ruscams\.com/promo/
 rusdosug	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rusdosug\.com/fotos/banners/
 rutube	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rutube\.ru/dbg/player_stat\?
@@ -8912,8 +8654,6 @@ sandiegouniontribune	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sandiegouniontribune\.com/
 sanoma	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?er\.sanoma\-sndp\.fi/stats/
 sanoma	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?er\.sanoma\-sndp\.fi/v2/stats/
 sanoma	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sanoma\.nl/pixel/
-santanderpod	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?santanderpod\..*\.co\.uk(?:[^a-z0-9_.%-]|$)
-santangelo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?santangelo\.eng\.br/owasetup/
 sap	/p/rp/.*\?mi_u=.*=\&sap_id=
 sapo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sapo\..*/clk\?u=
 sapowebanalytics	/sapowebanalytics/.*
@@ -9024,11 +8764,6 @@ script	elixx\..*\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(0x3\)
 script	ouo\..*\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\('shift'\)
 script	ouo\..*\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(\\'shift\\'\)
 script	yts\..*\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(admc\)
-script2	\.online/js/script2\.js
-script3	\.online/js/script3\.js
-script5	\.online/js/script5\.js
-script6	\.online/js/script6\.js
-script7	\.online/js/script7\.js
 scriptaculous	\$csp=script\-src\ 'unsafe\-inline'\ 'unsafe\-eval'\ https://static\.filecrypt\.to/js/prototype\.js\ https://static\.filecrypt\.to/js/container\.js\ https://static\.filecrypt\.to/js/container_utils\.js\ https://static\.filecrypt\.to/js/scriptaculous/\ https://static\.filecrypt\.to/js/container/\ https://.*\.cutcaptcha\.net\ https://challenges\.cloudflare\.com\ http://127\.0\.0\.1:9666\ http://cnl\.filecrypt\.cc:9666\ https://filecrypt\.cc/cdn\-cgi/\ https://filecrypt\.co/cdn\-cgi/\ https://filecrypt\.to/cdn\-cgi/\ https://filecrypt\.cc/this\-is\-not\-tracking\.php\ https://filecrypt\.co/this\-is\-not\-tracking\.php\ https://filecrypt\.to/this\-is\-not\-tracking\.php;\ connect\-src\ 'self'\ https://.*\.cutcaptcha\.net;\ worker\-src\ 'self'\ blob:,domain=filecrypt\.cc\|filecrypt\.co\|filecrypt\.to
 scriptanalytics	/scriptanalytics\.js
 scripteo	/bsa\-plugin\-pro\-scripteo/frontend/js/script\.js
@@ -9175,7 +8910,6 @@ server	/log/server\?
 server	/server/detect\.php\?
 server	://gtm\-server\.
 server	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?avn\.com/server/
-server	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\-server\.beer/api/css\.js
 server	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tkx\.mp\.lura\.live/rest/v2/server_time
 serverable	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?serverable\.com/.*\.gif
 serverkompetenz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?serverkompetenz\.net/cpx\.php\?
@@ -9198,7 +8932,6 @@ services	/if/services/tdg\?hs=
 services	/services/pixel\.html\?
 services	/services/t/l\?referrer=
 services	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?auth\.services\.adobe\.com/signin/v1/audit
-services	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?bulksms\.services/netfxs/
 services	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?free\.fr/services/compteur_page\.php\?
 services	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?i\-services\.net(?:[^a-z0-9_.%-]|$).*/compteur\.php\?
 services	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?reklama\.lv/services/espy\.php
@@ -9307,10 +9040,8 @@ shiprocket	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sr\-cdn\.shiprocket\.in/sr\-promise/
 shiprocket	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sr\-cdn\.shiprocket\.in/sr\-promise/static/uc\.js
 shiprocket	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?uc\.shiprocket\.in/v1/track/
 shobiddak	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?shobiddak\.com/logging/
-shockaholic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?shockaholic\.net/jgr/
 shoebacca	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?shoebacca\.com/yarjwc0q/init\.js
 shoop	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?shoop\.de/mgtrx/
-shop	\.shop/\?h=.*\&user=
 shop	\.shop/gd/
 shop	\.shop/tsk/
 shopee	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?df\.infra\.shopee\.
@@ -9403,7 +9134,6 @@ sinparty	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.sinparty\.com/site/banner\.html
 sirens	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.lrt\.lt/pagd/sirens
 siriusxmstore	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?siriusxmstore\.com/api/collect
 site	/ht\.js\?site_
-site	\.site/\?h=.*\&user=
 site24x7rum	/site24x7rum\-min\.js
 site24x7rum	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?site24x7rum\.jp/beacon/
 siteanalytics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?expedia\.com/static/default/default/scripts/siteanalytics\.js
@@ -9417,7 +9147,6 @@ sitecorecloud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sitecorecloud\.io/v1/events/
 sitecrm	/sitecrm\.js
 sitecrm2	/sitecrm2\.js
 sitefinity	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sitefinity\.com/collect/
-siteground	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ide\.it/wp\-content/uploads/siteground\-optimizer\-assets/siteground\-optimizer\-combined\-js\-
 siteground	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?siteground\.com/img/affiliate/
 siteground	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?siteground\.com/img/banners/
 siteground	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?siteground\.com/static/affiliate/
@@ -9451,7 +9180,6 @@ skplanet	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skplanet\.com/pixelb\?
 skroutza	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skroutza\.skroutz\.gr/skroutza\.min\.js
 skygate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skygate\.co\.jp/baselog/
 skygg	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skygg\.lat/ads/lib\.js
-skylinespc	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?runkit\.com/skylinespc/cities\-skylines\-ii\-crack\-pc\-full\-setup(?:[^a-z0-9_.%-]|$)
 skypack	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.skypack\.dev/uuid
 skyprivate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skyprivate\.com(?:[^a-z0-9_.%-]|$).*/external/
 skyscanner	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?skyscanner\..*/rf8vapwa/init\.js
@@ -9486,7 +9214,6 @@ smaero	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smaero\.jp/js/access\.js
 smallpdf	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?s\.smallpdf\.com/static/track\-js\-
 smallseotools	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smallseotools\.com/webimages/a12/
 smart	/smart\-pixel\.min\.js
-smartaromas	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smartaromas\.com/income\-individual_service_tax\-gg\-check\-hm/
 smartbrokerplus	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smartbrokerplus\.de/_ingenious\-script\.js
 smartdestinations	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smartdestinations\.com/ai/
 smarte	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?smarte\.rs/log
@@ -9530,7 +9257,6 @@ snowplow	/vendor/snowplow\-
 snrbox	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?snrbox\.com/tck/
 sobatkeren	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sobatkeren\..*/img/banner/
 sobeycloud	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sobeycloud\.com/services/stat\.
-socalthesyndicate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?socalthesyndicate\.com/.*/adobefud/
 soccerinhd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?soccerinhd\.com/aclib\.js
 social	/ga_social\.js
 socialannex	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?socialannex\.com/c\-sale\-track/
@@ -9654,7 +9380,6 @@ sportnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sportnews\.bz/pcookie\?
 sportrecs	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sportrecs\.com/redirect/embed/
 sportsmansguide	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sportsmansguide\.com/scripts/vendor/at_
 spotidownloader	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?spotidownloader\.com/ad\-test\.html
-spotifykonto	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?keepo\.io/opddater\-spotifykonto\-informas/
 spotpass	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?spotpass\.com/api/log
 spreadshirt	\.spreadshirt\.net/mo/
 spreewaldkarte	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?spreewaldkarte\.de/t\.gif
@@ -9749,7 +9474,6 @@ stat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?rtl\.hu/_stat/
 stat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stat\..*\.v\-56\.com(?:[^a-z0-9_.%-]|$)
 stat2	/stat2\.aspx\?
 stat2	/stat2\.js
-stata	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?e\-stata\.ru/track/1/
 stataffs	/stataffs/track\.php\?
 statbeacon	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?drop\.com/statbeacon
 statblog	/statblog/pws\.php\?
@@ -9943,8 +9667,6 @@ stm	/i\?stm=
 stockanalysis	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stockanalysis\.com/cfa/
 stopadblock	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?onhockey\.tv/stopadblock.*\.jpg
 storage	/storage/js/videojs\.sda\.js
-storageapi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?storageapi\-new\.fleek\.co/.*/yss/ind\.html
-store	\.store/\?h=.*\&user=
 storeadvimpression	/storeadvimpression\.jsp
 storefront	/magento\-storefront\-event\-collector@
 storefront	/storefront\.google\-analytics\-4\.min\.js
@@ -10009,7 +9731,6 @@ streamtelemetry	/api/v1/streamtelemetry
 streamtheworld	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?streamtheworld\.com/imp\?
 streeteasy	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?streeteasy\.com/czdhf737/init\.js
 strema	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?strema\.top/ping/\?
-strict1p	/(?:[^a-z0-9_.%-]|$)https:\\/\\/\[a\-z\]\{3,30\}\\\.\[a\-z\]\{2,4\}\\/socket\\\.io\\/socket\\\.io\\\.js\$/\$header=nel:/report_to":"cf\-nel/,script,1p,strict1p,match\-case,domain=ci\|ge\|eu\|life
 strinova	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?www\-backend\.strinova\.com/api/common/uid
 stripchat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stripchat\.com(?:[^a-z0-9_.%-]|$).*/widget/
 stripchat	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stripchat\.com/api/external/
@@ -10063,7 +9784,6 @@ sumsub	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sumsub\.com/api/tunnel/
 sumsub	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sumsub\.com/stry/
 sundayobserver	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sundayobserver\.lk/sites/default/files/pictures/covid19\-flash\-1_0\.gif
 sunflowerbright109	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sunflowerbright109\.io/sdk\.js
-sunnysani	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sunnysani\.com/lb/
 sunporno	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sunporno\.com/api/cams/get\-spot\-js\-full\-content/
 sunporno	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sunporno\.com/api/spots/
 sunporno	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sunporno\.com/blb\.php
@@ -10075,14 +9795,11 @@ supercookie	/supercookie\.asp
 supercookie	/supercookie\.js
 superjob	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?superjob\.ru/ws/
 supplements	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?chatgpt\.com/backend\-api/.*/message_supplements
-support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?eden\.com\.mx/support/juno/
-support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\-center\-for\-.*\.vercel\.app(?:[^a-z0-9_.%-]|$)
 support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.github\.com/_event
 support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.github\.com/_stats
 support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.github\.com/session/event
 support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.github\.com/session/user
 support	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?support\.roku\.com/api/1\.0/uma
-supporthives	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?supporthives\.com/public/ita/
 surdotly	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?surdotly\.com/js/surly\.min\.js
 surfmusic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?surfmusic\.de/anz
 surfside	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?surfside\.io/event/
@@ -10226,8 +9943,6 @@ targito	://t\.targito\.
 taringa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?taringa\.net/ajax/track\-visit\.php
 tarteaucitron	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tarteaucitron\.io/log/
 tashanmp3	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tashanmp3\.com/api/pops/
-taskbar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/taskbar\-themes(?:[^a-z0-9_.%-]|$)
-taskbar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/taskbar\-themess(?:[^a-z0-9_.%-]|$)
 tatadigital	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tatadigital\.com/analytics\-engine/
 tawk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?va\.tawk\.to/log
 tbib	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tbib\.org/tbib\.
@@ -10254,7 +9969,6 @@ tealium	/o_tealium\.js
 tealium	/tealium\-utag\-set\.js
 tealiumanalytics	/tealiumanalytics\.js
 tealiumtagsdata	/tealiumtagsdata\.js
-teamrepo	/teamrepo\?rnd=
 teamskeetimages	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?teamskeetimages\.com/st/banners/
 teamtailor	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?teamtailor\.com/pageview
 teamtalk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?secure\.teamtalk\.com/tag/
@@ -10273,9 +9987,6 @@ teenporno	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?teenporno\.xxx/ab/
 telechargement	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sta\.zone\-telechargement\.
 telechargement	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?stats\.zone\-telechargement\.
 telechargement	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zone\-telechargement\.al/analytics/
-telecommunication	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?telegra\.ph/british\-telecommunication\-08\-22(?:[^a-z0-9_.%-]|$)
-telegr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?telegr\.am/user_mgt/login
-telegram	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?telegram\-.*\.com/login/index\.html(?:[^a-z0-9_.%-]|$)
 telegram	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?telegram\.org/pxl
 telemetry	/aria\-web\-telemetry\-
 telemetry	/rum\-telemetry/.*
@@ -10328,7 +10039,6 @@ terra	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?terra\.com(?:[^a-z0-9_.%-]|$).*/td\.asp\?
 testing	/nelio\-ab\-testing/assets/dist/js/visitor\-type\.js
 testpages	testpages\.eyeo\.com.*js/test\-script\-regex
 testpages	testpages\.eyeo\.com.*js/test\-script\.js
-testra	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?testra.*\-covid\.weebly\.com(?:[^a-z0-9_.%-]|$)
 textlinks	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?textlinks\.com/images/banners/
 tf558550ef6e	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?erowall\.com/tf558550ef6e\.js
 tf558550ef6e	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ftopx\.com/tf558550ef6e\.js
@@ -10406,8 +10116,6 @@ tii	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tii\.la/js/fps\.js
 tijd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tijd\.be/fb/\?
 tijd	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tijd\.be/fb2\?
 tike	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?l\-tike\.com/akam/
-tikifreeship	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tikifreeship\.
-tiktok	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tiktok\-svip.*\.com(?:[^a-z0-9_.%-]|$)
 tiktok	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tiktok\.com/ttwid/check/
 tiktok	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tiktok\.com/v1/list
 tiktok	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tiktok\.com/web/report\?
@@ -10465,7 +10173,6 @@ tongji	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wenku\.baidu\.com/tongji/
 tongji2	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tongji2\.vip\.duba\.net/__infoc\.gif\?
 tonkosti	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tonkosti\.ru/go\.php\?
 toolbox	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?itweb\.co\.za/static/misc/toolbox/
-toolsmastercracked	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?toolsmastercracked\.
 top	/ad_top\.jpg
 top	/fp/top_fp\.
 top	\.top/gd/.*\?md=
@@ -10526,7 +10233,6 @@ traces	/traces\.php\?
 tracifyv2	/tracifyv2\.js
 tracing	/bundle\.tracing\.min\.js
 tracing	/sentry\-tracing\.min\.js
-track	/\?track=.*\&key=
 track	/ab_track\.js
 track	/ajax\-track\-page\-view/.*
 track	/api/ad\-track
@@ -10869,7 +10575,6 @@ tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hltv\.org/scripts/hltv\-tracking\.js
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hopper\.com/api/v0/tracking/event
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?hubspot\.com/tracking/
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?i\-cable\.com/ci/tracking/
-tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?info\-tracking.*\.cc(?:[^a-z0-9_.%-]|$)
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?iono\.fm/tracking\?
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?k\-crm\.jp/tracking\.js
 tracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kununu\.com(?:[^a-z0-9_.%-]|$).*/tracking/
@@ -11015,8 +10720,6 @@ trans	/s_trans\.gif\?
 trans	/trans_pixel\.asp
 transcend	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?transcend\.io/collect
 transferwise	/api\.transferwise\.com/v1/notification\-flow/messages/.*/open\.gif
-translate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x_x\-freeadd\-me\.translate\.goog(?:[^a-z0-9_.%-]|$)
-translate	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x_x\-twitob\-com\.translate\.goog(?:[^a-z0-9_.%-]|$)
 transp	/stats/transp\.bmp
 transparent	/partner/transparent_pixel\-
 transparent	/transparent_pixel\.gif
@@ -11106,7 +10809,6 @@ tuberel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tuberel\.com/looppy/
 tumblr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tumblr\.com/pop/js/modern/sentry\-
 tunein	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tunein\.com/api/v1/log/
 turbobit	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?turbobit\.net/pus/
-turboturbo	/cachingjs/turboturbo\.js
 turboviplay	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.turboviplay\.com/ads\.js
 turboviplay	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?turboviplay\.com/ads_gala\.js
 turkmenportal	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?turkmenportal\.com/images/uploads/banners/
@@ -11134,7 +10836,6 @@ twitter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?twitter\.com/i/jot
 twitter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?twitter\.com/jot\.html
 twitter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?twitter\.com/oct\.js
 twitter	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?twitter\.com/scribe/
-twitterfollowers	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?x_x\-twitterfollowers\-site\.translate\.goog(?:[^a-z0-9_.%-]|$)
 twizards	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?gsght\.com/twizards\.js
 tyler	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?tyler\-brown\.com/api/stats\?
 tynt	/tynt\.js
@@ -11179,12 +10880,9 @@ unbxdanalytics	/unbxdanalytics\.js
 undefined	\&\&sub19=undefined\&sub20=undefined
 underwriting	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?underwriting\.allclassical\.org/player\-banners/
 undress	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?undress\.app/ad_banners/
-unic0re	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unic0re\.
 unicaclicktracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?legacy\.com(?:[^a-z0-9_.%-]|$).*/unicaclicktracking\.js\?
 unifyintent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?perplexity\.ai/unifyintent\.js
 unifyintent	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unifyintent\.com/analytics/
-unikey	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unikey\.edu\.vn(?:[^a-z0-9_.%-]|$)\$all,reason=trang\ web\ chinh\ thuc:\ https://unikey\.org
-unikey	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unikey\.vn(?:[^a-z0-9_.%-]|$)\$doc,reason=trang\ web\ chinh\ thuc:\ https://unikey\.org
 unionesarda	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?servizi\.unionesarda\.it/controlli/
 uniquetrackid	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sim\-technik\.de(?:[^a-z0-9_.%-]|$).*\&uniquetrackid=
 uniqueuservisit	/uniqueuservisit\?
@@ -11207,8 +10905,6 @@ unlocker	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?groove\.so/unlocker\.js
 unmoor	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unmoor\.com/config\.json
 unsplash	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?unsplash\.com/nmetrics
 up4stream	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?up4stream\.com/js/anti\.js
-upa1bit	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?upa1bit\.
-upbitbr	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?upbitbr\.
 update	/trace\-update\.php\?
 update	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.iris\.tv/update
 update	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?avaz\.ba/update/hits/
@@ -11241,12 +10937,6 @@ usaa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?l\.usaa\.com/e/v1/
 usatoday	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?usatoday\.com/gcdn/ads/
 useblackbox	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?useblackbox\.io/telemetry
 useinsider	\.useinsider\.com/pixel\?
-user	\.cfd/\?h=.*\&user=
-user	\.icu/\?h=.*\&user=
-user	\.net/\?h=.*\&user=
-user	\.one/\?h=.*\&user=
-user	\.pro/\?h=.*\&user=
-user	\.xyz/\?h=.*\&user=45
 usercentrics	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?usercentrics\.eu/session/
 usercollect	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?eastmoney\.com/usercollect/
 userdata	/userdata_n\?
@@ -11274,12 +10964,10 @@ usestoryteller	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.usestoryteller\.com/api/app
 usid	\?usid=.*\&utid=
 usmagazine	/link\.email\.usmagazine\.com/img/.*
 usnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?usnews\.com/static/esi/usn\-geo\.json
-uspost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?uspost\..*\.cfd(?:[^a-z0-9_.%-]|$)
 usrclktracking	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?doda\.jp/resources/dcfront/js/usrclktracking\.js
 ustream	ustream\..*\#\#(?:[^a-z0-9_.%-]|$)script:has\-text\(btoa\)
 utag	/utag\.sync\.js
 utag	/utag_data\.js
-utahpolicetraining	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?utahpolicetraining\..*\.mybluehost\.me(?:[^a-z0-9_.%-]|$)
 utility	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?newser\.com/utility\.aspx\?
 utilitydive	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?utilitydive\.com/static/js/prestitial\.js
 utiqloader	/utiqloader\.js
@@ -11302,7 +10990,6 @@ v3cars	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?v3cars\.com/load\-ads\.php
 v60	/v60\.js
 vagrantup	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vagrantup\.com/api/auth/_log
 vaile	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?api\.vaile\.ai/api/track
-valid	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?valid\-check\-tl\-
 validation	/omgpixel_validation_osp\.json\?
 valiuz	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.valiuz\.com(?:[^a-z0-9_.%-]|$).*/tag\.js
 valnet	/valnet\-header\.
@@ -11333,13 +11020,8 @@ ventunotech	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?ventunotech\.com/beacon/
 veohentai	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?veo\-hentai\.com/wp\-content/plugins/veohentai/popunder\-unificado\.js
 verbolia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?backend\.verbolia\.com/content/js/velw\.min\.js
 verbose	/track/\?verbose=
-vercel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?azuki\-.*\.vercel\.app(?:[^a-z0-9_.%-]|$)
 vercel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdp\.vercel\.com/rs/
-vercel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vercel\.app/js/esc\.js
-vercel	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vercel\.app/js/flscn\.js
-verifed	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?entry\-verifed\-cdn\.
 version	/\?sentry_version=
-version	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?re\-captha\-version\-
 vert	/adv_vert\.js
 vertical	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vertical\-n\.de/scripts/.*/immer_oben\.js
 verticalhealth	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?id\.verticalhealth\.net/script\.js\?partnerid=
@@ -11396,7 +11078,6 @@ vidstream	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vidstream\.pro/log/
 vidstream	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vidstream\.pro/ping/
 vidtrack	/vidtrack\.js
 vidyard	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vidyard\.com/api/metrics
-vietcombank	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vietcombank.*\.cfd(?:[^a-z0-9_.%-]|$)
 vietpub	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vietpub\.com/banner/
 view	/\?view=ad
 view	/log\-view\.js
@@ -11433,7 +11114,6 @@ vinted	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vinted\.de/relay/events
 vinted	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vinted\.fr/relay/events
 vinted	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vinted\.it/relay/events
 vinted	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vinted\.nl/relay/events
-violation	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?request\-page\-violation\-.*\.surge\.sh(?:[^a-z0-9_.%-]|$)
 viously	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cdn\.viously\.com/js/sdk/boot\.js
 viously	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?viously\.com(?:[^a-z0-9_.%-]|$).*/mt\?
 vipstatic	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?vipstatic\.com/mars/
@@ -11446,9 +11126,7 @@ virginmedia	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?virginmedia\.com(?:[^a-z0-9_.%-]|$)
 virtuagirlhd	/virtuagirlhd\.
 virtueworldwide	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?virtueworldwide\.com/ga\-test/
 virtuoussoftware	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?virtuoussoftware\.com/tracker/
-viruswarning	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?viruswarning.*\.web\.core\.windows\.net(?:[^a-z0-9_.%-]|$)
 visid	/id\?d_visid_
-vision6	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?app\.vision6\.com/em/message/email/
 visistat	/visistat\.js
 visit	/api/log\-visit
 visit	/v1/adn/visit$
@@ -11630,7 +11308,6 @@ waybig	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?waybig\.com/.*\.gif
 waypoints	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?dnscloud\.github\.io/js/waypoints\.min\.js
 wcareviews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wcareviews\.com/bh/
 wcareviews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wcareviews\.com/bv/
-wcomhost	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wcomhost\.com/ch/upc/
 wcount	/wcount\.php\?
 wcslog	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?naver\.net/wcslog\.js
 wdfl	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?r\.wdfl\.co/rw\.js
@@ -11711,7 +11388,6 @@ webvitalsreporter	_webvitalsreporter_
 webvoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?webvoo\.com/wt/track\.aspx
 webworx24	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?webworx24\.co\.uk/123trace\.php
 webxmr	/webxmr\.js
-weeblysite	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?att\-currently\-.*\.weeblysite\.com(?:[^a-z0-9_.%-]|$)
 weedmaps	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?weedmaps\.com/pixel\?
 weibo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?weibo\.com/aj/log/
 weixin	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mp\.weixin\.qq\.com/mp/report\?
@@ -11741,14 +11417,12 @@ whispersinthecorridors	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whispersinthecorridors\.
 whispersinthecorridors	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whispersinthecorridors\.in/public/js/analytics\.js
 whistleout	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whistleout\.com\.au/track
 white	/white_pixel\.gif\?
-whitelist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?cookie\-whitelist\.
 whittierdailynews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whittierdailynews\.com/script\.js
 whooshkaa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whooshkaa\.com/identify
 whooshkaa	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whooshkaa\.com/listen/track
 whoson	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whoson\.com/poll\.gif
 whoson	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whoson\.com/w\.js
 whosread	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?whosread\.com/counter/
-wi0n0erary0mpalert048	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/wi0n0erary0mpalert048/
 widget	/widget\-advert\?
 widget	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?arc\.io/widget\.min\.js
 widget	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?kami\-labs\.fr/.*/ads\-widget\.js
@@ -11776,43 +11450,6 @@ wikiwiki	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?flux\-cdn\.com/client/ukiuki/flux_wiki
 wildfire	/wildfire/i/cimp\.gif\?
 willap	://willap\.jp/t\?r=
 wimtvggp	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pornj\.com/wimtvggp/
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net.*/js/fuscn\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net.*/js/leave\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net.*/js/mouse\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/.*/js/js5\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/.*/js/js6\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/crypto\-js\.min\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/haruto\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/itsuki\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/full\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/lvs\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/muse\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/script2\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/script3\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/script5\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/script6\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/js/script7\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/media/chrm\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/media/webs\.mp4
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/takashi\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.core\.windows\.net/beep\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.core\.windows\.net/eng\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.core\.windows\.net/media/ados\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.core\.windows\.net/media/msc\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?web\.core\.windows\.net/vault/stack\-vendor\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net.*/esc\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/bxsafe\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/flscn\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/jupiter\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/media/beep\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/noir\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*/nvidia\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/.*_fm7\-alert\.mp3
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/js/fulls\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/js/jsd1\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/js/jsd2\.js
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/media/apked\.mp4
-windows	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/media/beep\.mp3
 windowspro	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windowspro\.de/stats/
 wishabi	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?a\.wishabi\.com/track\.gif\?
 withnews	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?withnews\.jp/assets/js/bcon\.js
@@ -11892,8 +11529,6 @@ x0k461	/x0k461/e6c1b/xc9
 xahnqhalt	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?puporn\.com/xahnqhalt/
 xb02673583fb	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?imgdrive\.net/xb02673583fb\.js
 xbdeals	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xbdeals\.net/assets/js/google\-ads\.
-xblockchecker	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xblockchecker.*\.pages\.dev(?:[^a-z0-9_.%-]|$)
-xblocklist	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xblocklist.*\.pages\.dev(?:[^a-z0-9_.%-]|$)
 xcar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xcar\.com\.cn/exp/
 xcitypass	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xcitypass\.com/wp\-content/themes/newspulse/images/banner728\.jpg
 xclusivejams	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xclusivejams\..*/sw\.js
@@ -11936,9 +11571,7 @@ xpee	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xpee\.com/bnr/
 xpopup	/xpopup/xpopup\.js
 xrares	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xrares\.com/xopind\.js
 xstat	/xstat\.aspx\?
-xsuki	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xsuki.*\.pages\.dev(?:[^a-z0-9_.%-]|$)
 xtapes	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xtapes\.porn/adapt\.html
-xtaskbar	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?sites\.google\.com/view/xtaskbar\-themes(?:[^a-z0-9_.%-]|$)
 xtclick	/xtclick\.js
 xtclicks	/xtclicks\.js
 xtcore	/xtcore\.js
@@ -11953,8 +11586,6 @@ xxxshake	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xxxshake\.com/assets/f_load\.js
 xxxshake	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xxxshake\.com/static/js/script\.js
 xxxvogue	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xxxvogue\.net/_ad
 xxxxsx	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?xxxxsx\.com/sw\.js
-xyz	\.xyz/.*\?s=.*\&g=.*\&q=
-xyz	\.xyz/js/esc\.js
 yachtingnetwork	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yachtingnetwork\.it/stat/
 yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?mail\.yahoo\.com/f/track/
 yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pn\.ybp\.yahoo\.com/ab/imp/
@@ -11962,9 +11593,6 @@ yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yahoo\.co\.jp/b\?p=
 yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yahoo\.co\.jp/p\?
 yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yahoo\.co\.jp/s\?s=
 yahoo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yahoo\.net/pixel\.gif
-yaketsuku	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?core\.windows\.net/yaketsuku\.mp3
-yaketsuku	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?pages\.dev/yaketsuku\.mp3
-yaketsuku	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?windows\.net/media/yaketsuku\.mp3
 yandeg	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yandeg\.ru/count/
 yandex	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yandex\..*/count/
 yandex	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yandex\.com/clck/
@@ -12003,7 +11631,6 @@ youporngay	\$websocket,domain=pornhub\.com\|redtube\.com\|redtube\.com\.br\|tube
 yourlust	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yourlust\.com.*/serve
 yourlust	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yourlust\.com/assets/script\.js
 yourlust	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yourlust\.com/js/scripts\.js
-yournewlocalflingfinder7	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?amazonaws\.com/www\.yournewlocalflingfinder7\.com/
 yourupload	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?yourupload\.com/jwe\?
 youswear	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youswear\.com/ads/
 youtube	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?www\.youtube\.com/watch\?\$xhr,1p,replace=/"adslots"/"no_ads"/
@@ -12097,7 +11724,6 @@ zoominfo	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zoominfo\.com/pixel/
 zooplus	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zooplus\.de/om/pxl/
 zoosk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zoosk\.com/cs/tp\.png\?
 zou	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?so\-zou\.jp/js/ga\.js
-zsaut2pmbzk	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?youtube\.com/watch\?v=zsaut2pmbzk
 zscsucgm	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?wikihow\.com/x/zscsucgm\?
 ztracker	/ztracker\.js
 zumper	^[a-z][a-z0-9+.-]*://([^/?#]*\.)?zumper\.com/events

@@ -135,6 +135,9 @@ def compilar(textos):
                 elif tipo == 'malware': malware.add(h)
                 else: hosts.add(h)
                 continue
+            # De las listas de malware solo se usan los dominios: sus reglas con ruta son direcciones
+            # sueltas de descargas maliciosas (URLhaus trae ~120.000) y ocuparían mucha memoria.
+            if tipo == 'malware': continue
             if not cuerpo or len(cuerpo) < 4: continue
             tok = token_de(cuerpo)
             if not tok: continue          # sin token no se puede indexar (sería lento): se salta
